@@ -1,9 +1,9 @@
 {
   "schema": "TRADINGCORE_FRONTIER_FORWARD_PAPER_V1_1",
-  "updated_at_utc": "2026-11-30T11:59:49.827187+00:00",
+  "updated_at_utc": "2026-12-01T01:22:49.232860+00:00",
   "forward_freeze_utc": "2026-08-18T18:45:00+00:00",
   "lane_count": 36,
-  "total_closed_trade_observations_across_lanes": 2559,
+  "total_closed_trade_observations_across_lanes": 2564,
   "lanes_with_10_or_more": 36,
   "promising_early": [
     "BTCUSDT:1h:DONCHIAN_48H",
@@ -14,8 +14,8 @@
     "ETHUSDT:1h:TSMOM_VOL_24H",
     "SOLUSDT:15m:DONCHIAN_48H",
     "SOLUSDT:1h:DONCHIAN_48H",
-    "SOLUSDT:1h:TSMOM_VOL_24H",
-    "ETHUSDT:1h:TSMOM_DUAL_24H_7D"
+    "ETHUSDT:1h:TSMOM_DUAL_24H_7D",
+    "SOLUSDT:1h:TSMOM_VOL_24H"
   ],
   "top_promising": [
     {
@@ -589,29 +589,20 @@
       "symbol": "ETHUSDT",
       "timeframe": "1h",
       "signals": 48,
-      "closed_trades": 47,
+      "closed_trades": 48,
       "stats": {
-        "closed_trades": 47,
+        "closed_trades": 48,
         "wins": 11,
-        "losses": 36,
-        "win_rate_percent": 23.4,
-        "net_r": 19.2843,
-        "profit_factor": 1.567,
-        "expectancy_r": 0.4103,
-        "max_drawdown_r": 20.543
+        "losses": 37,
+        "win_rate_percent": 22.92,
+        "net_r": 18.6885,
+        "profit_factor": 1.54,
+        "expectancy_r": 0.3893,
+        "max_drawdown_r": 21.1387
       },
-      "segment_robustness": 0.5,
-      "open_position": true,
+      "segment_robustness": 0.25,
+      "open_position": false,
       "recent_trades": [
-        {
-          "entry_utc": "2026-11-01T08:00:00+00:00",
-          "exit_utc": "2026-11-01T12:00:00+00:00",
-          "entry": 2276.46,
-          "exit": 2263.6112918002696,
-          "r": -1.53002,
-          "net_pnl": -1.53002319,
-          "reason": "TRAIL"
-        },
         {
           "entry_utc": "2026-11-01T13:00:00+00:00",
           "exit_utc": "2026-11-01T17:00:00+00:00",
@@ -692,6 +683,15 @@
           "r": -1.0386,
           "net_pnl": -1.03859758,
           "reason": "TRAIL"
+        },
+        {
+          "entry_utc": "2026-11-30T10:00:00+00:00",
+          "exit_utc": "2026-11-30T11:00:00+00:00",
+          "entry": 1665.65,
+          "exit": 1656.19,
+          "r": -0.59579,
+          "net_pnl": -0.59578953,
+          "reason": "EMA_EXIT"
         }
       ],
       "promising_early": true
@@ -923,119 +923,6 @@
       "promising_early": true
     },
     {
-      "lane_id": "SOLUSDT:1h:TSMOM_VOL_24H",
-      "family": "TSMOM_VOL_24H",
-      "symbol": "SOLUSDT",
-      "timeframe": "1h",
-      "signals": 53,
-      "closed_trades": 52,
-      "stats": {
-        "closed_trades": 52,
-        "wins": 12,
-        "losses": 40,
-        "win_rate_percent": 23.08,
-        "net_r": 9.4569,
-        "profit_factor": 1.3329,
-        "expectancy_r": 0.1819,
-        "max_drawdown_r": 16.9857
-      },
-      "segment_robustness": 0.5,
-      "open_position": true,
-      "recent_trades": [
-        {
-          "entry_utc": "2026-10-28T19:00:00+00:00",
-          "exit_utc": "2026-10-28T20:00:00+00:00",
-          "entry": 103.06,
-          "exit": 101.9101775195729,
-          "r": -1.26739,
-          "net_pnl": -1.26739418,
-          "reason": "TRAIL"
-        },
-        {
-          "entry_utc": "2026-11-04T15:00:00+00:00",
-          "exit_utc": "2026-11-04T19:00:00+00:00",
-          "entry": 96.7,
-          "exit": 95.0156066875594,
-          "r": -1.17073,
-          "net_pnl": -1.17072868,
-          "reason": "TRAIL"
-        },
-        {
-          "entry_utc": "2026-11-05T00:00:00+00:00",
-          "exit_utc": "2026-11-05T12:00:00+00:00",
-          "entry": 95.76,
-          "exit": 94.99611759996347,
-          "r": -0.67336,
-          "net_pnl": -0.67335818,
-          "reason": "TRAIL"
-        },
-        {
-          "entry_utc": "2026-11-17T12:00:00+00:00",
-          "exit_utc": "2026-11-17T15:00:00+00:00",
-          "entry": 73.67,
-          "exit": 72.43213814218538,
-          "r": -1.17704,
-          "net_pnl": -1.17704223,
-          "reason": "TRAIL"
-        },
-        {
-          "entry_utc": "2026-11-17T22:00:00+00:00",
-          "exit_utc": "2026-11-18T13:00:00+00:00",
-          "entry": 74.07,
-          "exit": 74.22,
-          "r": -0.05001,
-          "net_pnl": -0.05001079,
-          "reason": "EMA_EXIT"
-        },
-        {
-          "entry_utc": "2026-11-23T03:00:00+00:00",
-          "exit_utc": "2026-11-23T16:00:00+00:00",
-          "entry": 71.39,
-          "exit": 74.73796220062276,
-          "r": 3.17911,
-          "net_pnl": 3.17910741,
-          "reason": "TRAIL"
-        },
-        {
-          "entry_utc": "2026-11-23T16:00:00+00:00",
-          "exit_utc": "2026-11-23T19:00:00+00:00",
-          "entry": 74.61,
-          "exit": 72.79062216329305,
-          "r": -1.12153,
-          "net_pnl": -1.12152607,
-          "reason": "TRAIL"
-        },
-        {
-          "entry_utc": "2026-11-26T04:00:00+00:00",
-          "exit_utc": "2026-11-26T15:00:00+00:00",
-          "entry": 71.14,
-          "exit": 69.94312991431562,
-          "r": -1.17682,
-          "net_pnl": -1.17681559,
-          "reason": "TRAIL"
-        },
-        {
-          "entry_utc": "2026-11-26T15:00:00+00:00",
-          "exit_utc": "2026-11-27T14:00:00+00:00",
-          "entry": 71.06,
-          "exit": 72.34698162026524,
-          "r": 1.00815,
-          "net_pnl": 1.00814984,
-          "reason": "TRAIL"
-        },
-        {
-          "entry_utc": "2026-11-29T17:00:00+00:00",
-          "exit_utc": "2026-11-29T21:00:00+00:00",
-          "entry": 72.04,
-          "exit": 71.24066638485418,
-          "r": -1.05457,
-          "net_pnl": -1.05457187,
-          "reason": "TRAIL"
-        }
-      ],
-      "promising_early": true
-    },
-    {
       "lane_id": "ETHUSDT:1h:TSMOM_DUAL_24H_7D",
       "family": "TSMOM_DUAL_24H_7D",
       "symbol": "ETHUSDT",
@@ -1144,6 +1031,119 @@
           "r": -0.99604,
           "net_pnl": -0.99603803,
           "reason": "TRAIL"
+        }
+      ],
+      "promising_early": true
+    },
+    {
+      "lane_id": "SOLUSDT:1h:TSMOM_VOL_24H",
+      "family": "TSMOM_VOL_24H",
+      "symbol": "SOLUSDT",
+      "timeframe": "1h",
+      "signals": 53,
+      "closed_trades": 53,
+      "stats": {
+        "closed_trades": 53,
+        "wins": 12,
+        "losses": 41,
+        "win_rate_percent": 22.64,
+        "net_r": 8.5926,
+        "profit_factor": 1.2936,
+        "expectancy_r": 0.1621,
+        "max_drawdown_r": 17.0157
+      },
+      "segment_robustness": 0.5,
+      "open_position": false,
+      "recent_trades": [
+        {
+          "entry_utc": "2026-11-04T15:00:00+00:00",
+          "exit_utc": "2026-11-04T19:00:00+00:00",
+          "entry": 96.7,
+          "exit": 95.0156066875594,
+          "r": -1.17073,
+          "net_pnl": -1.17072868,
+          "reason": "TRAIL"
+        },
+        {
+          "entry_utc": "2026-11-05T00:00:00+00:00",
+          "exit_utc": "2026-11-05T12:00:00+00:00",
+          "entry": 95.76,
+          "exit": 94.99611759996347,
+          "r": -0.67336,
+          "net_pnl": -0.67335818,
+          "reason": "TRAIL"
+        },
+        {
+          "entry_utc": "2026-11-17T12:00:00+00:00",
+          "exit_utc": "2026-11-17T15:00:00+00:00",
+          "entry": 73.67,
+          "exit": 72.43213814218538,
+          "r": -1.17704,
+          "net_pnl": -1.17704223,
+          "reason": "TRAIL"
+        },
+        {
+          "entry_utc": "2026-11-17T22:00:00+00:00",
+          "exit_utc": "2026-11-18T13:00:00+00:00",
+          "entry": 74.07,
+          "exit": 74.22,
+          "r": -0.05001,
+          "net_pnl": -0.05001079,
+          "reason": "EMA_EXIT"
+        },
+        {
+          "entry_utc": "2026-11-23T03:00:00+00:00",
+          "exit_utc": "2026-11-23T16:00:00+00:00",
+          "entry": 71.39,
+          "exit": 74.73796220062276,
+          "r": 3.17911,
+          "net_pnl": 3.17910741,
+          "reason": "TRAIL"
+        },
+        {
+          "entry_utc": "2026-11-23T16:00:00+00:00",
+          "exit_utc": "2026-11-23T19:00:00+00:00",
+          "entry": 74.61,
+          "exit": 72.79062216329305,
+          "r": -1.12153,
+          "net_pnl": -1.12152607,
+          "reason": "TRAIL"
+        },
+        {
+          "entry_utc": "2026-11-26T04:00:00+00:00",
+          "exit_utc": "2026-11-26T15:00:00+00:00",
+          "entry": 71.14,
+          "exit": 69.94312991431562,
+          "r": -1.17682,
+          "net_pnl": -1.17681559,
+          "reason": "TRAIL"
+        },
+        {
+          "entry_utc": "2026-11-26T15:00:00+00:00",
+          "exit_utc": "2026-11-27T14:00:00+00:00",
+          "entry": 71.06,
+          "exit": 72.34698162026524,
+          "r": 1.00815,
+          "net_pnl": 1.00814984,
+          "reason": "TRAIL"
+        },
+        {
+          "entry_utc": "2026-11-29T17:00:00+00:00",
+          "exit_utc": "2026-11-29T21:00:00+00:00",
+          "entry": 72.04,
+          "exit": 71.24066638485418,
+          "r": -1.05457,
+          "net_pnl": -1.05457187,
+          "reason": "TRAIL"
+        },
+        {
+          "entry_utc": "2026-11-30T10:00:00+00:00",
+          "exit_utc": "2026-11-30T11:00:00+00:00",
+          "entry": 71.74,
+          "exit": 71.04,
+          "r": -0.86432,
+          "net_pnl": -0.86431828,
+          "reason": "EMA_EXIT"
         }
       ],
       "promising_early": true
@@ -2511,30 +2511,21 @@
       "family": "TSMOM_VOL_24H",
       "symbol": "ETHUSDT",
       "timeframe": "15m",
-      "signals": 210,
-      "closed_trades": 210,
+      "signals": 211,
+      "closed_trades": 211,
       "stats": {
-        "closed_trades": 210,
+        "closed_trades": 211,
         "wins": 27,
-        "losses": 183,
-        "win_rate_percent": 12.86,
-        "net_r": -125.4062,
-        "profit_factor": 0.4038,
-        "expectancy_r": -0.5972,
-        "max_drawdown_r": 164.411
+        "losses": 184,
+        "win_rate_percent": 12.8,
+        "net_r": -126.7843,
+        "profit_factor": 0.4011,
+        "expectancy_r": -0.6009,
+        "max_drawdown_r": 165.789
       },
       "segment_robustness": 0.25,
       "open_position": false,
       "recent_trades": [
-        {
-          "entry_utc": "2026-11-23T07:00:00+00:00",
-          "exit_utc": "2026-11-23T07:30:00+00:00",
-          "entry": 1727.15,
-          "exit": 1722.71,
-          "r": -0.81532,
-          "net_pnl": -0.81531676,
-          "reason": "EMA_EXIT"
-        },
         {
           "entry_utc": "2026-11-23T08:30:00+00:00",
           "exit_utc": "2026-11-23T09:30:00+00:00",
@@ -2615,6 +2606,15 @@
           "r": -0.68109,
           "net_pnl": -0.68108714,
           "reason": "EMA_EXIT"
+        },
+        {
+          "entry_utc": "2026-11-30T23:00:00+00:00",
+          "exit_utc": "2026-12-01T00:15:00+00:00",
+          "entry": 1670.56,
+          "exit": 1657.355863654234,
+          "r": -1.37805,
+          "net_pnl": -1.37805429,
+          "reason": "TRAIL"
         }
       ],
       "promising_early": false
@@ -2964,29 +2964,20 @@
       "symbol": "ETHUSDT",
       "timeframe": "30m",
       "signals": 89,
-      "closed_trades": 88,
+      "closed_trades": 89,
       "stats": {
-        "closed_trades": 88,
+        "closed_trades": 89,
         "wins": 17,
-        "losses": 71,
-        "win_rate_percent": 19.32,
-        "net_r": 1.7705,
-        "profit_factor": 1.023,
-        "expectancy_r": 0.0201,
-        "max_drawdown_r": 45.0691
+        "losses": 72,
+        "win_rate_percent": 19.1,
+        "net_r": 0.8397,
+        "profit_factor": 1.0108,
+        "expectancy_r": 0.0094,
+        "max_drawdown_r": 45.9998
       },
       "segment_robustness": 0.25,
-      "open_position": true,
+      "open_position": false,
       "recent_trades": [
-        {
-          "entry_utc": "2026-11-22T08:00:00+00:00",
-          "exit_utc": "2026-11-22T22:00:00+00:00",
-          "entry": 1683.87,
-          "exit": 1712.61,
-          "r": 1.49589,
-          "net_pnl": 1.49588986,
-          "reason": "EMA_EXIT"
-        },
         {
           "entry_utc": "2026-11-22T22:30:00+00:00",
           "exit_utc": "2026-11-23T01:30:00+00:00",
@@ -3067,6 +3058,15 @@
           "r": -1.33563,
           "net_pnl": -1.33563497,
           "reason": "TRAIL"
+        },
+        {
+          "entry_utc": "2026-11-30T10:30:00+00:00",
+          "exit_utc": "2026-11-30T11:30:00+00:00",
+          "entry": 1665.65,
+          "exit": 1656.19,
+          "r": -0.93077,
+          "net_pnl": -0.9307725,
+          "reason": "EMA_EXIT"
         }
       ],
       "promising_early": true
@@ -3416,29 +3416,20 @@
       "symbol": "ETHUSDT",
       "timeframe": "1h",
       "signals": 48,
-      "closed_trades": 47,
+      "closed_trades": 48,
       "stats": {
-        "closed_trades": 47,
+        "closed_trades": 48,
         "wins": 11,
-        "losses": 36,
-        "win_rate_percent": 23.4,
-        "net_r": 19.2843,
-        "profit_factor": 1.567,
-        "expectancy_r": 0.4103,
-        "max_drawdown_r": 20.543
+        "losses": 37,
+        "win_rate_percent": 22.92,
+        "net_r": 18.6885,
+        "profit_factor": 1.54,
+        "expectancy_r": 0.3893,
+        "max_drawdown_r": 21.1387
       },
-      "segment_robustness": 0.5,
-      "open_position": true,
+      "segment_robustness": 0.25,
+      "open_position": false,
       "recent_trades": [
-        {
-          "entry_utc": "2026-11-01T08:00:00+00:00",
-          "exit_utc": "2026-11-01T12:00:00+00:00",
-          "entry": 2276.46,
-          "exit": 2263.6112918002696,
-          "r": -1.53002,
-          "net_pnl": -1.53002319,
-          "reason": "TRAIL"
-        },
         {
           "entry_utc": "2026-11-01T13:00:00+00:00",
           "exit_utc": "2026-11-01T17:00:00+00:00",
@@ -3519,6 +3510,15 @@
           "r": -1.0386,
           "net_pnl": -1.03859758,
           "reason": "TRAIL"
+        },
+        {
+          "entry_utc": "2026-11-30T10:00:00+00:00",
+          "exit_utc": "2026-11-30T11:00:00+00:00",
+          "entry": 1665.65,
+          "exit": 1656.19,
+          "r": -0.59579,
+          "net_pnl": -0.59578953,
+          "reason": "EMA_EXIT"
         }
       ],
       "promising_early": true
@@ -3867,30 +3867,21 @@
       "family": "TSMOM_VOL_24H",
       "symbol": "SOLUSDT",
       "timeframe": "15m",
-      "signals": 190,
-      "closed_trades": 190,
+      "signals": 191,
+      "closed_trades": 191,
       "stats": {
-        "closed_trades": 190,
+        "closed_trades": 191,
         "wins": 34,
-        "losses": 156,
-        "win_rate_percent": 17.89,
-        "net_r": -62.8524,
-        "profit_factor": 0.5956,
-        "expectancy_r": -0.3308,
-        "max_drawdown_r": 87.9263
+        "losses": 157,
+        "win_rate_percent": 17.8,
+        "net_r": -63.9697,
+        "profit_factor": 0.5913,
+        "expectancy_r": -0.3349,
+        "max_drawdown_r": 89.0436
       },
       "segment_robustness": 0.25,
       "open_position": false,
       "recent_trades": [
-        {
-          "entry_utc": "2026-11-26T08:00:00+00:00",
-          "exit_utc": "2026-11-26T09:15:00+00:00",
-          "entry": 70.95,
-          "exit": 70.91,
-          "r": -0.63553,
-          "net_pnl": -0.63552942,
-          "reason": "EMA_EXIT"
-        },
         {
           "entry_utc": "2026-11-26T09:30:00+00:00",
           "exit_utc": "2026-11-26T10:15:00+00:00",
@@ -3971,6 +3962,15 @@
           "r": -0.7345,
           "net_pnl": -0.73450293,
           "reason": "EMA_EXIT"
+        },
+        {
+          "entry_utc": "2026-11-30T23:00:00+00:00",
+          "exit_utc": "2026-12-01T00:15:00+00:00",
+          "entry": 72.44,
+          "exit": 72.00976717189093,
+          "r": -1.1173,
+          "net_pnl": -1.1173047,
+          "reason": "TRAIL"
         }
       ],
       "promising_early": false
@@ -4319,7 +4319,7 @@
       "family": "TSMOM_VOL_24H",
       "symbol": "SOLUSDT",
       "timeframe": "30m",
-      "signals": 103,
+      "signals": 104,
       "closed_trades": 103,
       "stats": {
         "closed_trades": 103,
@@ -4332,7 +4332,7 @@
         "max_drawdown_r": 36.3129
       },
       "segment_robustness": 0.5,
-      "open_position": false,
+      "open_position": true,
       "recent_trades": [
         {
           "entry_utc": "2026-11-23T16:30:00+00:00",
@@ -4772,29 +4772,20 @@
       "symbol": "SOLUSDT",
       "timeframe": "1h",
       "signals": 53,
-      "closed_trades": 52,
+      "closed_trades": 53,
       "stats": {
-        "closed_trades": 52,
+        "closed_trades": 53,
         "wins": 12,
-        "losses": 40,
-        "win_rate_percent": 23.08,
-        "net_r": 9.4569,
-        "profit_factor": 1.3329,
-        "expectancy_r": 0.1819,
-        "max_drawdown_r": 16.9857
+        "losses": 41,
+        "win_rate_percent": 22.64,
+        "net_r": 8.5926,
+        "profit_factor": 1.2936,
+        "expectancy_r": 0.1621,
+        "max_drawdown_r": 17.0157
       },
       "segment_robustness": 0.5,
-      "open_position": true,
+      "open_position": false,
       "recent_trades": [
-        {
-          "entry_utc": "2026-10-28T19:00:00+00:00",
-          "exit_utc": "2026-10-28T20:00:00+00:00",
-          "entry": 103.06,
-          "exit": 101.9101775195729,
-          "r": -1.26739,
-          "net_pnl": -1.26739418,
-          "reason": "TRAIL"
-        },
         {
           "entry_utc": "2026-11-04T15:00:00+00:00",
           "exit_utc": "2026-11-04T19:00:00+00:00",
@@ -4875,6 +4866,15 @@
           "r": -1.05457,
           "net_pnl": -1.05457187,
           "reason": "TRAIL"
+        },
+        {
+          "entry_utc": "2026-11-30T10:00:00+00:00",
+          "exit_utc": "2026-11-30T11:00:00+00:00",
+          "entry": 71.74,
+          "exit": 71.04,
+          "r": -0.86432,
+          "net_pnl": -0.86431828,
+          "reason": "EMA_EXIT"
         }
       ],
       "promising_early": true
