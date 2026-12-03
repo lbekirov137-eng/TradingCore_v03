@@ -1,6 +1,6 @@
 {
   "schema": "TRADINGCORE_MULTI_ASSET_FUNDING_PORTFOLIO_V1",
-  "generated_at_utc": "2026-12-01T23:57:45.765637+00:00",
+  "generated_at_utc": "2026-12-03T01:06:37.176827+00:00",
   "state": "NO_MULTI_ASSET_FUNDING_CANDIDATE",
   "history_years": 3,
   "universe": [
@@ -17,10 +17,10 @@
   "selected_holdout_passed_both_venues": false,
   "discovery_candidates": [],
   "windows": {
-    "discovery_start_utc": "2023-11-01T00:00:00+00:00",
-    "discovery_end_utc": "2025-10-28T23:59:59.999000+00:00",
-    "holdout_start_utc": "2025-11-02T00:00:00+00:00",
-    "holdout_end_utc": "2026-10-31T00:00:00+00:00"
+    "discovery_start_utc": "2023-12-01T00:00:00+00:00",
+    "discovery_end_utc": "2025-11-27T23:59:59.999000+00:00",
+    "holdout_start_utc": "2025-12-02T00:00:00+00:00",
+    "holdout_end_utc": "2026-11-30T00:00:00+00:00"
   },
   "execution_model": "daily multi-asset long spot / short perp; next-day open; equal notionals; conservative two-leg costs; funding credited only after entry",
   "results": [
@@ -33,34 +33,16 @@
         "BINANCE": {
           "discovery": {
             "closed_trades": 48,
-            "wins": 11,
-            "losses": 37,
-            "win_rate_percent": 22.92,
-            "net_return_percent": -4.4814,
-            "profit_factor": 0.4734,
-            "average_return_bps": -9.4918,
-            "max_drawdown_percent": 7.3066,
-            "active_days": 639,
-            "time_in_market_percent": 91.68,
+            "wins": 12,
+            "losses": 36,
+            "win_rate_percent": 25.0,
+            "net_return_percent": -4.0949,
+            "profit_factor": 0.4992,
+            "average_return_bps": -8.6545,
+            "max_drawdown_percent": 6.9791,
+            "active_days": 666,
+            "time_in_market_percent": 91.86,
             "recent_trades": [
-              {
-                "symbol": "LTC",
-                "entry_utc": "2025-03-18T00:00:00+00:00",
-                "exit_utc": "2025-03-19T00:00:00+00:00",
-                "holding_days": 1,
-                "funding_pnl": -0.037215,
-                "return_percent": -0.30996,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "LTC",
-                "entry_utc": "2025-03-20T00:00:00+00:00",
-                "exit_utc": "2025-03-23T00:00:00+00:00",
-                "holding_days": 3,
-                "funding_pnl": 0.142435,
-                "return_percent": -0.29145,
-                "reason": "FUNDING_DECAY"
-              },
               {
                 "symbol": "LTC",
                 "entry_utc": "2025-03-24T00:00:00+00:00",
@@ -217,116 +199,116 @@
               {
                 "symbol": "DOGE",
                 "entry_utc": "2025-10-24T00:00:00+00:00",
-                "exit_utc": "2025-10-28T23:59:59.999000+00:00",
+                "exit_utc": "2025-10-30T00:00:00+00:00",
                 "holding_days": 6,
                 "funding_pnl": 0.394535,
-                "return_percent": -0.2517,
+                "return_percent": -0.25575,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "BTC",
+                "entry_utc": "2025-11-01T00:00:00+00:00",
+                "exit_utc": "2025-11-26T00:00:00+00:00",
+                "holding_days": 25,
+                "funding_pnl": 2.05696,
+                "return_percent": -0.06142,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2025-11-27T00:00:00+00:00",
+                "exit_utc": "2025-11-27T23:59:59.999000+00:00",
+                "holding_days": 2,
+                "funding_pnl": 0.1953,
+                "return_percent": -0.24567,
                 "reason": "WINDOW_END"
               }
             ]
           },
           "discovery_segments": [
             {
-              "closed_trades": 19,
-              "wins": 7,
-              "losses": 12,
-              "win_rate_percent": 36.84,
-              "net_return_percent": 0.5413,
-              "profit_factor": 1.2083,
-              "average_return_bps": 2.9387,
-              "max_drawdown_percent": 2.4324,
-              "active_days": 311,
-              "time_in_market_percent": 93.39,
+              "closed_trades": 18,
+              "wins": 10,
+              "losses": 8,
+              "win_rate_percent": 55.56,
+              "net_return_percent": 1.533,
+              "profit_factor": 1.8201,
+              "average_return_bps": 8.5424,
+              "max_drawdown_percent": 1.6465,
+              "active_days": 340,
+              "time_in_market_percent": 94.18,
               "recent_trades": [
                 {
                   "symbol": "SOL",
-                  "entry_utc": "2023-12-03T00:00:00+00:00",
-                  "exit_utc": "2024-01-02T00:00:00+00:00",
+                  "entry_utc": "2023-12-05T00:00:00+00:00",
+                  "exit_utc": "2024-01-04T00:00:00+00:00",
                   "holding_days": 30,
-                  "funding_pnl": 10.78618,
-                  "return_percent": 0.60468,
-                  "reason": "MAX_HOLD"
-                },
-                {
-                  "symbol": "SOL",
-                  "entry_utc": "2024-01-03T00:00:00+00:00",
-                  "exit_utc": "2024-02-02T00:00:00+00:00",
-                  "holding_days": 30,
-                  "funding_pnl": 4.458955,
-                  "return_percent": 0.22075,
+                  "funding_pnl": 11.458035,
+                  "return_percent": 0.81005,
                   "reason": "MAX_HOLD"
                 },
                 {
                   "symbol": "XRP",
-                  "entry_utc": "2024-02-03T00:00:00+00:00",
-                  "exit_utc": "2024-03-04T00:00:00+00:00",
+                  "entry_utc": "2024-01-05T00:00:00+00:00",
+                  "exit_utc": "2024-02-04T00:00:00+00:00",
                   "holding_days": 30,
-                  "funding_pnl": 12.215625,
-                  "return_percent": 0.82706,
-                  "reason": "MAX_HOLD"
-                },
-                {
-                  "symbol": "SOL",
-                  "entry_utc": "2024-03-05T00:00:00+00:00",
-                  "exit_utc": "2024-04-04T00:00:00+00:00",
-                  "holding_days": 30,
-                  "funding_pnl": 16.748545,
-                  "return_percent": 1.36455,
+                  "funding_pnl": 4.458755,
+                  "return_percent": 0.17936,
                   "reason": "MAX_HOLD"
                 },
                 {
                   "symbol": "XRP",
-                  "entry_utc": "2024-04-05T00:00:00+00:00",
-                  "exit_utc": "2024-04-18T00:00:00+00:00",
-                  "holding_days": 13,
-                  "funding_pnl": 2.030715,
-                  "return_percent": -0.01864,
+                  "entry_utc": "2024-02-05T00:00:00+00:00",
+                  "exit_utc": "2024-03-06T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 14.060445,
+                  "return_percent": 1.04814,
+                  "reason": "MAX_HOLD"
+                },
+                {
+                  "symbol": "BTC",
+                  "entry_utc": "2024-03-07T00:00:00+00:00",
+                  "exit_utc": "2024-04-06T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 12.242865,
+                  "return_percent": 0.95835,
+                  "reason": "MAX_HOLD"
+                },
+                {
+                  "symbol": "DOGE",
+                  "entry_utc": "2024-04-07T00:00:00+00:00",
+                  "exit_utc": "2024-05-03T00:00:00+00:00",
+                  "holding_days": 26,
+                  "funding_pnl": 2.870945,
+                  "return_percent": 0.05511,
                   "reason": "FUNDING_DECAY"
                 },
                 {
-                  "symbol": "XRP",
-                  "entry_utc": "2024-04-19T00:00:00+00:00",
-                  "exit_utc": "2024-04-21T00:00:00+00:00",
-                  "holding_days": 2,
-                  "funding_pnl": 0.055915,
-                  "return_percent": -0.32477,
+                  "symbol": "LINK",
+                  "entry_utc": "2024-05-04T00:00:00+00:00",
+                  "exit_utc": "2024-05-12T00:00:00+00:00",
+                  "holding_days": 8,
+                  "funding_pnl": 0.83206,
+                  "return_percent": -0.2171,
                   "reason": "FUNDING_DECAY"
                 },
                 {
                   "symbol": "LTC",
-                  "entry_utc": "2024-04-22T00:00:00+00:00",
-                  "exit_utc": "2024-04-29T00:00:00+00:00",
-                  "holding_days": 7,
-                  "funding_pnl": 0.53841,
-                  "return_percent": -0.2458,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "SOL",
-                  "entry_utc": "2024-04-30T00:00:00+00:00",
-                  "exit_utc": "2024-05-05T00:00:00+00:00",
-                  "holding_days": 5,
-                  "funding_pnl": 0.22525,
-                  "return_percent": -0.29586,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "ETH",
-                  "entry_utc": "2024-05-06T00:00:00+00:00",
-                  "exit_utc": "2024-06-05T00:00:00+00:00",
+                  "entry_utc": "2024-05-13T00:00:00+00:00",
+                  "exit_utc": "2024-06-12T00:00:00+00:00",
                   "holding_days": 30,
-                  "funding_pnl": 4.43439,
-                  "return_percent": 0.04271,
+                  "funding_pnl": 4.8171,
+                  "return_percent": 0.19021,
                   "reason": "MAX_HOLD"
                 },
                 {
-                  "symbol": "SOL",
-                  "entry_utc": "2024-06-06T00:00:00+00:00",
+                  "symbol": "XRP",
+                  "entry_utc": "2024-06-13T00:00:00+00:00",
                   "exit_utc": "2024-07-06T00:00:00+00:00",
-                  "holding_days": 30,
-                  "funding_pnl": 3.63465,
-                  "return_percent": 0.15376,
-                  "reason": "MAX_HOLD"
+                  "holding_days": 23,
+                  "funding_pnl": 2.65114,
+                  "return_percent": 0.01734,
+                  "reason": "FUNDING_DECAY"
                 },
                 {
                   "symbol": "ETH",
@@ -403,44 +385,35 @@
                 {
                   "symbol": "XRP",
                   "entry_utc": "2024-10-19T00:00:00+00:00",
-                  "exit_utc": "2024-10-29T23:59:59.999000+00:00",
-                  "holding_days": 12,
-                  "funding_pnl": 1.75306,
-                  "return_percent": -0.13805,
+                  "exit_utc": "2024-11-18T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 5.76434,
+                  "return_percent": 0.08202,
+                  "reason": "MAX_HOLD"
+                },
+                {
+                  "symbol": "DOGE",
+                  "entry_utc": "2024-11-19T00:00:00+00:00",
+                  "exit_utc": "2024-11-28T23:59:59.999000+00:00",
+                  "holding_days": 11,
+                  "funding_pnl": 3.5495,
+                  "return_percent": 0.04618,
                   "reason": "WINDOW_END"
                 }
               ]
             },
             {
-              "closed_trades": 30,
-              "wins": 4,
-              "losses": 26,
-              "win_rate_percent": 13.33,
-              "net_return_percent": -5.374,
-              "profit_factor": 0.1058,
-              "average_return_bps": -18.3837,
-              "max_drawdown_percent": 5.9558,
-              "active_days": 327,
-              "time_in_market_percent": 89.84,
+              "closed_trades": 31,
+              "wins": 3,
+              "losses": 28,
+              "win_rate_percent": 9.68,
+              "net_return_percent": -5.8745,
+              "profit_factor": 0.0669,
+              "average_return_bps": -19.501,
+              "max_drawdown_percent": 6.2483,
+              "active_days": 325,
+              "time_in_market_percent": 89.29,
               "recent_trades": [
-                {
-                  "symbol": "LTC",
-                  "entry_utc": "2025-03-18T00:00:00+00:00",
-                  "exit_utc": "2025-03-19T00:00:00+00:00",
-                  "holding_days": 1,
-                  "funding_pnl": -0.037215,
-                  "return_percent": -0.30996,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "LTC",
-                  "entry_utc": "2025-03-20T00:00:00+00:00",
-                  "exit_utc": "2025-03-23T00:00:00+00:00",
-                  "holding_days": 3,
-                  "funding_pnl": 0.142435,
-                  "return_percent": -0.29145,
-                  "reason": "FUNDING_DECAY"
-                },
                 {
                   "symbol": "LTC",
                   "entry_utc": "2025-03-24T00:00:00+00:00",
@@ -597,10 +570,28 @@
                 {
                   "symbol": "DOGE",
                   "entry_utc": "2025-10-24T00:00:00+00:00",
-                  "exit_utc": "2025-10-28T23:59:59.999000+00:00",
+                  "exit_utc": "2025-10-30T00:00:00+00:00",
                   "holding_days": 6,
                   "funding_pnl": 0.394535,
-                  "return_percent": -0.2517,
+                  "return_percent": -0.25575,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "BTC",
+                  "entry_utc": "2025-11-01T00:00:00+00:00",
+                  "exit_utc": "2025-11-26T00:00:00+00:00",
+                  "holding_days": 25,
+                  "funding_pnl": 2.05696,
+                  "return_percent": -0.06142,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "LINK",
+                  "entry_utc": "2025-11-27T00:00:00+00:00",
+                  "exit_utc": "2025-11-27T23:59:59.999000+00:00",
+                  "holding_days": 2,
+                  "funding_pnl": 0.1953,
+                  "return_percent": -0.24567,
                   "reason": "WINDOW_END"
                 }
               ]
@@ -616,35 +607,17 @@
           },
           "discovery_passed": false,
           "holdout": {
-            "closed_trades": 39,
-            "wins": 0,
-            "losses": 39,
-            "win_rate_percent": 0.0,
-            "net_return_percent": -9.1039,
-            "profit_factor": 0.0,
-            "average_return_bps": -24.4424,
-            "max_drawdown_percent": 9.1039,
-            "active_days": 290,
-            "time_in_market_percent": 79.67,
+            "closed_trades": 37,
+            "wins": 1,
+            "losses": 36,
+            "win_rate_percent": 2.7,
+            "net_return_percent": -8.5073,
+            "profit_factor": 0.0028,
+            "average_return_bps": -23.9974,
+            "max_drawdown_percent": 8.5073,
+            "active_days": 288,
+            "time_in_market_percent": 79.12,
             "recent_trades": [
-              {
-                "symbol": "LINK",
-                "entry_utc": "2026-03-31T00:00:00+00:00",
-                "exit_utc": "2026-04-03T00:00:00+00:00",
-                "holding_days": 3,
-                "funding_pnl": 0.199795,
-                "return_percent": -0.32068,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "ADA",
-                "entry_utc": "2026-04-04T00:00:00+00:00",
-                "exit_utc": "2026-04-08T00:00:00+00:00",
-                "holding_days": 4,
-                "funding_pnl": 0.23833,
-                "return_percent": -0.30649,
-                "reason": "FUNDING_DECAY"
-              },
               {
                 "symbol": "SOL",
                 "entry_utc": "2026-04-09T00:00:00+00:00",
@@ -801,10 +774,28 @@
               {
                 "symbol": "BTC",
                 "entry_utc": "2026-10-19T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 13,
-                "funding_pnl": 1.3035,
-                "return_percent": -0.14708,
+                "exit_utc": "2026-11-18T00:00:00+00:00",
+                "holding_days": 30,
+                "funding_pnl": 2.95954,
+                "return_percent": 0.02501,
+                "reason": "MAX_HOLD"
+              },
+              {
+                "symbol": "ADA",
+                "entry_utc": "2026-11-19T00:00:00+00:00",
+                "exit_utc": "2026-11-21T00:00:00+00:00",
+                "holding_days": 2,
+                "funding_pnl": -0.124575,
+                "return_percent": -0.26944,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "BTC",
+                "entry_utc": "2026-11-26T00:00:00+00:00",
+                "exit_utc": "2026-11-30T23:59:59.999000+00:00",
+                "holding_days": 5,
+                "funding_pnl": 0.440335,
+                "return_percent": -0.25515,
                 "reason": "WINDOW_END"
               }
             ]
@@ -869,42 +860,42 @@
           },
           "discovery_passed": false,
           "holdout": {
-            "closed_trades": 6,
+            "closed_trades": 9,
             "wins": 1,
-            "losses": 5,
-            "win_rate_percent": 16.67,
-            "net_return_percent": -1.1867,
-            "profit_factor": 0.0022,
-            "average_return_bps": -19.8714,
-            "max_drawdown_percent": 1.1867,
-            "active_days": 53,
-            "time_in_market_percent": 14.56,
+            "losses": 8,
+            "win_rate_percent": 11.11,
+            "net_return_percent": -1.8672,
+            "profit_factor": 0.0041,
+            "average_return_bps": -20.9152,
+            "max_drawdown_percent": 1.8672,
+            "active_days": 73,
+            "time_in_market_percent": 20.05,
             "recent_trades": [
               {
-                "symbol": "LINK",
-                "entry_utc": "2026-09-03T00:00:00+00:00",
-                "exit_utc": "2026-09-09T00:00:00+00:00",
-                "holding_days": 6,
-                "funding_pnl": 0.53682,
-                "return_percent": -0.25848,
+                "symbol": "XRP",
+                "entry_utc": "2026-09-04T00:00:00+00:00",
+                "exit_utc": "2026-09-11T00:00:00+00:00",
+                "holding_days": 7,
+                "funding_pnl": 0.514067,
+                "return_percent": -0.21181,
                 "reason": "FUNDING_DECAY"
               },
               {
-                "symbol": "ADA",
-                "entry_utc": "2026-09-10T00:00:00+00:00",
-                "exit_utc": "2026-09-12T00:00:00+00:00",
-                "holding_days": 2,
-                "funding_pnl": 0.032446,
-                "return_percent": -0.26798,
+                "symbol": "LTC",
+                "entry_utc": "2026-09-12T00:00:00+00:00",
+                "exit_utc": "2026-09-13T00:00:00+00:00",
+                "holding_days": 1,
+                "funding_pnl": -0.03414,
+                "return_percent": -0.31415,
                 "reason": "FUNDING_DECAY"
               },
               {
                 "symbol": "DOGE",
-                "entry_utc": "2026-09-13T00:00:00+00:00",
+                "entry_utc": "2026-09-14T00:00:00+00:00",
                 "exit_utc": "2026-10-10T00:00:00+00:00",
-                "holding_days": 27,
-                "funding_pnl": 2.920145,
-                "return_percent": 0.00268,
+                "holding_days": 26,
+                "funding_pnl": 2.799597,
+                "return_percent": -0.03323,
                 "reason": "FUNDING_DECAY"
               },
               {
@@ -928,10 +919,37 @@
               {
                 "symbol": "BTC",
                 "entry_utc": "2026-10-20T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 13,
-                "funding_pnl": 1.469893,
-                "return_percent": -0.15683,
+                "exit_utc": "2026-11-16T00:00:00+00:00",
+                "holding_days": 27,
+                "funding_pnl": 2.703094,
+                "return_percent": 0.00775,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LTC",
+                "entry_utc": "2026-11-18T00:00:00+00:00",
+                "exit_utc": "2026-11-21T00:00:00+00:00",
+                "holding_days": 3,
+                "funding_pnl": 0.152481,
+                "return_percent": -0.24479,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LTC",
+                "entry_utc": "2026-11-26T00:00:00+00:00",
+                "exit_utc": "2026-11-29T00:00:00+00:00",
+                "holding_days": 3,
+                "funding_pnl": 0.131471,
+                "return_percent": -0.30298,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LTC",
+                "entry_utc": "2026-12-01T00:00:00+00:00",
+                "exit_utc": "2026-11-30T23:59:59.999000+00:00",
+                "holding_days": 1,
+                "funding_pnl": 0.057631,
+                "return_percent": -0.27148,
                 "reason": "WINDOW_END"
               }
             ]
@@ -955,71 +973,17 @@
       "venues": {
         "BINANCE": {
           "discovery": {
-            "closed_trades": 89,
+            "closed_trades": 92,
             "wins": 21,
-            "losses": 68,
-            "win_rate_percent": 23.6,
-            "net_return_percent": -3.3839,
-            "profit_factor": 0.5489,
-            "average_return_bps": -3.8524,
-            "max_drawdown_percent": 6.3964,
-            "active_days": 670,
-            "time_in_market_percent": 96.13,
+            "losses": 71,
+            "win_rate_percent": 22.83,
+            "net_return_percent": -3.7906,
+            "profit_factor": 0.509,
+            "average_return_bps": -4.1865,
+            "max_drawdown_percent": 6.753,
+            "active_days": 695,
+            "time_in_market_percent": 95.86,
             "recent_trades": [
-              {
-                "symbol": "XRP",
-                "entry_utc": "2025-06-08T00:00:00+00:00",
-                "exit_utc": "2025-06-14T00:00:00+00:00",
-                "holding_days": 6,
-                "funding_pnl": 0.221615,
-                "return_percent": -0.13009,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "LTC",
-                "entry_utc": "2025-06-15T00:00:00+00:00",
-                "exit_utc": "2025-06-23T00:00:00+00:00",
-                "holding_days": 8,
-                "funding_pnl": 0.23143,
-                "return_percent": -0.12145,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "LTC",
-                "entry_utc": "2025-06-25T00:00:00+00:00",
-                "exit_utc": "2025-06-28T00:00:00+00:00",
-                "holding_days": 3,
-                "funding_pnl": 0.068698,
-                "return_percent": -0.14017,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "SOL",
-                "entry_utc": "2025-06-29T00:00:00+00:00",
-                "exit_utc": "2025-07-03T00:00:00+00:00",
-                "holding_days": 4,
-                "funding_pnl": 0.078863,
-                "return_percent": -0.14133,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "DOGE",
-                "entry_utc": "2025-06-15T00:00:00+00:00",
-                "exit_utc": "2025-07-06T00:00:00+00:00",
-                "holding_days": 21,
-                "funding_pnl": 0.610787,
-                "return_percent": -0.08084,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "XRP",
-                "entry_utc": "2025-07-04T00:00:00+00:00",
-                "exit_utc": "2025-08-02T00:00:00+00:00",
-                "holding_days": 29,
-                "funding_pnl": 1.90579,
-                "return_percent": 0.01738,
-                "reason": "FUNDING_DECAY"
-              },
               {
                 "symbol": "ETH",
                 "entry_utc": "2025-07-07T00:00:00+00:00",
@@ -1140,45 +1104,81 @@
               {
                 "symbol": "DOGE",
                 "entry_utc": "2025-10-24T00:00:00+00:00",
-                "exit_utc": "2025-10-28T23:59:59.999000+00:00",
+                "exit_utc": "2025-10-30T00:00:00+00:00",
                 "holding_days": 6,
                 "funding_pnl": 0.197268,
-                "return_percent": -0.12585,
+                "return_percent": -0.12787,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2025-11-02T00:00:00+00:00",
+                "exit_utc": "2025-11-04T00:00:00+00:00",
+                "holding_days": 2,
+                "funding_pnl": 0.03447,
+                "return_percent": -0.14036,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "ADA",
+                "entry_utc": "2025-11-05T00:00:00+00:00",
+                "exit_utc": "2025-11-17T00:00:00+00:00",
+                "holding_days": 12,
+                "funding_pnl": 0.315232,
+                "return_percent": -0.11258,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "BTC",
+                "entry_utc": "2025-11-01T00:00:00+00:00",
+                "exit_utc": "2025-11-26T00:00:00+00:00",
+                "holding_days": 25,
+                "funding_pnl": 1.02848,
+                "return_percent": -0.03071,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "ADA",
+                "entry_utc": "2025-11-18T00:00:00+00:00",
+                "exit_utc": "2025-11-26T00:00:00+00:00",
+                "holding_days": 8,
+                "funding_pnl": 0.307675,
+                "return_percent": -0.12614,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2025-11-27T00:00:00+00:00",
+                "exit_utc": "2025-11-27T23:59:59.999000+00:00",
+                "holding_days": 2,
+                "funding_pnl": 0.09765,
+                "return_percent": -0.12283,
+                "reason": "WINDOW_END"
+              },
+              {
+                "symbol": "ADA",
+                "entry_utc": "2025-11-27T00:00:00+00:00",
+                "exit_utc": "2025-11-27T23:59:59.999000+00:00",
+                "holding_days": 2,
+                "funding_pnl": 0.068505,
+                "return_percent": -0.14263,
                 "reason": "WINDOW_END"
               }
             ]
           },
           "discovery_segments": [
             {
-              "closed_trades": 37,
-              "wins": 14,
-              "losses": 23,
-              "win_rate_percent": 37.84,
-              "net_return_percent": 0.8839,
-              "profit_factor": 1.3495,
-              "average_return_bps": 2.4047,
-              "max_drawdown_percent": 2.2617,
-              "active_days": 323,
-              "time_in_market_percent": 97.0,
+              "closed_trades": 36,
+              "wins": 17,
+              "losses": 19,
+              "win_rate_percent": 47.22,
+              "net_return_percent": 1.3996,
+              "profit_factor": 1.7016,
+              "average_return_bps": 3.8835,
+              "max_drawdown_percent": 1.8284,
+              "active_days": 350,
+              "time_in_market_percent": 96.95,
               "recent_trades": [
-                {
-                  "symbol": "XRP",
-                  "entry_utc": "2024-06-13T00:00:00+00:00",
-                  "exit_utc": "2024-07-06T00:00:00+00:00",
-                  "holding_days": 23,
-                  "funding_pnl": 1.32557,
-                  "return_percent": 0.00867,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "XRP",
-                  "entry_utc": "2024-07-07T00:00:00+00:00",
-                  "exit_utc": "2024-07-27T00:00:00+00:00",
-                  "holding_days": 20,
-                  "funding_pnl": 1.006753,
-                  "return_percent": -0.08646,
-                  "reason": "FUNDING_DECAY"
-                },
                 {
                   "symbol": "XRP",
                   "entry_utc": "2024-07-28T00:00:00+00:00",
@@ -1326,89 +1326,53 @@
                 {
                   "symbol": "XRP",
                   "entry_utc": "2024-10-19T00:00:00+00:00",
-                  "exit_utc": "2024-10-29T23:59:59.999000+00:00",
-                  "holding_days": 12,
-                  "funding_pnl": 0.87653,
-                  "return_percent": -0.06903,
-                  "reason": "WINDOW_END"
+                  "exit_utc": "2024-11-18T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 2.88217,
+                  "return_percent": 0.04101,
+                  "reason": "MAX_HOLD"
                 },
                 {
                   "symbol": "LTC",
                   "entry_utc": "2024-10-19T00:00:00+00:00",
-                  "exit_utc": "2024-10-29T23:59:59.999000+00:00",
-                  "holding_days": 12,
-                  "funding_pnl": 0.840165,
-                  "return_percent": -0.07728,
+                  "exit_utc": "2024-11-18T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 2.645987,
+                  "return_percent": 0.07076,
+                  "reason": "MAX_HOLD"
+                },
+                {
+                  "symbol": "DOGE",
+                  "entry_utc": "2024-11-19T00:00:00+00:00",
+                  "exit_utc": "2024-11-28T23:59:59.999000+00:00",
+                  "holding_days": 11,
+                  "funding_pnl": 1.77475,
+                  "return_percent": 0.02309,
+                  "reason": "WINDOW_END"
+                },
+                {
+                  "symbol": "BTC",
+                  "entry_utc": "2024-11-19T00:00:00+00:00",
+                  "exit_utc": "2024-11-28T23:59:59.999000+00:00",
+                  "holding_days": 11,
+                  "funding_pnl": 1.283335,
+                  "return_percent": -0.02724,
                   "reason": "WINDOW_END"
                 }
               ]
             },
             {
-              "closed_trades": 55,
-              "wins": 6,
-              "losses": 49,
-              "win_rate_percent": 10.91,
-              "net_return_percent": -4.8229,
-              "profit_factor": 0.1085,
-              "average_return_bps": -8.9801,
-              "max_drawdown_percent": 5.3414,
-              "active_days": 347,
-              "time_in_market_percent": 95.33,
+              "closed_trades": 58,
+              "wins": 4,
+              "losses": 54,
+              "win_rate_percent": 6.9,
+              "net_return_percent": -5.4307,
+              "profit_factor": 0.0558,
+              "average_return_bps": -9.6204,
+              "max_drawdown_percent": 5.7145,
+              "active_days": 345,
+              "time_in_market_percent": 94.78,
               "recent_trades": [
-                {
-                  "symbol": "XRP",
-                  "entry_utc": "2025-06-08T00:00:00+00:00",
-                  "exit_utc": "2025-06-14T00:00:00+00:00",
-                  "holding_days": 6,
-                  "funding_pnl": 0.221615,
-                  "return_percent": -0.13009,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "LTC",
-                  "entry_utc": "2025-06-15T00:00:00+00:00",
-                  "exit_utc": "2025-06-23T00:00:00+00:00",
-                  "holding_days": 8,
-                  "funding_pnl": 0.23143,
-                  "return_percent": -0.12145,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "LTC",
-                  "entry_utc": "2025-06-25T00:00:00+00:00",
-                  "exit_utc": "2025-06-28T00:00:00+00:00",
-                  "holding_days": 3,
-                  "funding_pnl": 0.068698,
-                  "return_percent": -0.14017,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "SOL",
-                  "entry_utc": "2025-06-29T00:00:00+00:00",
-                  "exit_utc": "2025-07-03T00:00:00+00:00",
-                  "holding_days": 4,
-                  "funding_pnl": 0.078863,
-                  "return_percent": -0.14133,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "DOGE",
-                  "entry_utc": "2025-06-15T00:00:00+00:00",
-                  "exit_utc": "2025-07-06T00:00:00+00:00",
-                  "holding_days": 21,
-                  "funding_pnl": 0.610787,
-                  "return_percent": -0.08084,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "XRP",
-                  "entry_utc": "2025-07-04T00:00:00+00:00",
-                  "exit_utc": "2025-08-02T00:00:00+00:00",
-                  "holding_days": 29,
-                  "funding_pnl": 1.90579,
-                  "return_percent": 0.01738,
-                  "reason": "FUNDING_DECAY"
-                },
                 {
                   "symbol": "ETH",
                   "entry_utc": "2025-07-07T00:00:00+00:00",
@@ -1529,10 +1493,64 @@
                 {
                   "symbol": "DOGE",
                   "entry_utc": "2025-10-24T00:00:00+00:00",
-                  "exit_utc": "2025-10-28T23:59:59.999000+00:00",
+                  "exit_utc": "2025-10-30T00:00:00+00:00",
                   "holding_days": 6,
                   "funding_pnl": 0.197268,
-                  "return_percent": -0.12585,
+                  "return_percent": -0.12787,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "LINK",
+                  "entry_utc": "2025-11-02T00:00:00+00:00",
+                  "exit_utc": "2025-11-04T00:00:00+00:00",
+                  "holding_days": 2,
+                  "funding_pnl": 0.03447,
+                  "return_percent": -0.14036,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "ADA",
+                  "entry_utc": "2025-11-05T00:00:00+00:00",
+                  "exit_utc": "2025-11-17T00:00:00+00:00",
+                  "holding_days": 12,
+                  "funding_pnl": 0.315232,
+                  "return_percent": -0.11258,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "BTC",
+                  "entry_utc": "2025-11-01T00:00:00+00:00",
+                  "exit_utc": "2025-11-26T00:00:00+00:00",
+                  "holding_days": 25,
+                  "funding_pnl": 1.02848,
+                  "return_percent": -0.03071,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "ADA",
+                  "entry_utc": "2025-11-18T00:00:00+00:00",
+                  "exit_utc": "2025-11-26T00:00:00+00:00",
+                  "holding_days": 8,
+                  "funding_pnl": 0.307675,
+                  "return_percent": -0.12614,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "LINK",
+                  "entry_utc": "2025-11-27T00:00:00+00:00",
+                  "exit_utc": "2025-11-27T23:59:59.999000+00:00",
+                  "holding_days": 2,
+                  "funding_pnl": 0.09765,
+                  "return_percent": -0.12283,
+                  "reason": "WINDOW_END"
+                },
+                {
+                  "symbol": "ADA",
+                  "entry_utc": "2025-11-27T00:00:00+00:00",
+                  "exit_utc": "2025-11-27T23:59:59.999000+00:00",
+                  "holding_days": 2,
+                  "funding_pnl": 0.068505,
+                  "return_percent": -0.14263,
                   "reason": "WINDOW_END"
                 }
               ]
@@ -1548,62 +1566,17 @@
           },
           "discovery_passed": false,
           "holdout": {
-            "closed_trades": 78,
-            "wins": 0,
-            "losses": 78,
-            "win_rate_percent": 0.0,
-            "net_return_percent": -9.2615,
-            "profit_factor": 0.0,
-            "average_return_bps": -12.4515,
-            "max_drawdown_percent": 9.2615,
-            "active_days": 317,
-            "time_in_market_percent": 87.09,
+            "closed_trades": 76,
+            "wins": 1,
+            "losses": 75,
+            "win_rate_percent": 1.32,
+            "net_return_percent": -8.9766,
+            "profit_factor": 0.0013,
+            "average_return_bps": -12.3669,
+            "max_drawdown_percent": 8.9766,
+            "active_days": 314,
+            "time_in_market_percent": 86.26,
             "recent_trades": [
-              {
-                "symbol": "ADA",
-                "entry_utc": "2026-06-12T00:00:00+00:00",
-                "exit_utc": "2026-06-15T00:00:00+00:00",
-                "holding_days": 3,
-                "funding_pnl": -0.054862,
-                "return_percent": -0.19238,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "DOGE",
-                "entry_utc": "2026-06-16T00:00:00+00:00",
-                "exit_utc": "2026-06-17T00:00:00+00:00",
-                "holding_days": 1,
-                "funding_pnl": -0.009788,
-                "return_percent": -0.15281,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "LINK",
-                "entry_utc": "2026-06-16T00:00:00+00:00",
-                "exit_utc": "2026-06-19T00:00:00+00:00",
-                "holding_days": 3,
-                "funding_pnl": 0.0679,
-                "return_percent": -0.14918,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "BTC",
-                "entry_utc": "2026-06-27T00:00:00+00:00",
-                "exit_utc": "2026-07-27T00:00:00+00:00",
-                "holding_days": 30,
-                "funding_pnl": 1.309582,
-                "return_percent": -0.02683,
-                "reason": "MAX_HOLD"
-              },
-              {
-                "symbol": "LINK",
-                "entry_utc": "2026-06-27T00:00:00+00:00",
-                "exit_utc": "2026-07-27T00:00:00+00:00",
-                "holding_days": 30,
-                "funding_pnl": 1.18744,
-                "return_percent": -0.06057,
-                "reason": "MAX_HOLD"
-              },
               {
                 "symbol": "SOL",
                 "entry_utc": "2026-07-28T00:00:00+00:00",
@@ -1731,12 +1704,57 @@
                 "reason": "FUNDING_DECAY"
               },
               {
+                "symbol": "XRP",
+                "entry_utc": "2026-11-01T00:00:00+00:00",
+                "exit_utc": "2026-11-16T00:00:00+00:00",
+                "holding_days": 15,
+                "funding_pnl": 0.834712,
+                "return_percent": -0.04722,
+                "reason": "FUNDING_DECAY"
+              },
+              {
                 "symbol": "BTC",
                 "entry_utc": "2026-10-19T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 13,
-                "funding_pnl": 0.65175,
-                "return_percent": -0.07354,
+                "exit_utc": "2026-11-18T00:00:00+00:00",
+                "holding_days": 30,
+                "funding_pnl": 1.47977,
+                "return_percent": 0.01251,
+                "reason": "MAX_HOLD"
+              },
+              {
+                "symbol": "ADA",
+                "entry_utc": "2026-11-19T00:00:00+00:00",
+                "exit_utc": "2026-11-21T00:00:00+00:00",
+                "holding_days": 2,
+                "funding_pnl": -0.062288,
+                "return_percent": -0.13472,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "BTC",
+                "entry_utc": "2026-11-19T00:00:00+00:00",
+                "exit_utc": "2026-11-22T00:00:00+00:00",
+                "holding_days": 3,
+                "funding_pnl": 0.050118,
+                "return_percent": -0.14363,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "BTC",
+                "entry_utc": "2026-11-26T00:00:00+00:00",
+                "exit_utc": "2026-11-30T23:59:59.999000+00:00",
+                "holding_days": 5,
+                "funding_pnl": 0.220168,
+                "return_percent": -0.12758,
+                "reason": "WINDOW_END"
+              },
+              {
+                "symbol": "ETH",
+                "entry_utc": "2026-11-26T00:00:00+00:00",
+                "exit_utc": "2026-11-30T23:59:59.999000+00:00",
+                "holding_days": 5,
+                "funding_pnl": 0.17455,
+                "return_percent": -0.13469,
                 "reason": "WINDOW_END"
               }
             ]
@@ -1801,42 +1819,33 @@
           },
           "discovery_passed": false,
           "holdout": {
-            "closed_trades": 13,
-            "wins": 1,
-            "losses": 12,
-            "win_rate_percent": 7.69,
-            "net_return_percent": -1.477,
-            "profit_factor": 0.0009,
-            "average_return_bps": -11.439,
-            "max_drawdown_percent": 1.477,
-            "active_days": 58,
-            "time_in_market_percent": 15.93,
+            "closed_trades": 17,
+            "wins": 2,
+            "losses": 15,
+            "win_rate_percent": 11.76,
+            "net_return_percent": -1.8125,
+            "profit_factor": 0.0028,
+            "average_return_bps": -10.7528,
+            "max_drawdown_percent": 1.8125,
+            "active_days": 80,
+            "time_in_market_percent": 21.98,
             "recent_trades": [
               {
-                "symbol": "LINK",
-                "entry_utc": "2026-09-03T00:00:00+00:00",
-                "exit_utc": "2026-09-09T00:00:00+00:00",
-                "holding_days": 6,
-                "funding_pnl": 0.26841,
-                "return_percent": -0.12924,
-                "reason": "FUNDING_DECAY"
-              },
-              {
                 "symbol": "XRP",
-                "entry_utc": "2026-09-03T00:00:00+00:00",
+                "entry_utc": "2026-09-04T00:00:00+00:00",
                 "exit_utc": "2026-09-11T00:00:00+00:00",
-                "holding_days": 8,
-                "funding_pnl": 0.332033,
-                "return_percent": -0.11199,
+                "holding_days": 7,
+                "funding_pnl": 0.257033,
+                "return_percent": -0.1059,
                 "reason": "FUNDING_DECAY"
               },
               {
                 "symbol": "ADA",
-                "entry_utc": "2026-09-10T00:00:00+00:00",
+                "entry_utc": "2026-09-04T00:00:00+00:00",
                 "exit_utc": "2026-09-12T00:00:00+00:00",
-                "holding_days": 2,
-                "funding_pnl": 0.016223,
-                "return_percent": -0.13399,
+                "holding_days": 8,
+                "funding_pnl": 0.427562,
+                "return_percent": -0.06827,
                 "reason": "FUNDING_DECAY"
               },
               {
@@ -1912,21 +1921,66 @@
                 "reason": "FUNDING_DECAY"
               },
               {
+                "symbol": "DOGE",
+                "entry_utc": "2026-11-01T00:00:00+00:00",
+                "exit_utc": "2026-11-15T00:00:00+00:00",
+                "holding_days": 14,
+                "funding_pnl": 0.425104,
+                "return_percent": -0.0887,
+                "reason": "FUNDING_DECAY"
+              },
+              {
                 "symbol": "BTC",
                 "entry_utc": "2026-10-20T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 13,
-                "funding_pnl": 0.734946,
-                "return_percent": -0.07842,
+                "exit_utc": "2026-11-16T00:00:00+00:00",
+                "holding_days": 27,
+                "funding_pnl": 1.351547,
+                "return_percent": 0.00388,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LTC",
+                "entry_utc": "2026-11-18T00:00:00+00:00",
+                "exit_utc": "2026-11-21T00:00:00+00:00",
+                "holding_days": 3,
+                "funding_pnl": 0.076241,
+                "return_percent": -0.1224,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2026-11-20T00:00:00+00:00",
+                "exit_utc": "2026-11-21T00:00:00+00:00",
+                "holding_days": 1,
+                "funding_pnl": -0.007999,
+                "return_percent": -0.14375,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LTC",
+                "entry_utc": "2026-11-26T00:00:00+00:00",
+                "exit_utc": "2026-11-29T00:00:00+00:00",
+                "holding_days": 3,
+                "funding_pnl": 0.065735,
+                "return_percent": -0.15149,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "ETH",
+                "entry_utc": "2026-11-26T00:00:00+00:00",
+                "exit_utc": "2026-11-30T23:59:59.999000+00:00",
+                "holding_days": 6,
+                "funding_pnl": 0.177819,
+                "return_percent": -0.1333,
                 "reason": "WINDOW_END"
               },
               {
-                "symbol": "DOGE",
-                "entry_utc": "2026-11-01T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
+                "symbol": "LTC",
+                "entry_utc": "2026-12-01T00:00:00+00:00",
+                "exit_utc": "2026-11-30T23:59:59.999000+00:00",
                 "holding_days": 1,
-                "funding_pnl": 0.021826,
-                "return_percent": -0.15113,
+                "funding_pnl": 0.028816,
+                "return_percent": -0.13574,
                 "reason": "WINDOW_END"
               }
             ]
@@ -1950,44 +2004,17 @@
       "venues": {
         "BINANCE": {
           "discovery": {
-            "closed_trades": 64,
-            "wins": 20,
-            "losses": 44,
-            "win_rate_percent": 31.25,
-            "net_return_percent": -0.4605,
-            "profit_factor": 0.9003,
-            "average_return_bps": -0.7034,
-            "max_drawdown_percent": 3.5981,
-            "active_days": 558,
-            "time_in_market_percent": 80.06,
+            "closed_trades": 66,
+            "wins": 21,
+            "losses": 45,
+            "win_rate_percent": 31.82,
+            "net_return_percent": -0.8609,
+            "profit_factor": 0.8197,
+            "average_return_bps": -1.2942,
+            "max_drawdown_percent": 3.8233,
+            "active_days": 575,
+            "time_in_market_percent": 79.31,
             "recent_trades": [
-              {
-                "symbol": "LINK",
-                "entry_utc": "2025-05-03T00:00:00+00:00",
-                "exit_utc": "2025-05-05T00:00:00+00:00",
-                "holding_days": 2,
-                "funding_pnl": 0.007937,
-                "return_percent": -0.12636,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "LTC",
-                "entry_utc": "2025-05-08T00:00:00+00:00",
-                "exit_utc": "2025-05-21T00:00:00+00:00",
-                "holding_days": 13,
-                "funding_pnl": 0.672993,
-                "return_percent": -0.07317,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "LTC",
-                "entry_utc": "2025-05-23T00:00:00+00:00",
-                "exit_utc": "2025-05-25T00:00:00+00:00",
-                "holding_days": 2,
-                "funding_pnl": 0.072668,
-                "return_percent": -0.13131,
-                "reason": "FUNDING_DECAY"
-              },
               {
                 "symbol": "XRP",
                 "entry_utc": "2025-05-10T00:00:00+00:00",
@@ -2140,56 +2167,65 @@
                 "funding_pnl": 0.120932,
                 "return_percent": -0.13739,
                 "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2025-11-02T00:00:00+00:00",
+                "exit_utc": "2025-11-04T00:00:00+00:00",
+                "holding_days": 2,
+                "funding_pnl": 0.03447,
+                "return_percent": -0.14036,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2025-11-08T00:00:00+00:00",
+                "exit_utc": "2025-11-15T00:00:00+00:00",
+                "holding_days": 7,
+                "funding_pnl": 0.182737,
+                "return_percent": -0.10666,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "ADA",
+                "entry_utc": "2025-11-18T00:00:00+00:00",
+                "exit_utc": "2025-11-26T00:00:00+00:00",
+                "holding_days": 8,
+                "funding_pnl": 0.307675,
+                "return_percent": -0.12614,
+                "reason": "FUNDING_DECAY"
               }
             ]
           },
           "discovery_segments": [
             {
-              "closed_trades": 28,
-              "wins": 13,
-              "losses": 15,
-              "win_rate_percent": 46.43,
-              "net_return_percent": 1.9963,
-              "profit_factor": 2.4328,
-              "average_return_bps": 7.0908,
-              "max_drawdown_percent": 1.2188,
-              "active_days": 290,
-              "time_in_market_percent": 87.09,
+              "closed_trades": 29,
+              "wins": 17,
+              "losses": 12,
+              "win_rate_percent": 58.62,
+              "net_return_percent": 2.2296,
+              "profit_factor": 3.0,
+              "average_return_bps": 7.6297,
+              "max_drawdown_percent": 0.9452,
+              "active_days": 320,
+              "time_in_market_percent": 88.64,
               "recent_trades": [
                 {
-                  "symbol": "XRP",
-                  "entry_utc": "2024-04-05T00:00:00+00:00",
-                  "exit_utc": "2024-04-18T00:00:00+00:00",
-                  "holding_days": 13,
-                  "funding_pnl": 1.015357,
-                  "return_percent": -0.00932,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "DOGE",
-                  "entry_utc": "2024-04-05T00:00:00+00:00",
-                  "exit_utc": "2024-05-03T00:00:00+00:00",
-                  "holding_days": 28,
-                  "funding_pnl": 1.62456,
-                  "return_percent": 0.04444,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "SOL",
-                  "entry_utc": "2024-04-30T00:00:00+00:00",
-                  "exit_utc": "2024-05-05T00:00:00+00:00",
-                  "holding_days": 5,
-                  "funding_pnl": 0.112625,
-                  "return_percent": -0.14793,
-                  "reason": "FUNDING_DECAY"
+                  "symbol": "ETH",
+                  "entry_utc": "2024-04-07T00:00:00+00:00",
+                  "exit_utc": "2024-05-07T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 1.664975,
+                  "return_percent": 0.04182,
+                  "reason": "MAX_HOLD"
                 },
                 {
                   "symbol": "LINK",
-                  "entry_utc": "2024-05-07T00:00:00+00:00",
+                  "entry_utc": "2024-05-08T00:00:00+00:00",
                   "exit_utc": "2024-05-12T00:00:00+00:00",
-                  "holding_days": 5,
-                  "funding_pnl": 0.270943,
-                  "return_percent": -0.11423,
+                  "holding_days": 4,
+                  "funding_pnl": 0.195943,
+                  "return_percent": -0.12268,
                   "reason": "FUNDING_DECAY"
                 },
                 {
@@ -2321,62 +2357,53 @@
                 {
                   "symbol": "DOGE",
                   "entry_utc": "2024-10-07T00:00:00+00:00",
-                  "exit_utc": "2024-10-29T23:59:59.999000+00:00",
-                  "holding_days": 24,
-                  "funding_pnl": 1.531385,
-                  "return_percent": -0.05999,
-                  "reason": "WINDOW_END"
+                  "exit_utc": "2024-11-06T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 1.933535,
+                  "return_percent": 0.00496,
+                  "reason": "MAX_HOLD"
                 },
                 {
                   "symbol": "XRP",
                   "entry_utc": "2024-10-22T00:00:00+00:00",
-                  "exit_utc": "2024-10-29T23:59:59.999000+00:00",
-                  "holding_days": 9,
-                  "funding_pnl": 0.65153,
-                  "return_percent": -0.09622,
+                  "exit_utc": "2024-11-21T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 3.05395,
+                  "return_percent": 0.05531,
+                  "reason": "MAX_HOLD"
+                },
+                {
+                  "symbol": "DOGE",
+                  "entry_utc": "2024-11-07T00:00:00+00:00",
+                  "exit_utc": "2024-11-28T23:59:59.999000+00:00",
+                  "holding_days": 23,
+                  "funding_pnl": 3.362048,
+                  "return_percent": 0.06711,
+                  "reason": "WINDOW_END"
+                },
+                {
+                  "symbol": "ETH",
+                  "entry_utc": "2024-11-22T00:00:00+00:00",
+                  "exit_utc": "2024-11-28T23:59:59.999000+00:00",
+                  "holding_days": 8,
+                  "funding_pnl": 1.278847,
+                  "return_percent": -0.02556,
                   "reason": "WINDOW_END"
                 }
               ]
             },
             {
-              "closed_trades": 37,
-              "wins": 7,
-              "losses": 30,
-              "win_rate_percent": 18.92,
-              "net_return_percent": -2.6299,
-              "profit_factor": 0.1896,
-              "average_return_bps": -7.196,
-              "max_drawdown_percent": 3.1603,
-              "active_days": 266,
-              "time_in_market_percent": 73.08,
+              "closed_trades": 38,
+              "wins": 6,
+              "losses": 32,
+              "win_rate_percent": 15.79,
+              "net_return_percent": -3.1339,
+              "profit_factor": 0.1081,
+              "average_return_bps": -8.3727,
+              "max_drawdown_percent": 3.4689,
+              "active_days": 254,
+              "time_in_market_percent": 69.78,
               "recent_trades": [
-                {
-                  "symbol": "LINK",
-                  "entry_utc": "2025-05-03T00:00:00+00:00",
-                  "exit_utc": "2025-05-05T00:00:00+00:00",
-                  "holding_days": 2,
-                  "funding_pnl": 0.007937,
-                  "return_percent": -0.12636,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "LTC",
-                  "entry_utc": "2025-05-08T00:00:00+00:00",
-                  "exit_utc": "2025-05-21T00:00:00+00:00",
-                  "holding_days": 13,
-                  "funding_pnl": 0.672993,
-                  "return_percent": -0.07317,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "LTC",
-                  "entry_utc": "2025-05-23T00:00:00+00:00",
-                  "exit_utc": "2025-05-25T00:00:00+00:00",
-                  "holding_days": 2,
-                  "funding_pnl": 0.072668,
-                  "return_percent": -0.13131,
-                  "reason": "FUNDING_DECAY"
-                },
                 {
                   "symbol": "XRP",
                   "entry_utc": "2025-05-10T00:00:00+00:00",
@@ -2529,6 +2556,33 @@
                   "funding_pnl": 0.120932,
                   "return_percent": -0.13739,
                   "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "LINK",
+                  "entry_utc": "2025-11-02T00:00:00+00:00",
+                  "exit_utc": "2025-11-04T00:00:00+00:00",
+                  "holding_days": 2,
+                  "funding_pnl": 0.03447,
+                  "return_percent": -0.14036,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "LINK",
+                  "entry_utc": "2025-11-08T00:00:00+00:00",
+                  "exit_utc": "2025-11-15T00:00:00+00:00",
+                  "holding_days": 7,
+                  "funding_pnl": 0.182737,
+                  "return_percent": -0.10666,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "ADA",
+                  "entry_utc": "2025-11-18T00:00:00+00:00",
+                  "exit_utc": "2025-11-26T00:00:00+00:00",
+                  "holding_days": 8,
+                  "funding_pnl": 0.307675,
+                  "return_percent": -0.12614,
+                  "reason": "FUNDING_DECAY"
                 }
               ]
             }
@@ -2543,26 +2597,17 @@
           },
           "discovery_passed": false,
           "holdout": {
-            "closed_trades": 33,
+            "closed_trades": 32,
             "wins": 0,
-            "losses": 33,
+            "losses": 32,
             "win_rate_percent": 0.0,
-            "net_return_percent": -3.7351,
+            "net_return_percent": -3.46,
             "profit_factor": 0.0,
-            "average_return_bps": -11.528,
-            "max_drawdown_percent": 3.7351,
-            "active_days": 177,
-            "time_in_market_percent": 48.63,
+            "average_return_bps": -10.9969,
+            "max_drawdown_percent": 3.46,
+            "active_days": 183,
+            "time_in_market_percent": 50.27,
             "recent_trades": [
-              {
-                "symbol": "DOGE",
-                "entry_utc": "2026-04-17T00:00:00+00:00",
-                "exit_utc": "2026-04-20T00:00:00+00:00",
-                "holding_days": 3,
-                "funding_pnl": 0.030358,
-                "return_percent": -0.1393,
-                "reason": "FUNDING_DECAY"
-              },
               {
                 "symbol": "ADA",
                 "entry_utc": "2026-04-17T00:00:00+00:00",
@@ -2717,22 +2762,31 @@
                 "reason": "FUNDING_DECAY"
               },
               {
-                "symbol": "XRP",
-                "entry_utc": "2026-10-26T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 6,
-                "funding_pnl": 0.417458,
-                "return_percent": -0.1035,
-                "reason": "WINDOW_END"
-              },
-              {
                 "symbol": "SOL",
                 "entry_utc": "2026-10-29T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
+                "exit_utc": "2026-11-01T00:00:00+00:00",
                 "holding_days": 3,
                 "funding_pnl": 0.110823,
                 "return_percent": -0.12538,
-                "reason": "WINDOW_END"
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "XRP",
+                "entry_utc": "2026-10-26T00:00:00+00:00",
+                "exit_utc": "2026-11-16T00:00:00+00:00",
+                "holding_days": 21,
+                "funding_pnl": 1.25217,
+                "return_percent": -0.00037,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "BTC",
+                "entry_utc": "2026-11-02T00:00:00+00:00",
+                "exit_utc": "2026-11-22T00:00:00+00:00",
+                "holding_days": 20,
+                "funding_pnl": 0.84091,
+                "return_percent": -0.0507,
+                "reason": "FUNDING_DECAY"
               }
             ]
           },
@@ -2796,16 +2850,16 @@
           },
           "discovery_passed": false,
           "holdout": {
-            "closed_trades": 9,
+            "closed_trades": 11,
             "wins": 0,
-            "losses": 9,
+            "losses": 11,
             "win_rate_percent": 0.0,
-            "net_return_percent": -0.8965,
+            "net_return_percent": -1.0361,
             "profit_factor": 0.0,
-            "average_return_bps": -10.0003,
-            "max_drawdown_percent": 0.8965,
-            "active_days": 40,
-            "time_in_market_percent": 10.99,
+            "average_return_bps": -9.4633,
+            "max_drawdown_percent": 1.0361,
+            "active_days": 58,
+            "time_in_market_percent": 15.93,
             "recent_trades": [
               {
                 "symbol": "XRP",
@@ -2882,11 +2936,29 @@
               {
                 "symbol": "BTC",
                 "entry_utc": "2026-10-28T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 5,
-                "funding_pnl": 0.328376,
-                "return_percent": -0.11831,
-                "reason": "WINDOW_END"
+                "exit_utc": "2026-11-16T00:00:00+00:00",
+                "holding_days": 19,
+                "funding_pnl": 0.944977,
+                "return_percent": -0.03603,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "SOL",
+                "entry_utc": "2026-11-03T00:00:00+00:00",
+                "exit_utc": "2026-11-16T00:00:00+00:00",
+                "holding_days": 13,
+                "funding_pnl": 0.282021,
+                "return_percent": -0.10384,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2026-11-27T00:00:00+00:00",
+                "exit_utc": "2026-11-30T00:00:00+00:00",
+                "holding_days": 3,
+                "funding_pnl": 0.107905,
+                "return_percent": -0.11937,
+                "reason": "FUNDING_DECAY"
               }
             ]
           },
@@ -2909,44 +2981,17 @@
       "venues": {
         "BINANCE": {
           "discovery": {
-            "closed_trades": 88,
+            "closed_trades": 91,
             "wins": 31,
-            "losses": 57,
-            "win_rate_percent": 35.23,
-            "net_return_percent": 0.0156,
-            "profit_factor": 1.0057,
-            "average_return_bps": 0.0257,
-            "max_drawdown_percent": 3.0552,
-            "active_days": 558,
-            "time_in_market_percent": 80.06,
+            "losses": 60,
+            "win_rate_percent": 34.07,
+            "net_return_percent": -0.298,
+            "profit_factor": 0.9307,
+            "average_return_bps": -0.3204,
+            "max_drawdown_percent": 3.2716,
+            "active_days": 575,
+            "time_in_market_percent": 79.31,
             "recent_trades": [
-              {
-                "symbol": "XRP",
-                "entry_utc": "2025-06-12T00:00:00+00:00",
-                "exit_utc": "2025-06-14T00:00:00+00:00",
-                "holding_days": 2,
-                "funding_pnl": 0.000982,
-                "return_percent": -0.09961,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "SOL",
-                "entry_utc": "2025-06-12T00:00:00+00:00",
-                "exit_utc": "2025-06-14T00:00:00+00:00",
-                "holding_days": 2,
-                "funding_pnl": -0.001542,
-                "return_percent": -0.09966,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "LTC",
-                "entry_utc": "2025-07-04T00:00:00+00:00",
-                "exit_utc": "2025-07-06T00:00:00+00:00",
-                "holding_days": 2,
-                "funding_pnl": 0.037845,
-                "return_percent": -0.09335,
-                "reason": "FUNDING_DECAY"
-              },
               {
                 "symbol": "XRP",
                 "entry_utc": "2025-07-04T00:00:00+00:00",
@@ -3099,49 +3144,49 @@
                 "funding_pnl": 0.42914,
                 "return_percent": -0.04054,
                 "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2025-11-02T00:00:00+00:00",
+                "exit_utc": "2025-11-04T00:00:00+00:00",
+                "holding_days": 2,
+                "funding_pnl": 0.02298,
+                "return_percent": -0.09357,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2025-11-08T00:00:00+00:00",
+                "exit_utc": "2025-11-15T00:00:00+00:00",
+                "holding_days": 7,
+                "funding_pnl": 0.121825,
+                "return_percent": -0.07111,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "ADA",
+                "entry_utc": "2025-11-18T00:00:00+00:00",
+                "exit_utc": "2025-11-26T00:00:00+00:00",
+                "holding_days": 8,
+                "funding_pnl": 0.205117,
+                "return_percent": -0.0841,
+                "reason": "FUNDING_DECAY"
               }
             ]
           },
           "discovery_segments": [
             {
-              "closed_trades": 40,
-              "wins": 19,
-              "losses": 21,
-              "win_rate_percent": 47.5,
-              "net_return_percent": 2.0538,
-              "profit_factor": 2.6411,
-              "average_return_bps": 5.0963,
-              "max_drawdown_percent": 1.0795,
-              "active_days": 290,
-              "time_in_market_percent": 87.09,
+              "closed_trades": 43,
+              "wins": 24,
+              "losses": 19,
+              "win_rate_percent": 55.81,
+              "net_return_percent": 2.2389,
+              "profit_factor": 2.9225,
+              "average_return_bps": 5.1616,
+              "max_drawdown_percent": 0.9489,
+              "active_days": 320,
+              "time_in_market_percent": 88.64,
               "recent_trades": [
-                {
-                  "symbol": "DOGE",
-                  "entry_utc": "2024-06-07T00:00:00+00:00",
-                  "exit_utc": "2024-06-21T00:00:00+00:00",
-                  "holding_days": 14,
-                  "funding_pnl": 0.486608,
-                  "return_percent": -0.02379,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "XRP",
-                  "entry_utc": "2024-06-09T00:00:00+00:00",
-                  "exit_utc": "2024-07-06T00:00:00+00:00",
-                  "holding_days": 27,
-                  "funding_pnl": 1.083713,
-                  "return_percent": 0.02293,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "SOL",
-                  "entry_utc": "2024-06-14T00:00:00+00:00",
-                  "exit_utc": "2024-07-06T00:00:00+00:00",
-                  "holding_days": 22,
-                  "funding_pnl": 0.743877,
-                  "return_percent": -0.01696,
-                  "reason": "FUNDING_DECAY"
-                },
                 {
                   "symbol": "LTC",
                   "entry_utc": "2024-06-23T00:00:00+00:00",
@@ -3271,71 +3316,71 @@
                 {
                   "symbol": "DOGE",
                   "entry_utc": "2024-10-07T00:00:00+00:00",
-                  "exit_utc": "2024-10-29T23:59:59.999000+00:00",
-                  "holding_days": 24,
-                  "funding_pnl": 1.020923,
-                  "return_percent": -0.03999,
-                  "reason": "WINDOW_END"
+                  "exit_utc": "2024-11-06T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 1.289023,
+                  "return_percent": 0.00331,
+                  "reason": "MAX_HOLD"
                 },
                 {
                   "symbol": "LTC",
                   "entry_utc": "2024-10-09T00:00:00+00:00",
-                  "exit_utc": "2024-10-29T23:59:59.999000+00:00",
-                  "holding_days": 22,
-                  "funding_pnl": 0.997137,
-                  "return_percent": -0.01519,
-                  "reason": "WINDOW_END"
+                  "exit_utc": "2024-11-08T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 1.397137,
+                  "return_percent": 0.0194,
+                  "reason": "MAX_HOLD"
                 },
                 {
                   "symbol": "XRP",
                   "entry_utc": "2024-10-22T00:00:00+00:00",
-                  "exit_utc": "2024-10-29T23:59:59.999000+00:00",
-                  "holding_days": 9,
-                  "funding_pnl": 0.434353,
-                  "return_percent": -0.06415,
+                  "exit_utc": "2024-11-21T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 2.035967,
+                  "return_percent": 0.03688,
+                  "reason": "MAX_HOLD"
+                },
+                {
+                  "symbol": "DOGE",
+                  "entry_utc": "2024-11-07T00:00:00+00:00",
+                  "exit_utc": "2024-11-28T23:59:59.999000+00:00",
+                  "holding_days": 23,
+                  "funding_pnl": 2.241365,
+                  "return_percent": 0.04474,
+                  "reason": "WINDOW_END"
+                },
+                {
+                  "symbol": "BTC",
+                  "entry_utc": "2024-11-09T00:00:00+00:00",
+                  "exit_utc": "2024-11-28T23:59:59.999000+00:00",
+                  "holding_days": 21,
+                  "funding_pnl": 1.708045,
+                  "return_percent": 0.03977,
+                  "reason": "WINDOW_END"
+                },
+                {
+                  "symbol": "ETH",
+                  "entry_utc": "2024-11-22T00:00:00+00:00",
+                  "exit_utc": "2024-11-28T23:59:59.999000+00:00",
+                  "holding_days": 8,
+                  "funding_pnl": 0.852565,
+                  "return_percent": -0.01704,
                   "reason": "WINDOW_END"
                 }
               ]
             },
             {
               "closed_trades": 50,
-              "wins": 11,
-              "losses": 39,
-              "win_rate_percent": 22.0,
-              "net_return_percent": -2.1359,
-              "profit_factor": 0.254,
-              "average_return_bps": -4.3149,
-              "max_drawdown_percent": 2.7786,
-              "active_days": 266,
-              "time_in_market_percent": 73.08,
+              "wins": 8,
+              "losses": 42,
+              "win_rate_percent": 16.0,
+              "net_return_percent": -2.5656,
+              "profit_factor": 0.1499,
+              "average_return_bps": -5.1952,
+              "max_drawdown_percent": 2.9466,
+              "active_days": 254,
+              "time_in_market_percent": 69.78,
               "recent_trades": [
-                {
-                  "symbol": "XRP",
-                  "entry_utc": "2025-06-12T00:00:00+00:00",
-                  "exit_utc": "2025-06-14T00:00:00+00:00",
-                  "holding_days": 2,
-                  "funding_pnl": 0.000982,
-                  "return_percent": -0.09961,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "SOL",
-                  "entry_utc": "2025-06-12T00:00:00+00:00",
-                  "exit_utc": "2025-06-14T00:00:00+00:00",
-                  "holding_days": 2,
-                  "funding_pnl": -0.001542,
-                  "return_percent": -0.09966,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "LTC",
-                  "entry_utc": "2025-07-04T00:00:00+00:00",
-                  "exit_utc": "2025-07-06T00:00:00+00:00",
-                  "holding_days": 2,
-                  "funding_pnl": 0.037845,
-                  "return_percent": -0.09335,
-                  "reason": "FUNDING_DECAY"
-                },
                 {
                   "symbol": "XRP",
                   "entry_utc": "2025-07-04T00:00:00+00:00",
@@ -3488,6 +3533,33 @@
                   "funding_pnl": 0.42914,
                   "return_percent": -0.04054,
                   "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "LINK",
+                  "entry_utc": "2025-11-02T00:00:00+00:00",
+                  "exit_utc": "2025-11-04T00:00:00+00:00",
+                  "holding_days": 2,
+                  "funding_pnl": 0.02298,
+                  "return_percent": -0.09357,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "LINK",
+                  "entry_utc": "2025-11-08T00:00:00+00:00",
+                  "exit_utc": "2025-11-15T00:00:00+00:00",
+                  "holding_days": 7,
+                  "funding_pnl": 0.121825,
+                  "return_percent": -0.07111,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "ADA",
+                  "entry_utc": "2025-11-18T00:00:00+00:00",
+                  "exit_utc": "2025-11-26T00:00:00+00:00",
+                  "holding_days": 8,
+                  "funding_pnl": 0.205117,
+                  "return_percent": -0.0841,
+                  "reason": "FUNDING_DECAY"
                 }
               ]
             }
@@ -3495,33 +3567,24 @@
           "positive_segments": 1,
           "discovery_checks": {
             "trades": true,
-            "net_positive": true,
+            "net_positive": false,
             "profit_factor": false,
             "drawdown": true,
             "segments": false
           },
           "discovery_passed": false,
           "holdout": {
-            "closed_trades": 44,
+            "closed_trades": 43,
             "wins": 0,
-            "losses": 44,
+            "losses": 43,
             "win_rate_percent": 0.0,
-            "net_return_percent": -3.346,
+            "net_return_percent": -3.1143,
             "profit_factor": 0.0,
-            "average_return_bps": -7.7314,
-            "max_drawdown_percent": 3.346,
-            "active_days": 181,
-            "time_in_market_percent": 49.73,
+            "average_return_bps": -7.3545,
+            "max_drawdown_percent": 3.1143,
+            "active_days": 187,
+            "time_in_market_percent": 51.37,
             "recent_trades": [
-              {
-                "symbol": "LINK",
-                "entry_utc": "2026-05-07T00:00:00+00:00",
-                "exit_utc": "2026-05-17T00:00:00+00:00",
-                "holding_days": 10,
-                "funding_pnl": 0.278052,
-                "return_percent": -0.06764,
-                "reason": "FUNDING_DECAY"
-              },
               {
                 "symbol": "ADA",
                 "entry_utc": "2026-07-03T00:00:00+00:00",
@@ -3667,31 +3730,40 @@
                 "reason": "FUNDING_DECAY"
               },
               {
-                "symbol": "XRP",
-                "entry_utc": "2026-10-26T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 6,
-                "funding_pnl": 0.278305,
-                "return_percent": -0.069,
-                "reason": "WINDOW_END"
-              },
-              {
                 "symbol": "SOL",
                 "entry_utc": "2026-10-29T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
+                "exit_utc": "2026-11-01T00:00:00+00:00",
                 "holding_days": 3,
                 "funding_pnl": 0.073882,
                 "return_percent": -0.08358,
-                "reason": "WINDOW_END"
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "XRP",
+                "entry_utc": "2026-10-26T00:00:00+00:00",
+                "exit_utc": "2026-11-16T00:00:00+00:00",
+                "holding_days": 21,
+                "funding_pnl": 0.83478,
+                "return_percent": -0.00024,
+                "reason": "FUNDING_DECAY"
               },
               {
                 "symbol": "DOGE",
                 "entry_utc": "2026-10-29T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 3,
-                "funding_pnl": 0.09961,
-                "return_percent": -0.087,
-                "reason": "WINDOW_END"
+                "exit_utc": "2026-11-16T00:00:00+00:00",
+                "holding_days": 18,
+                "funding_pnl": 0.476532,
+                "return_percent": -0.03779,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "BTC",
+                "entry_utc": "2026-11-02T00:00:00+00:00",
+                "exit_utc": "2026-11-22T00:00:00+00:00",
+                "holding_days": 20,
+                "funding_pnl": 0.560607,
+                "return_percent": -0.0338,
+                "reason": "FUNDING_DECAY"
               }
             ]
           },
@@ -3755,16 +3827,16 @@
           },
           "discovery_passed": false,
           "holdout": {
-            "closed_trades": 13,
+            "closed_trades": 15,
             "wins": 0,
-            "losses": 13,
+            "losses": 15,
             "win_rate_percent": 0.0,
-            "net_return_percent": -0.9014,
+            "net_return_percent": -0.9542,
             "profit_factor": 0.0,
-            "average_return_bps": -6.9629,
-            "max_drawdown_percent": 0.9014,
-            "active_days": 41,
-            "time_in_market_percent": 11.26,
+            "average_return_bps": -6.3894,
+            "max_drawdown_percent": 0.9542,
+            "active_days": 59,
+            "time_in_market_percent": 16.21,
             "recent_trades": [
               {
                 "symbol": "XRP",
@@ -3866,22 +3938,40 @@
                 "reason": "FUNDING_DECAY"
               },
               {
-                "symbol": "BTC",
-                "entry_utc": "2026-10-28T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 5,
-                "funding_pnl": 0.218918,
-                "return_percent": -0.07887,
-                "reason": "WINDOW_END"
-              },
-              {
                 "symbol": "DOGE",
                 "entry_utc": "2026-10-29T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 4,
-                "funding_pnl": 0.100438,
-                "return_percent": -0.0889,
-                "reason": "WINDOW_END"
+                "exit_utc": "2026-11-15T00:00:00+00:00",
+                "holding_days": 17,
+                "funding_pnl": 0.36929,
+                "return_percent": -0.04818,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "BTC",
+                "entry_utc": "2026-10-28T00:00:00+00:00",
+                "exit_utc": "2026-11-16T00:00:00+00:00",
+                "holding_days": 19,
+                "funding_pnl": 0.629985,
+                "return_percent": -0.02402,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "SOL",
+                "entry_utc": "2026-11-03T00:00:00+00:00",
+                "exit_utc": "2026-11-16T00:00:00+00:00",
+                "holding_days": 13,
+                "funding_pnl": 0.188014,
+                "return_percent": -0.06923,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2026-11-27T00:00:00+00:00",
+                "exit_utc": "2026-11-30T00:00:00+00:00",
+                "holding_days": 3,
+                "funding_pnl": 0.071936,
+                "return_percent": -0.07958,
+                "reason": "FUNDING_DECAY"
               }
             ]
           },
@@ -3904,44 +3994,17 @@
       "venues": {
         "BINANCE": {
           "discovery": {
-            "closed_trades": 69,
-            "wins": 26,
-            "losses": 43,
-            "win_rate_percent": 37.68,
-            "net_return_percent": -1.0849,
-            "profit_factor": 0.7602,
-            "average_return_bps": -1.568,
-            "max_drawdown_percent": 3.8875,
-            "active_days": 677,
-            "time_in_market_percent": 97.13,
+            "closed_trades": 72,
+            "wins": 24,
+            "losses": 48,
+            "win_rate_percent": 33.33,
+            "net_return_percent": -1.2055,
+            "profit_factor": 0.7521,
+            "average_return_bps": -1.6708,
+            "max_drawdown_percent": 4.1671,
+            "active_days": 700,
+            "time_in_market_percent": 96.55,
             "recent_trades": [
-              {
-                "symbol": "LTC",
-                "entry_utc": "2025-04-10T00:00:00+00:00",
-                "exit_utc": "2025-05-05T00:00:00+00:00",
-                "holding_days": 25,
-                "funding_pnl": 0.863873,
-                "return_percent": -0.06051,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "XRP",
-                "entry_utc": "2025-05-03T00:00:00+00:00",
-                "exit_utc": "2025-05-06T00:00:00+00:00",
-                "holding_days": 3,
-                "funding_pnl": 0.036845,
-                "return_percent": -0.14551,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "LTC",
-                "entry_utc": "2025-05-09T00:00:00+00:00",
-                "exit_utc": "2025-05-21T00:00:00+00:00",
-                "holding_days": 12,
-                "funding_pnl": 0.610703,
-                "return_percent": -0.08318,
-                "reason": "FUNDING_DECAY"
-              },
               {
                 "symbol": "DOGE",
                 "entry_utc": "2025-05-09T00:00:00+00:00",
@@ -4080,89 +4143,98 @@
               {
                 "symbol": "DOGE",
                 "entry_utc": "2025-10-22T00:00:00+00:00",
-                "exit_utc": "2025-10-28T23:59:59.999000+00:00",
+                "exit_utc": "2025-10-30T00:00:00+00:00",
                 "holding_days": 8,
                 "funding_pnl": 0.228695,
-                "return_percent": -0.12555,
-                "reason": "WINDOW_END"
+                "return_percent": -0.12756,
+                "reason": "FUNDING_DECAY"
               },
               {
                 "symbol": "ADA",
                 "entry_utc": "2025-10-25T00:00:00+00:00",
-                "exit_utc": "2025-10-28T23:59:59.999000+00:00",
+                "exit_utc": "2025-10-30T00:00:00+00:00",
                 "holding_days": 5,
                 "funding_pnl": 0.133518,
-                "return_percent": -0.12769,
+                "return_percent": -0.13457,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "BTC",
+                "entry_utc": "2025-11-02T00:00:00+00:00",
+                "exit_utc": "2025-11-26T00:00:00+00:00",
+                "holding_days": 24,
+                "funding_pnl": 0.954025,
+                "return_percent": -0.03785,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "ETH",
+                "entry_utc": "2025-11-02T00:00:00+00:00",
+                "exit_utc": "2025-11-27T23:59:59.999000+00:00",
+                "holding_days": 27,
+                "funding_pnl": 0.952937,
+                "return_percent": -0.03709,
+                "reason": "WINDOW_END"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2025-11-28T00:00:00+00:00",
+                "exit_utc": "2025-11-27T23:59:59.999000+00:00",
+                "holding_days": 1,
+                "funding_pnl": 0.031128,
+                "return_percent": -0.12816,
                 "reason": "WINDOW_END"
               }
             ]
           },
           "discovery_segments": [
             {
-              "closed_trades": 30,
+              "closed_trades": 32,
               "wins": 17,
-              "losses": 13,
-              "win_rate_percent": 56.67,
-              "net_return_percent": 1.4822,
-              "profit_factor": 2.0539,
-              "average_return_bps": 4.9264,
-              "max_drawdown_percent": 1.3932,
-              "active_days": 326,
-              "time_in_market_percent": 97.9,
+              "losses": 15,
+              "win_rate_percent": 53.12,
+              "net_return_percent": 1.7396,
+              "profit_factor": 2.1613,
+              "average_return_bps": 5.4127,
+              "max_drawdown_percent": 1.353,
+              "active_days": 352,
+              "time_in_market_percent": 97.51,
               "recent_trades": [
                 {
-                  "symbol": "LTC",
-                  "entry_utc": "2024-05-01T00:00:00+00:00",
-                  "exit_utc": "2024-05-31T00:00:00+00:00",
-                  "holding_days": 30,
-                  "funding_pnl": 1.991235,
-                  "return_percent": 0.00544,
-                  "reason": "MAX_HOLD"
+                  "symbol": "ADA",
+                  "entry_utc": "2024-06-09T00:00:00+00:00",
+                  "exit_utc": "2024-06-20T00:00:00+00:00",
+                  "holding_days": 11,
+                  "funding_pnl": 0.607535,
+                  "return_percent": -0.07891,
+                  "reason": "FUNDING_DECAY"
                 },
                 {
                   "symbol": "XRP",
-                  "entry_utc": "2024-05-04T00:00:00+00:00",
-                  "exit_utc": "2024-06-03T00:00:00+00:00",
-                  "holding_days": 30,
-                  "funding_pnl": 2.04123,
-                  "return_percent": 0.02435,
-                  "reason": "MAX_HOLD"
-                },
-                {
-                  "symbol": "DOGE",
-                  "entry_utc": "2024-06-04T00:00:00+00:00",
-                  "exit_utc": "2024-06-21T00:00:00+00:00",
-                  "holding_days": 17,
-                  "funding_pnl": 1.149307,
-                  "return_percent": 0.00228,
+                  "entry_utc": "2024-06-09T00:00:00+00:00",
+                  "exit_utc": "2024-07-07T00:00:00+00:00",
+                  "holding_days": 28,
+                  "funding_pnl": 1.668723,
+                  "return_percent": 0.02953,
                   "reason": "FUNDING_DECAY"
                 },
                 {
                   "symbol": "ETH",
-                  "entry_utc": "2024-06-01T00:00:00+00:00",
-                  "exit_utc": "2024-07-01T00:00:00+00:00",
+                  "entry_utc": "2024-06-21T00:00:00+00:00",
+                  "exit_utc": "2024-07-21T00:00:00+00:00",
                   "holding_days": 30,
-                  "funding_pnl": 2.252333,
-                  "return_percent": 0.10379,
+                  "funding_pnl": 1.7192,
+                  "return_percent": 0.01938,
                   "reason": "MAX_HOLD"
                 },
                 {
-                  "symbol": "LINK",
-                  "entry_utc": "2024-06-22T00:00:00+00:00",
+                  "symbol": "BTC",
+                  "entry_utc": "2024-07-08T00:00:00+00:00",
                   "exit_utc": "2024-07-22T00:00:00+00:00",
-                  "holding_days": 30,
-                  "funding_pnl": 1.669195,
-                  "return_percent": 0.01079,
-                  "reason": "MAX_HOLD"
-                },
-                {
-                  "symbol": "ETH",
-                  "entry_utc": "2024-07-02T00:00:00+00:00",
-                  "exit_utc": "2024-08-01T00:00:00+00:00",
-                  "holding_days": 30,
-                  "funding_pnl": 1.637255,
-                  "return_percent": 0.01556,
-                  "reason": "MAX_HOLD"
+                  "holding_days": 14,
+                  "funding_pnl": 0.480565,
+                  "return_percent": -0.12088,
+                  "reason": "FUNDING_DECAY"
                 },
                 {
                   "symbol": "XRP",
@@ -4174,12 +4246,12 @@
                   "reason": "FUNDING_DECAY"
                 },
                 {
-                  "symbol": "ETH",
-                  "entry_utc": "2024-08-02T00:00:00+00:00",
+                  "symbol": "DOGE",
+                  "entry_utc": "2024-07-22T00:00:00+00:00",
                   "exit_utc": "2024-08-07T00:00:00+00:00",
-                  "holding_days": 5,
-                  "funding_pnl": 0.06521,
-                  "return_percent": -0.12506,
+                  "holding_days": 16,
+                  "funding_pnl": 0.631752,
+                  "return_percent": -0.05336,
                   "reason": "FUNDING_DECAY"
                 },
                 {
@@ -4275,62 +4347,53 @@
                 {
                   "symbol": "LINK",
                   "entry_utc": "2024-10-14T00:00:00+00:00",
-                  "exit_utc": "2024-10-29T23:59:59.999000+00:00",
-                  "holding_days": 17,
-                  "funding_pnl": 1.267477,
-                  "return_percent": -0.03615,
-                  "reason": "WINDOW_END"
+                  "exit_utc": "2024-11-13T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 2.52193,
+                  "return_percent": 0.04447,
+                  "reason": "MAX_HOLD"
                 },
                 {
                   "symbol": "LTC",
                   "entry_utc": "2024-10-21T00:00:00+00:00",
-                  "exit_utc": "2024-10-29T23:59:59.999000+00:00",
-                  "holding_days": 10,
-                  "funding_pnl": 0.690165,
-                  "return_percent": -0.08401,
+                  "exit_utc": "2024-11-20T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 2.698608,
+                  "return_percent": 0.07987,
+                  "reason": "MAX_HOLD"
+                },
+                {
+                  "symbol": "XRP",
+                  "entry_utc": "2024-11-14T00:00:00+00:00",
+                  "exit_utc": "2024-11-28T23:59:59.999000+00:00",
+                  "holding_days": 16,
+                  "funding_pnl": 2.022343,
+                  "return_percent": -0.04429,
+                  "reason": "WINDOW_END"
+                },
+                {
+                  "symbol": "ETH",
+                  "entry_utc": "2024-11-21T00:00:00+00:00",
+                  "exit_utc": "2024-11-28T23:59:59.999000+00:00",
+                  "holding_days": 9,
+                  "funding_pnl": 1.379212,
+                  "return_percent": -0.03699,
                   "reason": "WINDOW_END"
                 }
               ]
             },
             {
               "closed_trades": 40,
-              "wins": 9,
-              "losses": 31,
-              "win_rate_percent": 22.5,
-              "net_return_percent": -2.5757,
-              "profit_factor": 0.2071,
-              "average_return_bps": -6.5171,
-              "max_drawdown_percent": 3.1342,
-              "active_days": 350,
-              "time_in_market_percent": 96.15,
+              "wins": 7,
+              "losses": 33,
+              "win_rate_percent": 17.5,
+              "net_return_percent": -2.7435,
+              "profit_factor": 0.1659,
+              "average_return_bps": -6.9485,
+              "max_drawdown_percent": 3.2183,
+              "active_days": 346,
+              "time_in_market_percent": 95.05,
               "recent_trades": [
-                {
-                  "symbol": "LTC",
-                  "entry_utc": "2025-04-10T00:00:00+00:00",
-                  "exit_utc": "2025-05-05T00:00:00+00:00",
-                  "holding_days": 25,
-                  "funding_pnl": 0.863873,
-                  "return_percent": -0.06051,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "XRP",
-                  "entry_utc": "2025-05-03T00:00:00+00:00",
-                  "exit_utc": "2025-05-06T00:00:00+00:00",
-                  "holding_days": 3,
-                  "funding_pnl": 0.036845,
-                  "return_percent": -0.14551,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "LTC",
-                  "entry_utc": "2025-05-09T00:00:00+00:00",
-                  "exit_utc": "2025-05-21T00:00:00+00:00",
-                  "holding_days": 12,
-                  "funding_pnl": 0.610703,
-                  "return_percent": -0.08318,
-                  "reason": "FUNDING_DECAY"
-                },
                 {
                   "symbol": "DOGE",
                   "entry_utc": "2025-05-09T00:00:00+00:00",
@@ -4469,19 +4532,46 @@
                 {
                   "symbol": "DOGE",
                   "entry_utc": "2025-10-22T00:00:00+00:00",
-                  "exit_utc": "2025-10-28T23:59:59.999000+00:00",
+                  "exit_utc": "2025-10-30T00:00:00+00:00",
                   "holding_days": 8,
                   "funding_pnl": 0.228695,
-                  "return_percent": -0.12555,
-                  "reason": "WINDOW_END"
+                  "return_percent": -0.12756,
+                  "reason": "FUNDING_DECAY"
                 },
                 {
                   "symbol": "ADA",
                   "entry_utc": "2025-10-25T00:00:00+00:00",
-                  "exit_utc": "2025-10-28T23:59:59.999000+00:00",
+                  "exit_utc": "2025-10-30T00:00:00+00:00",
                   "holding_days": 5,
                   "funding_pnl": 0.133518,
-                  "return_percent": -0.12769,
+                  "return_percent": -0.13457,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "BTC",
+                  "entry_utc": "2025-11-02T00:00:00+00:00",
+                  "exit_utc": "2025-11-26T00:00:00+00:00",
+                  "holding_days": 24,
+                  "funding_pnl": 0.954025,
+                  "return_percent": -0.03785,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "ETH",
+                  "entry_utc": "2025-11-02T00:00:00+00:00",
+                  "exit_utc": "2025-11-27T23:59:59.999000+00:00",
+                  "holding_days": 27,
+                  "funding_pnl": 0.952937,
+                  "return_percent": -0.03709,
+                  "reason": "WINDOW_END"
+                },
+                {
+                  "symbol": "LINK",
+                  "entry_utc": "2025-11-28T00:00:00+00:00",
+                  "exit_utc": "2025-11-27T23:59:59.999000+00:00",
+                  "holding_days": 1,
+                  "funding_pnl": 0.031128,
+                  "return_percent": -0.12816,
                   "reason": "WINDOW_END"
                 }
               ]
@@ -4497,62 +4587,17 @@
           },
           "discovery_passed": false,
           "holdout": {
-            "closed_trades": 48,
-            "wins": 0,
+            "closed_trades": 49,
+            "wins": 1,
             "losses": 48,
-            "win_rate_percent": 0.0,
-            "net_return_percent": -4.9997,
-            "profit_factor": 0.0,
-            "average_return_bps": -10.6789,
-            "max_drawdown_percent": 4.9997,
-            "active_days": 323,
-            "time_in_market_percent": 88.74,
+            "win_rate_percent": 2.04,
+            "net_return_percent": -5.1303,
+            "profit_factor": 0.0028,
+            "average_return_bps": -10.7413,
+            "max_drawdown_percent": 5.1303,
+            "active_days": 319,
+            "time_in_market_percent": 87.64,
             "recent_trades": [
-              {
-                "symbol": "LTC",
-                "entry_utc": "2026-04-16T00:00:00+00:00",
-                "exit_utc": "2026-05-02T00:00:00+00:00",
-                "holding_days": 16,
-                "funding_pnl": 0.33279,
-                "return_percent": -0.11257,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "ADA",
-                "entry_utc": "2026-05-05T00:00:00+00:00",
-                "exit_utc": "2026-05-14T00:00:00+00:00",
-                "holding_days": 9,
-                "funding_pnl": 0.372598,
-                "return_percent": -0.12899,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "SOL",
-                "entry_utc": "2026-05-06T00:00:00+00:00",
-                "exit_utc": "2026-05-15T00:00:00+00:00",
-                "holding_days": 9,
-                "funding_pnl": 0.160772,
-                "return_percent": -0.14001,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "DOGE",
-                "entry_utc": "2026-05-15T00:00:00+00:00",
-                "exit_utc": "2026-05-16T00:00:00+00:00",
-                "holding_days": 1,
-                "funding_pnl": -0.043498,
-                "return_percent": -0.15279,
-                "reason": "FUNDING_DECAY"
-              },
-              {
-                "symbol": "ETH",
-                "entry_utc": "2026-05-18T00:00:00+00:00",
-                "exit_utc": "2026-06-07T00:00:00+00:00",
-                "holding_days": 20,
-                "funding_pnl": 0.681745,
-                "return_percent": -0.05907,
-                "reason": "FUNDING_DECAY"
-              },
               {
                 "symbol": "BTC",
                 "entry_utc": "2026-05-21T00:00:00+00:00",
@@ -4671,21 +4716,66 @@
                 "reason": "FUNDING_DECAY"
               },
               {
+                "symbol": "ETH",
+                "entry_utc": "2026-10-20T00:00:00+00:00",
+                "exit_utc": "2026-11-01T00:00:00+00:00",
+                "holding_days": 12,
+                "funding_pnl": 0.32659,
+                "return_percent": -0.1107,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "XRP",
+                "entry_utc": "2026-11-02T00:00:00+00:00",
+                "exit_utc": "2026-11-16T00:00:00+00:00",
+                "holding_days": 14,
+                "funding_pnl": 0.759713,
+                "return_percent": -0.04699,
+                "reason": "FUNDING_DECAY"
+              },
+              {
                 "symbol": "BTC",
                 "entry_utc": "2026-10-20T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 12,
-                "funding_pnl": 0.594445,
-                "return_percent": -0.07856,
-                "reason": "WINDOW_END"
+                "exit_utc": "2026-11-19T00:00:00+00:00",
+                "holding_days": 30,
+                "funding_pnl": 1.460237,
+                "return_percent": 0.01461,
+                "reason": "MAX_HOLD"
+              },
+              {
+                "symbol": "ADA",
+                "entry_utc": "2026-11-20T00:00:00+00:00",
+                "exit_utc": "2026-11-21T00:00:00+00:00",
+                "holding_days": 1,
+                "funding_pnl": -0.115315,
+                "return_percent": -0.1398,
+                "reason": "FUNDING_DECAY"
               },
               {
                 "symbol": "ETH",
-                "entry_utc": "2026-10-20T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 12,
-                "funding_pnl": 0.32659,
-                "return_percent": -0.11059,
+                "entry_utc": "2026-11-20T00:00:00+00:00",
+                "exit_utc": "2026-11-22T00:00:00+00:00",
+                "holding_days": 2,
+                "funding_pnl": -0.02169,
+                "return_percent": -0.14634,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "BTC",
+                "entry_utc": "2026-11-26T00:00:00+00:00",
+                "exit_utc": "2026-11-30T23:59:59.999000+00:00",
+                "holding_days": 5,
+                "funding_pnl": 0.220168,
+                "return_percent": -0.12758,
+                "reason": "WINDOW_END"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2026-11-27T00:00:00+00:00",
+                "exit_utc": "2026-11-30T23:59:59.999000+00:00",
+                "holding_days": 4,
+                "funding_pnl": 0.124622,
+                "return_percent": -0.13424,
                 "reason": "WINDOW_END"
               }
             ]
@@ -4694,7 +4784,7 @@
             "trades": true,
             "net_positive": false,
             "profit_factor": false,
-            "drawdown": true
+            "drawdown": false
           },
           "holdout_passed": false
         },
@@ -4750,51 +4840,60 @@
           },
           "discovery_passed": false,
           "holdout": {
-            "closed_trades": 8,
-            "wins": 0,
-            "losses": 8,
-            "win_rate_percent": 0.0,
-            "net_return_percent": -0.7218,
-            "profit_factor": 0.0,
-            "average_return_bps": -9.0507,
-            "max_drawdown_percent": 0.7218,
-            "active_days": 55,
-            "time_in_market_percent": 15.11,
+            "closed_trades": 14,
+            "wins": 1,
+            "losses": 13,
+            "win_rate_percent": 7.14,
+            "net_return_percent": -1.4531,
+            "profit_factor": 0.0068,
+            "average_return_bps": -10.449,
+            "max_drawdown_percent": 1.4531,
+            "active_days": 79,
+            "time_in_market_percent": 21.7,
             "recent_trades": [
               {
-                "symbol": "LINK",
-                "entry_utc": "2026-09-04T00:00:00+00:00",
-                "exit_utc": "2026-10-04T00:00:00+00:00",
+                "symbol": "ADA",
+                "entry_utc": "2026-09-05T00:00:00+00:00",
+                "exit_utc": "2026-09-17T00:00:00+00:00",
+                "holding_days": 12,
+                "funding_pnl": 0.407431,
+                "return_percent": -0.10141,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "BTC",
+                "entry_utc": "2026-09-18T00:00:00+00:00",
+                "exit_utc": "2026-09-28T00:00:00+00:00",
+                "holding_days": 10,
+                "funding_pnl": 0.387895,
+                "return_percent": -0.11715,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "XRP",
+                "entry_utc": "2026-09-05T00:00:00+00:00",
+                "exit_utc": "2026-10-05T00:00:00+00:00",
                 "holding_days": 30,
-                "funding_pnl": 1.227693,
-                "return_percent": -0.03401,
+                "funding_pnl": 1.176964,
+                "return_percent": -0.04547,
                 "reason": "MAX_HOLD"
               },
               {
                 "symbol": "XRP",
-                "entry_utc": "2026-09-04T00:00:00+00:00",
-                "exit_utc": "2026-10-04T00:00:00+00:00",
-                "holding_days": 30,
-                "funding_pnl": 1.212028,
-                "return_percent": -0.02378,
-                "reason": "MAX_HOLD"
-              },
-              {
-                "symbol": "LINK",
-                "entry_utc": "2026-10-05T00:00:00+00:00",
-                "exit_utc": "2026-10-10T00:00:00+00:00",
-                "holding_days": 5,
-                "funding_pnl": 0.122918,
-                "return_percent": -0.12036,
+                "entry_utc": "2026-10-06T00:00:00+00:00",
+                "exit_utc": "2026-10-09T00:00:00+00:00",
+                "holding_days": 3,
+                "funding_pnl": 0.047299,
+                "return_percent": -0.13795,
                 "reason": "FUNDING_DECAY"
               },
               {
-                "symbol": "LTC",
-                "entry_utc": "2026-10-05T00:00:00+00:00",
+                "symbol": "DOGE",
+                "entry_utc": "2026-09-29T00:00:00+00:00",
                 "exit_utc": "2026-10-11T00:00:00+00:00",
-                "holding_days": 6,
-                "funding_pnl": 0.187921,
-                "return_percent": -0.12244,
+                "holding_days": 12,
+                "funding_pnl": 0.531243,
+                "return_percent": -0.09184,
                 "reason": "FUNDING_DECAY"
               },
               {
@@ -4825,12 +4924,57 @@
                 "reason": "FUNDING_DECAY"
               },
               {
+                "symbol": "DOGE",
+                "entry_utc": "2026-11-02T00:00:00+00:00",
+                "exit_utc": "2026-11-15T00:00:00+00:00",
+                "holding_days": 13,
+                "funding_pnl": 0.403278,
+                "return_percent": -0.09097,
+                "reason": "FUNDING_DECAY"
+              },
+              {
                 "symbol": "BTC",
                 "entry_utc": "2026-10-20T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 13,
-                "funding_pnl": 0.734946,
-                "return_percent": -0.07842,
+                "exit_utc": "2026-11-19T00:00:00+00:00",
+                "holding_days": 30,
+                "funding_pnl": 1.394615,
+                "return_percent": 0.00999,
+                "reason": "MAX_HOLD"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2026-11-20T00:00:00+00:00",
+                "exit_utc": "2026-11-22T00:00:00+00:00",
+                "holding_days": 2,
+                "funding_pnl": -0.015142,
+                "return_percent": -0.13955,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LTC",
+                "entry_utc": "2026-11-20T00:00:00+00:00",
+                "exit_utc": "2026-11-22T00:00:00+00:00",
+                "holding_days": 2,
+                "funding_pnl": -0.048696,
+                "return_percent": -0.15522,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "LINK",
+                "entry_utc": "2026-11-27T00:00:00+00:00",
+                "exit_utc": "2026-11-30T23:59:59.999000+00:00",
+                "holding_days": 5,
+                "funding_pnl": 0.157101,
+                "return_percent": -0.11221,
+                "reason": "WINDOW_END"
+              },
+              {
+                "symbol": "ETH",
+                "entry_utc": "2026-11-27T00:00:00+00:00",
+                "exit_utc": "2026-11-30T23:59:59.999000+00:00",
+                "holding_days": 5,
+                "funding_pnl": 0.127357,
+                "return_percent": -0.13602,
                 "reason": "WINDOW_END"
               }
             ]
@@ -4854,26 +4998,17 @@
       "venues": {
         "BINANCE": {
           "discovery": {
-            "closed_trades": 41,
-            "wins": 21,
-            "losses": 20,
-            "win_rate_percent": 51.22,
-            "net_return_percent": 2.2877,
-            "profit_factor": 2.5559,
-            "average_return_bps": 5.5341,
-            "max_drawdown_percent": 1.1372,
-            "active_days": 557,
-            "time_in_market_percent": 79.91,
+            "closed_trades": 43,
+            "wins": 22,
+            "losses": 21,
+            "win_rate_percent": 51.16,
+            "net_return_percent": 2.3289,
+            "profit_factor": 2.3808,
+            "average_return_bps": 5.3725,
+            "max_drawdown_percent": 1.2536,
+            "active_days": 571,
+            "time_in_market_percent": 78.76,
             "recent_trades": [
-              {
-                "symbol": "ETH",
-                "entry_utc": "2024-11-28T00:00:00+00:00",
-                "exit_utc": "2024-12-28T00:00:00+00:00",
-                "holding_days": 30,
-                "funding_pnl": 3.059313,
-                "return_percent": 0.18852,
-                "reason": "MAX_HOLD"
-              },
               {
                 "symbol": "BTC",
                 "entry_utc": "2024-12-11T00:00:00+00:00",
@@ -5044,119 +5179,101 @@
                 "funding_pnl": 0.959875,
                 "return_percent": -0.03059,
                 "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "ADA",
+                "entry_utc": "2025-11-19T00:00:00+00:00",
+                "exit_utc": "2025-11-26T00:00:00+00:00",
+                "holding_days": 7,
+                "funding_pnl": 0.232675,
+                "return_percent": -0.11773,
+                "reason": "FUNDING_DECAY"
               }
             ]
           },
           "discovery_segments": [
             {
-              "closed_trades": 20,
-              "wins": 13,
-              "losses": 7,
-              "win_rate_percent": 65.0,
-              "net_return_percent": 2.5298,
-              "profit_factor": 7.0141,
-              "average_return_bps": 12.5213,
-              "max_drawdown_percent": 0.3509,
-              "active_days": 271,
-              "time_in_market_percent": 81.38,
+              "closed_trades": 23,
+              "wins": 17,
+              "losses": 6,
+              "win_rate_percent": 73.91,
+              "net_return_percent": 2.9917,
+              "profit_factor": 7.2949,
+              "average_return_bps": 12.8468,
+              "max_drawdown_percent": 0.3116,
+              "active_days": 308,
+              "time_in_market_percent": 85.32,
               "recent_trades": [
                 {
-                  "symbol": "ADA",
-                  "entry_utc": "2023-12-04T00:00:00+00:00",
-                  "exit_utc": "2024-01-03T00:00:00+00:00",
+                  "symbol": "SOL",
+                  "entry_utc": "2024-01-06T00:00:00+00:00",
+                  "exit_utc": "2024-02-05T00:00:00+00:00",
                   "holding_days": 30,
-                  "funding_pnl": 4.777978,
-                  "return_percent": 0.28868,
+                  "funding_pnl": 2.1644,
+                  "return_percent": 0.06339,
+                  "reason": "MAX_HOLD"
+                },
+                {
+                  "symbol": "XRP",
+                  "entry_utc": "2024-02-06T00:00:00+00:00",
+                  "exit_utc": "2024-03-07T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 7.134348,
+                  "return_percent": 0.49537,
                   "reason": "MAX_HOLD"
                 },
                 {
                   "symbol": "SOL",
-                  "entry_utc": "2023-12-04T00:00:00+00:00",
-                  "exit_utc": "2024-01-03T00:00:00+00:00",
+                  "entry_utc": "2024-02-06T00:00:00+00:00",
+                  "exit_utc": "2024-03-07T00:00:00+00:00",
                   "holding_days": 30,
-                  "funding_pnl": 5.774257,
-                  "return_percent": 0.35264,
+                  "funding_pnl": 7.703068,
+                  "return_percent": 0.54089,
                   "reason": "MAX_HOLD"
                 },
                 {
-                  "symbol": "XRP",
-                  "entry_utc": "2024-01-04T00:00:00+00:00",
-                  "exit_utc": "2024-02-03T00:00:00+00:00",
+                  "symbol": "BTC",
+                  "entry_utc": "2024-03-08T00:00:00+00:00",
+                  "exit_utc": "2024-04-07T00:00:00+00:00",
                   "holding_days": 30,
-                  "funding_pnl": 2.229378,
-                  "return_percent": 0.0999,
+                  "funding_pnl": 5.882652,
+                  "return_percent": 0.45195,
                   "reason": "MAX_HOLD"
                 },
                 {
-                  "symbol": "DOGE",
-                  "entry_utc": "2024-01-04T00:00:00+00:00",
-                  "exit_utc": "2024-02-03T00:00:00+00:00",
+                  "symbol": "ETH",
+                  "entry_utc": "2024-03-08T00:00:00+00:00",
+                  "exit_utc": "2024-04-07T00:00:00+00:00",
                   "holding_days": 30,
-                  "funding_pnl": 2.25,
-                  "return_percent": 0.08074,
+                  "funding_pnl": 6.297525,
+                  "return_percent": 0.49604,
                   "reason": "MAX_HOLD"
                 },
                 {
-                  "symbol": "XRP",
-                  "entry_utc": "2024-02-04T00:00:00+00:00",
-                  "exit_utc": "2024-03-05T00:00:00+00:00",
+                  "symbol": "BTC",
+                  "entry_utc": "2024-04-08T00:00:00+00:00",
+                  "exit_utc": "2024-05-08T00:00:00+00:00",
                   "holding_days": 30,
-                  "funding_pnl": 6.470123,
-                  "return_percent": 0.4289,
+                  "funding_pnl": 1.546895,
+                  "return_percent": 0.01886,
                   "reason": "MAX_HOLD"
                 },
                 {
-                  "symbol": "DOGE",
-                  "entry_utc": "2024-02-04T00:00:00+00:00",
-                  "exit_utc": "2024-03-05T00:00:00+00:00",
+                  "symbol": "ETH",
+                  "entry_utc": "2024-04-08T00:00:00+00:00",
+                  "exit_utc": "2024-05-08T00:00:00+00:00",
                   "holding_days": 30,
-                  "funding_pnl": 6.22449,
-                  "return_percent": 0.29163,
-                  "reason": "MAX_HOLD"
-                },
-                {
-                  "symbol": "SOL",
-                  "entry_utc": "2024-03-06T00:00:00+00:00",
-                  "exit_utc": "2024-04-05T00:00:00+00:00",
-                  "holding_days": 30,
-                  "funding_pnl": 7.702687,
-                  "return_percent": 0.57475,
+                  "funding_pnl": 1.635845,
+                  "return_percent": 0.04293,
                   "reason": "MAX_HOLD"
                 },
                 {
                   "symbol": "LINK",
-                  "entry_utc": "2024-03-06T00:00:00+00:00",
-                  "exit_utc": "2024-04-05T00:00:00+00:00",
+                  "entry_utc": "2024-05-09T00:00:00+00:00",
+                  "exit_utc": "2024-06-08T00:00:00+00:00",
                   "holding_days": 30,
-                  "funding_pnl": 7.08255,
-                  "return_percent": 0.55592,
-                  "reason": "MAX_HOLD"
-                },
-                {
-                  "symbol": "XRP",
-                  "entry_utc": "2024-04-06T00:00:00+00:00",
-                  "exit_utc": "2024-04-30T00:00:00+00:00",
-                  "holding_days": 24,
-                  "funding_pnl": 1.260512,
-                  "return_percent": 0.005,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "DOGE",
-                  "entry_utc": "2024-04-06T00:00:00+00:00",
-                  "exit_utc": "2024-05-03T00:00:00+00:00",
-                  "holding_days": 27,
-                  "funding_pnl": 1.52892,
-                  "return_percent": 0.0396,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "LINK",
-                  "entry_utc": "2024-05-08T00:00:00+00:00",
-                  "exit_utc": "2024-06-07T00:00:00+00:00",
-                  "holding_days": 30,
-                  "funding_pnl": 2.05998,
-                  "return_percent": -0.00645,
+                  "funding_pnl": 2.097425,
+                  "return_percent": 0.02827,
                   "reason": "MAX_HOLD"
                 },
                 {
@@ -5169,12 +5286,12 @@
                   "reason": "MAX_HOLD"
                 },
                 {
-                  "symbol": "XRP",
-                  "entry_utc": "2024-06-08T00:00:00+00:00",
-                  "exit_utc": "2024-07-07T00:00:00+00:00",
-                  "holding_days": 29,
-                  "funding_pnl": 1.743723,
-                  "return_percent": 0.04246,
+                  "symbol": "ADA",
+                  "entry_utc": "2024-06-09T00:00:00+00:00",
+                  "exit_utc": "2024-06-20T00:00:00+00:00",
+                  "holding_days": 11,
+                  "funding_pnl": 0.607535,
+                  "return_percent": -0.07891,
                   "reason": "FUNDING_DECAY"
                 },
                 {
@@ -5187,21 +5304,30 @@
                   "reason": "FUNDING_DECAY"
                 },
                 {
+                  "symbol": "ETH",
+                  "entry_utc": "2024-06-27T00:00:00+00:00",
+                  "exit_utc": "2024-07-27T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 1.68619,
+                  "return_percent": 0.02693,
+                  "reason": "MAX_HOLD"
+                },
+                {
+                  "symbol": "XRP",
+                  "entry_utc": "2024-07-29T00:00:00+00:00",
+                  "exit_utc": "2024-08-05T00:00:00+00:00",
+                  "holding_days": 7,
+                  "funding_pnl": 0.266088,
+                  "return_percent": -0.11254,
+                  "reason": "FUNDING_DECAY"
+                },
+                {
                   "symbol": "ADA",
                   "entry_utc": "2024-07-12T00:00:00+00:00",
                   "exit_utc": "2024-08-07T00:00:00+00:00",
                   "holding_days": 26,
                   "funding_pnl": 1.17573,
                   "return_percent": -0.02437,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "DOGE",
-                  "entry_utc": "2024-07-25T00:00:00+00:00",
-                  "exit_utc": "2024-08-07T00:00:00+00:00",
-                  "holding_days": 13,
-                  "funding_pnl": 0.416608,
-                  "return_percent": -0.08799,
                   "reason": "FUNDING_DECAY"
                 },
                 {
@@ -5225,60 +5351,60 @@
                 {
                   "symbol": "LTC",
                   "entry_utc": "2024-10-10T00:00:00+00:00",
-                  "exit_utc": "2024-10-29T23:59:59.999000+00:00",
-                  "holding_days": 21,
-                  "funding_pnl": 1.420705,
-                  "return_percent": -0.03216,
-                  "reason": "WINDOW_END"
+                  "exit_utc": "2024-11-09T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 2.095705,
+                  "return_percent": 0.02918,
+                  "reason": "MAX_HOLD"
                 },
                 {
                   "symbol": "ETH",
                   "entry_utc": "2024-10-28T00:00:00+00:00",
-                  "exit_utc": "2024-10-29T23:59:59.999000+00:00",
-                  "holding_days": 3,
-                  "funding_pnl": 0.225,
-                  "return_percent": -0.14241,
+                  "exit_utc": "2024-11-27T00:00:00+00:00",
+                  "holding_days": 30,
+                  "funding_pnl": 3.621713,
+                  "return_percent": 0.15566,
+                  "reason": "MAX_HOLD"
+                },
+                {
+                  "symbol": "BTC",
+                  "entry_utc": "2024-11-10T00:00:00+00:00",
+                  "exit_utc": "2024-11-28T23:59:59.999000+00:00",
+                  "holding_days": 20,
+                  "funding_pnl": 2.487068,
+                  "return_percent": 0.06273,
+                  "reason": "WINDOW_END"
+                },
+                {
+                  "symbol": "ETH",
+                  "entry_utc": "2024-11-28T00:00:00+00:00",
+                  "exit_utc": "2024-11-28T23:59:59.999000+00:00",
+                  "holding_days": 2,
+                  "funding_pnl": 0.19443,
+                  "return_percent": -0.13056,
                   "reason": "WINDOW_END"
                 }
               ]
             },
             {
-              "closed_trades": 22,
-              "wins": 8,
-              "losses": 14,
-              "win_rate_percent": 36.36,
-              "net_return_percent": -0.4921,
-              "profit_factor": 0.5762,
-              "average_return_bps": -2.2368,
-              "max_drawdown_percent": 1.0457,
-              "active_days": 279,
-              "time_in_market_percent": 76.65,
+              "closed_trades": 21,
+              "wins": 6,
+              "losses": 15,
+              "win_rate_percent": 28.57,
+              "net_return_percent": -0.7101,
+              "profit_factor": 0.4505,
+              "average_return_bps": -3.3879,
+              "max_drawdown_percent": 1.2145,
+              "active_days": 258,
+              "time_in_market_percent": 70.88,
               "recent_trades": [
                 {
-                  "symbol": "DOGE",
-                  "entry_utc": "2024-12-01T00:00:00+00:00",
-                  "exit_utc": "2024-12-21T00:00:00+00:00",
-                  "holding_days": 20,
-                  "funding_pnl": 2.841818,
-                  "return_percent": 0.16944,
-                  "reason": "FUNDING_DECAY"
-                },
-                {
-                  "symbol": "LINK",
-                  "entry_utc": "2024-12-01T00:00:00+00:00",
-                  "exit_utc": "2024-12-31T00:00:00+00:00",
+                  "symbol": "ADA",
+                  "entry_utc": "2024-11-30T00:00:00+00:00",
+                  "exit_utc": "2024-12-30T00:00:00+00:00",
                   "holding_days": 30,
-                  "funding_pnl": 3.83482,
-                  "return_percent": 0.25415,
-                  "reason": "MAX_HOLD"
-                },
-                {
-                  "symbol": "XRP",
-                  "entry_utc": "2024-12-22T00:00:00+00:00",
-                  "exit_utc": "2025-01-21T00:00:00+00:00",
-                  "holding_days": 30,
-                  "funding_pnl": 1.806145,
-                  "return_percent": 0.00609,
+                  "funding_pnl": 3.496998,
+                  "return_percent": 0.2478,
                   "reason": "MAX_HOLD"
                 },
                 {
@@ -5291,13 +5417,22 @@
                   "reason": "MAX_HOLD"
                 },
                 {
-                  "symbol": "LTC",
-                  "entry_utc": "2025-01-22T00:00:00+00:00",
-                  "exit_utc": "2025-02-21T00:00:00+00:00",
+                  "symbol": "ADA",
+                  "entry_utc": "2025-01-02T00:00:00+00:00",
+                  "exit_utc": "2025-02-01T00:00:00+00:00",
                   "holding_days": 30,
-                  "funding_pnl": 1.594527,
-                  "return_percent": 0.00525,
+                  "funding_pnl": 2.081165,
+                  "return_percent": 0.0755,
                   "reason": "MAX_HOLD"
+                },
+                {
+                  "symbol": "LTC",
+                  "entry_utc": "2025-02-02T00:00:00+00:00",
+                  "exit_utc": "2025-02-26T00:00:00+00:00",
+                  "holding_days": 24,
+                  "funding_pnl": 0.946863,
+                  "return_percent": -0.0529,
+                  "reason": "FUNDING_DECAY"
                 },
                 {
                   "symbol": "LINK",
@@ -5433,6 +5568,15 @@
                   "funding_pnl": 0.959875,
                   "return_percent": -0.03059,
                   "reason": "FUNDING_DECAY"
+                },
+                {
+                  "symbol": "ADA",
+                  "entry_utc": "2025-11-19T00:00:00+00:00",
+                  "exit_utc": "2025-11-26T00:00:00+00:00",
+                  "holding_days": 7,
+                  "funding_pnl": 0.232675,
+                  "return_percent": -0.11773,
+                  "reason": "FUNDING_DECAY"
                 }
               ]
             }
@@ -5451,22 +5595,13 @@
             "wins": 0,
             "losses": 15,
             "win_rate_percent": 0.0,
-            "net_return_percent": -1.5484,
+            "net_return_percent": -1.3782,
             "profit_factor": 0.0,
-            "average_return_bps": -10.3974,
-            "max_drawdown_percent": 1.5484,
-            "active_days": 110,
-            "time_in_market_percent": 30.22,
+            "average_return_bps": -9.2466,
+            "max_drawdown_percent": 1.3782,
+            "active_days": 125,
+            "time_in_market_percent": 34.34,
             "recent_trades": [
-              {
-                "symbol": "ADA",
-                "entry_utc": "2025-11-19T00:00:00+00:00",
-                "exit_utc": "2025-11-26T00:00:00+00:00",
-                "holding_days": 7,
-                "funding_pnl": 0.232675,
-                "return_percent": -0.11773,
-                "reason": "FUNDING_DECAY"
-              },
               {
                 "symbol": "ADA",
                 "entry_utc": "2025-12-30T00:00:00+00:00",
@@ -5587,11 +5722,20 @@
               {
                 "symbol": "XRP",
                 "entry_utc": "2026-10-27T00:00:00+00:00",
-                "exit_utc": "2026-10-31T23:59:59.999000+00:00",
-                "holding_days": 5,
-                "funding_pnl": 0.342458,
-                "return_percent": -0.11206,
-                "reason": "WINDOW_END"
+                "exit_utc": "2026-11-16T00:00:00+00:00",
+                "holding_days": 20,
+                "funding_pnl": 1.17717,
+                "return_percent": -0.00873,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "BTC",
+                "entry_utc": "2026-11-02T00:00:00+00:00",
+                "exit_utc": "2026-11-23T00:00:00+00:00",
+                "holding_days": 21,
+                "funding_pnl": 0.84539,
+                "return_percent": -0.04843,
+                "reason": "FUNDING_DECAY"
               }
             ]
           },
@@ -5655,16 +5799,16 @@
           },
           "discovery_passed": false,
           "holdout": {
-            "closed_trades": 4,
+            "closed_trades": 6,
             "wins": 0,
-            "losses": 4,
+            "losses": 6,
             "win_rate_percent": 0.0,
-            "net_return_percent": -0.3349,
+            "net_return_percent": -0.5481,
             "profit_factor": 0.0,
-            "average_return_bps": -8.382,
-            "max_drawdown_percent": 0.3349,
-            "active_days": 36,
-            "time_in_market_percent": 9.89,
+            "average_return_bps": -9.1546,
+            "max_drawdown_percent": 0.5481,
+            "active_days": 46,
+            "time_in_market_percent": 12.64,
             "recent_trades": [
               {
                 "symbol": "ADA",
@@ -5700,6 +5844,24 @@
                 "holding_days": 4,
                 "funding_pnl": 0.038222,
                 "return_percent": -0.13893,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "ADA",
+                "entry_utc": "2026-11-06T00:00:00+00:00",
+                "exit_utc": "2026-11-15T00:00:00+00:00",
+                "holding_days": 9,
+                "funding_pnl": 0.170747,
+                "return_percent": -0.11407,
+                "reason": "FUNDING_DECAY"
+              },
+              {
+                "symbol": "XRP",
+                "entry_utc": "2026-11-06T00:00:00+00:00",
+                "exit_utc": "2026-11-16T00:00:00+00:00",
+                "holding_days": 10,
+                "funding_pnl": 0.294425,
+                "return_percent": -0.09992,
                 "reason": "FUNDING_DECAY"
               }
             ]
