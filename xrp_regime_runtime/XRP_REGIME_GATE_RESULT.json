@@ -1,6 +1,6 @@
 {
   "schema": "TRADINGCORE_XRP_REGIME_GATE_V1",
-  "generated_at_utc": "2026-12-03T01:06:50.374994+00:00",
+  "generated_at_utc": "2026-12-04T03:37:56.488404+00:00",
   "state": "NO_XRP_REGIME_CANDIDATE",
   "history_years": 5,
   "holdout_days": 365,
@@ -19,12 +19,12 @@
   "selection_rule": "Select once using discovery only; evaluate selected gate once on final-year holdout across Binance and OKX.",
   "execution_model": "next-bar-open; conservative TradingCore costs; adverse stop first; spot long-only; 1x capital cap",
   "discovery_window_utc": {
-    "start": "2021-12-02T20:00:00+00:00",
-    "end": "2025-11-30T19:59:59.999000+00:00"
+    "start": "2021-12-03T20:00:00+00:00",
+    "end": "2025-12-01T19:59:59.999000+00:00"
   },
   "holdout_window_utc": {
-    "start": "2025-12-04T20:00:00+00:00",
-    "end": "2026-12-02T20:00:00+00:00"
+    "start": "2025-12-05T20:00:00+00:00",
+    "end": "2026-12-03T20:00:00+00:00"
   },
   "selected_gate": null,
   "selected_holdout_passed_both_venues": false,
@@ -36,15 +36,15 @@
         "BINANCE": {
           "discovery": {
             "window": "DISCOVERY",
-            "signals": 60,
+            "signals": 59,
             "stats": {
-              "closed_trades": 60,
+              "closed_trades": 59,
               "wins": 28,
-              "losses": 32,
-              "win_rate_percent": 46.67,
-              "net_r": -0.4614,
-              "profit_factor": 0.98,
-              "expectancy_r": -0.0077,
+              "losses": 31,
+              "win_rate_percent": 47.46,
+              "net_r": -0.2852,
+              "profit_factor": 0.9876,
+              "expectancy_r": -0.0048,
               "max_drawdown_r": 11.5076
             },
             "recent_trades": [
@@ -125,15 +125,15 @@
           "discovery_segments": [
             {
               "window": "DISCOVERY_SEGMENT_1",
-              "signals": 22,
+              "signals": 21,
               "stats": {
-                "closed_trades": 22,
+                "closed_trades": 21,
                 "wins": 11,
-                "losses": 11,
-                "win_rate_percent": 50.0,
-                "net_r": -0.123,
-                "profit_factor": 0.9847,
-                "expectancy_r": -0.0056,
+                "losses": 10,
+                "win_rate_percent": 52.38,
+                "net_r": 0.0531,
+                "profit_factor": 1.0067,
+                "expectancy_r": 0.0025,
                 "max_drawdown_r": 5.6639
               },
               "recent_trades": [
@@ -446,7 +446,7 @@
               ]
             }
           ],
-          "positive_discovery_segments": 1,
+          "positive_discovery_segments": 2,
           "discovery_checks": {
             "trades": true,
             "profit_factor": false,
@@ -457,15 +457,15 @@
           "discovery_passed": false,
           "holdout": {
             "window": "HOLDOUT",
-            "signals": 5,
+            "signals": 6,
             "stats": {
-              "closed_trades": 5,
+              "closed_trades": 6,
               "wins": 4,
-              "losses": 1,
-              "win_rate_percent": 80.0,
-              "net_r": 4.398,
-              "profit_factor": 4.9008,
-              "expectancy_r": 0.8796,
+              "losses": 2,
+              "win_rate_percent": 66.67,
+              "net_r": 3.3071,
+              "profit_factor": 2.4907,
+              "expectancy_r": 0.5512,
               "max_drawdown_r": 1.1275
             },
             "recent_trades": [
@@ -498,6 +498,12 @@
                 "exit_utc": "2026-08-27T20:00:00+00:00",
                 "r": 1.08697,
                 "reason": "TIME"
+              },
+              {
+                "signal_utc": "2026-12-03T12:00:00+00:00",
+                "exit_utc": "2026-12-03T16:00:00+00:00",
+                "r": -1.09097,
+                "reason": "STOP"
               }
             ]
           },
@@ -513,15 +519,15 @@
         "OKX": {
           "discovery": {
             "window": "DISCOVERY",
-            "signals": 59,
+            "signals": 58,
             "stats": {
-              "closed_trades": 59,
+              "closed_trades": 58,
               "wins": 31,
-              "losses": 28,
-              "win_rate_percent": 52.54,
-              "net_r": -0.1561,
-              "profit_factor": 0.9933,
-              "expectancy_r": -0.0026,
+              "losses": 27,
+              "win_rate_percent": 53.45,
+              "net_r": 0.9133,
+              "profit_factor": 1.0412,
+              "expectancy_r": 0.0157,
               "max_drawdown_r": 10.4092
             },
             "recent_trades": [
@@ -602,15 +608,15 @@
           "discovery_segments": [
             {
               "window": "DISCOVERY_SEGMENT_1",
-              "signals": 21,
+              "signals": 20,
               "stats": {
-                "closed_trades": 21,
+                "closed_trades": 20,
                 "wins": 12,
-                "losses": 9,
-                "win_rate_percent": 57.14,
-                "net_r": -0.5013,
-                "profit_factor": 0.9413,
-                "expectancy_r": -0.0239,
+                "losses": 8,
+                "win_rate_percent": 60.0,
+                "net_r": 0.5682,
+                "profit_factor": 1.0761,
+                "expectancy_r": 0.0284,
                 "max_drawdown_r": 5.261
               },
               "recent_trades": [
@@ -923,26 +929,26 @@
               ]
             }
           ],
-          "positive_discovery_segments": 2,
+          "positive_discovery_segments": 3,
           "discovery_checks": {
             "trades": true,
             "profit_factor": false,
             "expectancy": false,
             "drawdown": false,
-            "time_segments": false
+            "time_segments": true
           },
           "discovery_passed": false,
           "holdout": {
             "window": "HOLDOUT",
-            "signals": 5,
+            "signals": 6,
             "stats": {
-              "closed_trades": 5,
+              "closed_trades": 6,
               "wins": 4,
-              "losses": 1,
-              "win_rate_percent": 80.0,
-              "net_r": 4.4061,
-              "profit_factor": 4.9074,
-              "expectancy_r": 0.8812,
+              "losses": 2,
+              "win_rate_percent": 66.67,
+              "net_r": 3.3146,
+              "profit_factor": 2.4937,
+              "expectancy_r": 0.5524,
               "max_drawdown_r": 1.1276
             },
             "recent_trades": [
@@ -975,6 +981,12 @@
                 "exit_utc": "2026-08-27T20:00:00+00:00",
                 "r": 1.0909,
                 "reason": "TIME"
+              },
+              {
+                "signal_utc": "2026-12-03T12:00:00+00:00",
+                "exit_utc": "2026-12-03T16:00:00+00:00",
+                "r": -1.09149,
+                "reason": "STOP"
               }
             ]
           },
@@ -3546,15 +3558,15 @@
         "BINANCE": {
           "discovery": {
             "window": "DISCOVERY",
-            "signals": 41,
+            "signals": 40,
             "stats": {
-              "closed_trades": 41,
+              "closed_trades": 40,
               "wins": 23,
-              "losses": 18,
-              "win_rate_percent": 56.1,
-              "net_r": -0.157,
-              "profit_factor": 0.9885,
-              "expectancy_r": -0.0038,
+              "losses": 17,
+              "win_rate_percent": 57.5,
+              "net_r": 0.0192,
+              "profit_factor": 1.0014,
+              "expectancy_r": 0.0005,
               "max_drawdown_r": 5.6728
             },
             "recent_trades": [
@@ -3635,15 +3647,15 @@
           "discovery_segments": [
             {
               "window": "DISCOVERY_SEGMENT_1",
-              "signals": 15,
+              "signals": 14,
               "stats": {
-                "closed_trades": 15,
+                "closed_trades": 14,
                 "wins": 7,
-                "losses": 8,
-                "win_rate_percent": 46.67,
-                "net_r": -1.0977,
-                "profit_factor": 0.8128,
-                "expectancy_r": -0.0732,
+                "losses": 7,
+                "win_rate_percent": 50.0,
+                "net_r": -0.9216,
+                "profit_factor": 0.8379,
+                "expectancy_r": -0.0658,
                 "max_drawdown_r": 5.2276
               },
               "recent_trades": [
@@ -3937,15 +3949,15 @@
           "discovery_passed": false,
           "holdout": {
             "window": "HOLDOUT",
-            "signals": 3,
+            "signals": 4,
             "stats": {
-              "closed_trades": 3,
+              "closed_trades": 4,
               "wins": 2,
-              "losses": 1,
-              "win_rate_percent": 66.67,
-              "net_r": 2.6672,
-              "profit_factor": 3.3656,
-              "expectancy_r": 0.8891,
+              "losses": 2,
+              "win_rate_percent": 50.0,
+              "net_r": 1.5762,
+              "profit_factor": 1.7105,
+              "expectancy_r": 0.394,
               "max_drawdown_r": 1.1275
             },
             "recent_trades": [
@@ -3966,30 +3978,36 @@
                 "exit_utc": "2026-02-06T12:00:00+00:00",
                 "r": 1.96466,
                 "reason": "TARGET"
+              },
+              {
+                "signal_utc": "2026-12-03T12:00:00+00:00",
+                "exit_utc": "2026-12-03T16:00:00+00:00",
+                "r": -1.09097,
+                "reason": "STOP"
               }
             ]
           },
           "holdout_checks": {
-            "trades": false,
+            "trades": true,
             "profit_factor": true,
             "expectancy": true,
             "net_positive": true,
             "drawdown": true
           },
-          "holdout_passed": false
+          "holdout_passed": true
         },
         "OKX": {
           "discovery": {
             "window": "DISCOVERY",
-            "signals": 43,
+            "signals": 42,
             "stats": {
-              "closed_trades": 43,
+              "closed_trades": 42,
               "wins": 25,
-              "losses": 18,
-              "win_rate_percent": 58.14,
-              "net_r": -1.4809,
-              "profit_factor": 0.9033,
-              "expectancy_r": -0.0344,
+              "losses": 17,
+              "win_rate_percent": 59.52,
+              "net_r": -0.4114,
+              "profit_factor": 0.9711,
+              "expectancy_r": -0.0098,
               "max_drawdown_r": 5.0432
             },
             "recent_trades": [
@@ -4070,15 +4088,15 @@
           "discovery_segments": [
             {
               "window": "DISCOVERY_SEGMENT_1",
-              "signals": 14,
+              "signals": 13,
               "stats": {
-                "closed_trades": 14,
+                "closed_trades": 13,
                 "wins": 8,
-                "losses": 6,
-                "win_rate_percent": 57.14,
-                "net_r": -1.5811,
-                "profit_factor": 0.7511,
-                "expectancy_r": -0.1129,
+                "losses": 5,
+                "win_rate_percent": 61.54,
+                "net_r": -0.5116,
+                "profit_factor": 0.9032,
+                "expectancy_r": -0.0394,
                 "max_drawdown_r": 4.8373
               },
               "recent_trades": [
@@ -4384,15 +4402,15 @@
           "discovery_passed": false,
           "holdout": {
             "window": "HOLDOUT",
-            "signals": 3,
+            "signals": 4,
             "stats": {
-              "closed_trades": 3,
+              "closed_trades": 4,
               "wins": 2,
-              "losses": 1,
-              "win_rate_percent": 66.67,
-              "net_r": 2.6668,
-              "profit_factor": 3.365,
-              "expectancy_r": 0.8889,
+              "losses": 2,
+              "win_rate_percent": 50.0,
+              "net_r": 1.5753,
+              "profit_factor": 1.7099,
+              "expectancy_r": 0.3938,
               "max_drawdown_r": 1.1276
             },
             "recent_trades": [
@@ -4413,17 +4431,23 @@
                 "exit_utc": "2026-02-06T12:00:00+00:00",
                 "r": 1.96454,
                 "reason": "TARGET"
+              },
+              {
+                "signal_utc": "2026-12-03T12:00:00+00:00",
+                "exit_utc": "2026-12-03T16:00:00+00:00",
+                "r": -1.09149,
+                "reason": "STOP"
               }
             ]
           },
           "holdout_checks": {
-            "trades": false,
+            "trades": true,
             "profit_factor": true,
             "expectancy": true,
             "net_positive": true,
             "drawdown": true
           },
-          "holdout_passed": false
+          "holdout_passed": true
         }
       },
       "discovery_passed_both_venues": false
