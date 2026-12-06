@@ -1,6 +1,6 @@
 {
   "schema": "TRADINGCORE_FRONTIER_VERDICT_V1",
-  "generated_at_utc": "2026-12-06T07:24:17.940959+00:00",
+  "generated_at_utc": "2026-12-06T20:25:46.369366+00:00",
   "decision": "NO_FRONTIER_CHAMPION_YET",
   "momentum_state": "NO_FRONTIER_CHAMPION_YET",
   "momentum_passing": 0,
@@ -16,7 +16,7 @@
         "wins": 20,
         "losses": 61,
         "win_rate_percent": 24.69,
-        "net_r": 9.2143,
+        "net_r": 9.2165,
         "profit_factor": 1.1361,
         "expectancy_r": 0.1138,
         "max_drawdown_r": 19.961
@@ -26,8 +26,8 @@
         "wins": 12,
         "losses": 28,
         "win_rate_percent": 30.0,
-        "net_r": -2.9651,
-        "profit_factor": 0.8949,
+        "net_r": -2.963,
+        "profit_factor": 0.895,
         "expectancy_r": -0.0741,
         "max_drawdown_r": 10.0741
       },
@@ -46,6 +46,53 @@
         "trades": true,
         "pf": false,
         "exp": true,
+        "dd": false,
+        "first_positive": false,
+        "second_positive": true,
+        "robust": true
+      },
+      "passed": false
+    },
+    {
+      "family": "DONCHIAN_48H",
+      "symbol": "SOLUSDT",
+      "timeframe": "30m",
+      "signals": 61,
+      "full": {
+        "closed_trades": 61,
+        "wins": 16,
+        "losses": 45,
+        "win_rate_percent": 26.23,
+        "net_r": 0.6094,
+        "profit_factor": 1.0119,
+        "expectancy_r": 0.01,
+        "max_drawdown_r": 21.4107
+      },
+      "first_half": {
+        "closed_trades": 30,
+        "wins": 6,
+        "losses": 24,
+        "win_rate_percent": 20.0,
+        "net_r": -4.2417,
+        "profit_factor": 0.8551,
+        "expectancy_r": -0.1414,
+        "max_drawdown_r": 21.4107
+      },
+      "second_half": {
+        "closed_trades": 31,
+        "wins": 10,
+        "losses": 21,
+        "win_rate_percent": 32.26,
+        "net_r": 4.8511,
+        "profit_factor": 1.2226,
+        "expectancy_r": 0.1565,
+        "max_drawdown_r": 12.5499
+      },
+      "segment_robustness": 0.5,
+      "checks": {
+        "trades": true,
+        "pf": false,
+        "exp": false,
         "dd": false,
         "first_positive": false,
         "second_positive": true,
@@ -172,6 +219,24 @@
       "horizon_snapshots": 1
     },
     {
+      "n": 243,
+      "avg_raw_bps": 4.8087,
+      "hit_rate_percent": 52.26,
+      "t_like": 0.9608,
+      "signal": "DEPTH_LOW_REVERSION_LONG",
+      "symbol": "ETH",
+      "horizon_snapshots": 1
+    },
+    {
+      "n": 13,
+      "avg_raw_bps": 82.4388,
+      "hit_rate_percent": 69.23,
+      "t_like": 0.9516,
+      "signal": "DEPTH_LOW_REVERSION_LONG",
+      "symbol": "SOL",
+      "horizon_snapshots": 6
+    },
+    {
       "n": 27,
       "avg_raw_bps": 35.1929,
       "hit_rate_percent": 55.56,
@@ -179,15 +244,6 @@
       "signal": "DEPTH_HIGH_CONTINUATION",
       "symbol": "SOL",
       "horizon_snapshots": 6
-    },
-    {
-      "n": 242,
-      "avg_raw_bps": 3.6827,
-      "hit_rate_percent": 52.07,
-      "t_like": 0.752,
-      "signal": "DEPTH_LOW_REVERSION_LONG",
-      "symbol": "ETH",
-      "horizon_snapshots": 1
     },
     {
       "n": 242,
@@ -215,21 +271,12 @@
       "signal": "FLOW_SELL_REVERSION_LONG",
       "symbol": "BTC",
       "horizon_snapshots": 1
-    },
-    {
-      "n": 242,
-      "avg_raw_bps": 4.4781,
-      "hit_rate_percent": 53.31,
-      "t_like": 0.4612,
-      "signal": "DEPTH_LOW_REVERSION_LONG",
-      "symbol": "ETH",
-      "horizon_snapshots": 3
     }
   ],
   "snapshots_by_symbol": {
-    "BTC": 1280,
-    "ETH": 1280,
-    "SOL": 1280
+    "BTC": 1282,
+    "ETH": 1282,
+    "SOL": 1282
   },
   "real_orders_enabled": false,
   "live_permission": false,
