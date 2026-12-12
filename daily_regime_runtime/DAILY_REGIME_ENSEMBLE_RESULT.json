@@ -1,6 +1,6 @@
 {
   "schema": "TRADINGCORE_DAILY_REGIME_ENSEMBLE_V1",
-  "generated_at_utc": "2026-12-11T18:38:55.723072+00:00",
+  "generated_at_utc": "2026-12-12T17:17:52.108996+00:00",
   "state": "NO_DAILY_REGIME_CANDIDATE",
   "history_years": 4,
   "universe": [
@@ -28,10 +28,10 @@
   "selected_holdout_passed_both_venues": false,
   "discovery_candidates": [],
   "windows": {
-    "discovery_start_utc": "2022-12-11T00:00:00+00:00",
-    "discovery_end_utc": "2025-12-07T23:59:59.999000+00:00",
-    "holdout_start_utc": "2025-12-12T00:00:00+00:00",
-    "holdout_end_utc": "2026-12-10T00:00:00+00:00"
+    "discovery_start_utc": "2022-12-12T00:00:00+00:00",
+    "discovery_end_utc": "2025-12-08T23:59:59.999000+00:00",
+    "holdout_start_utc": "2025-12-13T00:00:00+00:00",
+    "holdout_end_utc": "2026-12-11T00:00:00+00:00"
   },
   "execution_model": "daily close signal -> next daily open; market-neutral long top2/short bottom2; rank hysteresis; 15bps one-way cost; 3bps/day short-carry proxy",
   "results": [
@@ -43,24 +43,24 @@
             "calendar_days": 1093,
             "active_days": 886,
             "flat_days": 207,
-            "positive_days": 386,
-            "negative_days": 537,
-            "positive_day_rate_percent": 35.32,
-            "active_positive_day_rate_percent": 43.57,
-            "net_return_percent": -89.9343,
-            "average_daily_bps": -16.1179,
-            "profit_factor": 0.7986,
-            "annualized_sharpe": -1.0456,
+            "positive_days": 387,
+            "negative_days": 536,
+            "positive_day_rate_percent": 35.41,
+            "active_positive_day_rate_percent": 43.68,
+            "net_return_percent": -89.8036,
+            "average_daily_bps": -16.001,
+            "profit_factor": 0.8,
+            "annualized_sharpe": -1.0381,
             "max_drawdown_percent": 93.0806,
-            "average_turnover": 0.6578,
-            "total_trading_cost_percent": 108.225,
+            "average_turnover": 0.6597,
+            "total_trading_cost_percent": 108.3,
             "total_short_carry_proxy_percent": 18.8325,
             "positive_quarters": 4,
             "quarter_count": 13,
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": 15.099,
+              "2023-Q2": 15.078,
               "2023-Q3": -16.018,
               "2023-Q4": -26.62,
               "2024-Q1": 13.376,
@@ -70,15 +70,9 @@
               "2025-Q1": -41.045,
               "2025-Q2": -16.949,
               "2025-Q3": -40.354,
-              "2025-Q4": 5.732
+              "2025-Q4": 7.126
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": -37.5,
-                "regime": "DOWN_TREND",
-                "active": false
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": 107.215,
@@ -189,7 +183,13 @@
               },
               {
                 "decision_utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": -481.811,
+                "return_bps": -444.311,
+                "regime": "RANGE",
+                "active": true
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": 91.997,
                 "regime": "RANGE",
                 "active": true
               }
@@ -209,34 +209,28 @@
             "calendar_days": 362,
             "active_days": 346,
             "flat_days": 16,
-            "positive_days": 165,
-            "negative_days": 197,
-            "positive_day_rate_percent": 45.58,
-            "active_positive_day_rate_percent": 47.69,
-            "net_return_percent": 0.9215,
-            "average_daily_bps": 2.6871,
-            "profit_factor": 1.0475,
-            "annualized_sharpe": 0.2284,
+            "positive_days": 166,
+            "negative_days": 196,
+            "positive_day_rate_percent": 45.86,
+            "active_positive_day_rate_percent": 47.98,
+            "net_return_percent": 9.3699,
+            "average_daily_bps": 4.9568,
+            "profit_factor": 1.0883,
+            "annualized_sharpe": 0.4172,
             "max_drawdown_percent": 30.9586,
-            "average_turnover": 0.8653,
-            "total_trading_cost_percent": 47.3625,
-            "total_short_carry_proxy_percent": 6.9825,
+            "average_turnover": 0.8626,
+            "total_trading_cost_percent": 47.2125,
+            "total_short_carry_proxy_percent": 7.0275,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": -1.986,
+              "2025-Q4": -0.834,
               "2026-Q1": -10.555,
               "2026-Q2": 29.838,
               "2026-Q3": -21.163,
-              "2026-Q4": 12.462
+              "2026-Q4": 20.461
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": 40.757,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": 38.952,
@@ -347,7 +341,13 @@
               },
               {
                 "decision_utc": "2026-12-08T00:00:00+00:00",
-                "return_bps": -817.583,
+                "return_bps": -780.083,
+                "regime": "DOWN_TREND",
+                "active": true
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": 667.69,
                 "regime": "DOWN_TREND",
                 "active": true
               }
@@ -357,7 +357,7 @@
             "calendar_days": true,
             "active_days": true,
             "net_positive": true,
-            "profit_factor": false,
+            "profit_factor": true,
             "sharpe": true,
             "drawdown": false,
             "quarters": false
@@ -369,24 +369,24 @@
             "calendar_days": 1093,
             "active_days": 884,
             "flat_days": 209,
-            "positive_days": 395,
-            "negative_days": 528,
-            "positive_day_rate_percent": 36.14,
-            "active_positive_day_rate_percent": 44.68,
-            "net_return_percent": -88.7873,
-            "average_daily_bps": -15.0534,
-            "profit_factor": 0.8119,
-            "annualized_sharpe": -0.9677,
+            "positive_days": 396,
+            "negative_days": 527,
+            "positive_day_rate_percent": 36.23,
+            "active_positive_day_rate_percent": 44.8,
+            "net_return_percent": -88.642,
+            "average_daily_bps": -14.9368,
+            "profit_factor": 0.8132,
+            "annualized_sharpe": -0.9603,
             "max_drawdown_percent": 92.2935,
-            "average_turnover": 0.6581,
-            "total_trading_cost_percent": 108.2625,
+            "average_turnover": 0.6599,
+            "total_trading_cost_percent": 108.3375,
             "total_short_carry_proxy_percent": 18.795,
             "positive_quarters": 4,
             "quarter_count": 13,
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": 15.183,
+              "2023-Q2": 15.175,
               "2023-Q3": -9.239,
               "2023-Q4": -24.359,
               "2024-Q1": 24.088,
@@ -396,15 +396,9 @@
               "2025-Q1": -41.161,
               "2025-Q2": -15.771,
               "2025-Q3": -37.087,
-              "2025-Q4": 9.541
+              "2025-Q4": 10.969
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": -37.5,
-                "regime": "DOWN_TREND",
-                "active": false
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": 106.289,
@@ -515,7 +509,13 @@
               },
               {
                 "decision_utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": -481.267,
+                "return_bps": -443.767,
+                "regime": "RANGE",
+                "active": true
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": 90.538,
                 "regime": "RANGE",
                 "active": true
               }
@@ -535,34 +535,28 @@
             "calendar_days": 362,
             "active_days": 346,
             "flat_days": 16,
-            "positive_days": 160,
-            "negative_days": 202,
-            "positive_day_rate_percent": 44.2,
-            "active_positive_day_rate_percent": 46.24,
-            "net_return_percent": -19.3656,
-            "average_daily_bps": -3.4886,
-            "profit_factor": 0.9416,
-            "annualized_sharpe": -0.2955,
+            "positive_days": 161,
+            "negative_days": 201,
+            "positive_day_rate_percent": 44.48,
+            "active_positive_day_rate_percent": 46.53,
+            "net_return_percent": -12.6177,
+            "average_daily_bps": -1.2195,
+            "profit_factor": 0.9794,
+            "annualized_sharpe": -0.1022,
             "max_drawdown_percent": 38.4076,
-            "average_turnover": 0.8391,
-            "total_trading_cost_percent": 45.9375,
-            "total_short_carry_proxy_percent": 6.8925,
+            "average_turnover": 0.8363,
+            "total_trading_cost_percent": 45.7875,
+            "total_short_carry_proxy_percent": 6.9375,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": -1.808,
+              "2025-Q4": -0.661,
               "2026-Q1": -10.257,
               "2026-Q2": 18.851,
               "2026-Q3": -31.62,
-              "2026-Q4": 12.593
+              "2026-Q4": 20.606
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": 41.176,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": 39.597,
@@ -673,7 +667,13 @@
               },
               {
                 "decision_utc": "2026-12-08T00:00:00+00:00",
-                "return_bps": -811.366,
+                "return_bps": -773.866,
+                "regime": "DOWN_TREND",
+                "active": true
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": 668.152,
                 "regime": "DOWN_TREND",
                 "active": true
               }
@@ -705,10 +705,10 @@
             "negative_days": 491,
             "positive_day_rate_percent": 39.52,
             "active_positive_day_rate_percent": 47.73,
-            "net_return_percent": -89.7433,
-            "average_daily_bps": -16.4453,
-            "profit_factor": 0.8119,
-            "annualized_sharpe": -1.0668,
+            "net_return_percent": -89.8858,
+            "average_daily_bps": -16.5728,
+            "profit_factor": 0.8107,
+            "annualized_sharpe": -1.075,
             "max_drawdown_percent": 95.1594,
             "average_turnover": 0.4913,
             "total_trading_cost_percent": 80.7,
@@ -718,7 +718,7 @@
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": 42.796,
+              "2023-Q2": 42.665,
               "2023-Q3": -26.661,
               "2023-Q4": -46.444,
               "2024-Q1": -40.809,
@@ -728,15 +728,9 @@
               "2025-Q1": -26.852,
               "2025-Q2": -9.858,
               "2025-Q3": -58.798,
-              "2025-Q4": 44.38
+              "2025-Q4": 42.504
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": 319.017,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": 750.824,
@@ -847,7 +841,13 @@
               },
               {
                 "decision_utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": -244.12,
+                "return_bps": -229.12,
+                "regime": "RANGE",
+                "active": true
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": -145.074,
                 "regime": "RANGE",
                 "active": true
               }
@@ -867,34 +867,28 @@
             "calendar_days": 362,
             "active_days": 354,
             "flat_days": 8,
-            "positive_days": 164,
-            "negative_days": 198,
-            "positive_day_rate_percent": 45.3,
-            "active_positive_day_rate_percent": 46.33,
-            "net_return_percent": -49.7812,
-            "average_daily_bps": -15.5829,
-            "profit_factor": 0.7961,
-            "annualized_sharpe": -1.1323,
+            "positive_days": 165,
+            "negative_days": 197,
+            "positive_day_rate_percent": 45.58,
+            "active_positive_day_rate_percent": 46.61,
+            "net_return_percent": -49.192,
+            "average_daily_bps": -15.2617,
+            "profit_factor": 0.7997,
+            "annualized_sharpe": -1.1091,
             "max_drawdown_percent": 56.9079,
-            "average_turnover": 0.5829,
-            "total_trading_cost_percent": 31.8,
+            "average_turnover": 0.5815,
+            "total_trading_cost_percent": 31.725,
             "total_short_carry_proxy_percent": 7.6425,
             "positive_quarters": 0,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": -7.555,
+              "2025-Q4": -7.041,
               "2026-Q1": -13.05,
               "2026-Q2": -4.356,
               "2026-Q3": -21.178,
-              "2026-Q4": -17.128
+              "2026-Q4": -16.619
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": 812.119,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": -167.889,
@@ -1005,7 +999,13 @@
               },
               {
                 "decision_utc": "2026-12-08T00:00:00+00:00",
-                "return_bps": -183.29,
+                "return_bps": -168.29,
+                "regime": "DOWN_TREND",
+                "active": true
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": 46.068,
                 "regime": "DOWN_TREND",
                 "active": true
               }
@@ -1031,10 +1031,10 @@
             "negative_days": 494,
             "positive_day_rate_percent": 39.25,
             "active_positive_day_rate_percent": 47.4,
-            "net_return_percent": -88.2146,
-            "average_daily_bps": -15.0991,
-            "profit_factor": 0.8276,
-            "annualized_sharpe": -0.9703,
+            "net_return_percent": -88.3886,
+            "average_daily_bps": -15.2345,
+            "profit_factor": 0.8263,
+            "annualized_sharpe": -0.9789,
             "max_drawdown_percent": 94.5575,
             "average_turnover": 0.4918,
             "total_trading_cost_percent": 80.775,
@@ -1044,7 +1044,7 @@
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": 42.898,
+              "2023-Q2": 42.68,
               "2023-Q3": -26.688,
               "2023-Q4": -46.394,
               "2024-Q1": -39.685,
@@ -1054,15 +1054,9 @@
               "2025-Q1": -26.868,
               "2025-Q2": -1.505,
               "2025-Q3": -58.89,
-              "2025-Q4": 47.484
+              "2025-Q4": 45.528
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": 317.284,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": 752.048,
@@ -1173,7 +1167,13 @@
               },
               {
                 "decision_utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": -242.427,
+                "return_bps": -227.427,
+                "regime": "RANGE",
+                "active": true
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": -147.781,
                 "regime": "RANGE",
                 "active": true
               }
@@ -1193,34 +1193,28 @@
             "calendar_days": 362,
             "active_days": 354,
             "flat_days": 8,
-            "positive_days": 164,
-            "negative_days": 198,
-            "positive_day_rate_percent": 45.3,
-            "active_positive_day_rate_percent": 46.33,
-            "net_return_percent": -34.4678,
-            "average_daily_bps": -7.9879,
-            "profit_factor": 0.8937,
-            "annualized_sharpe": -0.5596,
+            "positive_days": 165,
+            "negative_days": 197,
+            "positive_day_rate_percent": 45.58,
+            "active_positive_day_rate_percent": 46.61,
+            "net_return_percent": -33.6805,
+            "average_daily_bps": -7.6591,
+            "profit_factor": 0.8978,
+            "annualized_sharpe": -0.5366,
             "max_drawdown_percent": 50.1203,
-            "average_turnover": 0.5559,
-            "total_trading_cost_percent": 30.3375,
+            "average_turnover": 0.5546,
+            "total_trading_cost_percent": 30.2625,
             "total_short_carry_proxy_percent": 7.5975,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.759,
+              "2025-Q4": 1.339,
               "2026-Q1": 4.926,
               "2026-Q2": -4.403,
               "2026-Q3": -21.89,
-              "2026-Q4": -16.988
+              "2026-Q4": -16.472
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": 813.149,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": -167.428,
@@ -1331,7 +1325,13 @@
               },
               {
                 "decision_utc": "2026-12-08T00:00:00+00:00",
-                "return_bps": -184.5,
+                "return_bps": -169.5,
+                "regime": "DOWN_TREND",
+                "active": true
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": 46.885,
                 "regime": "DOWN_TREND",
                 "active": true
               }
@@ -1359,24 +1359,24 @@
             "calendar_days": 1093,
             "active_days": 910,
             "flat_days": 183,
-            "positive_days": 445,
-            "negative_days": 478,
-            "positive_day_rate_percent": 40.71,
-            "active_positive_day_rate_percent": 48.9,
-            "net_return_percent": 69.2233,
-            "average_daily_bps": 8.7035,
-            "profit_factor": 1.1175,
-            "annualized_sharpe": 0.5939,
+            "positive_days": 444,
+            "negative_days": 479,
+            "positive_day_rate_percent": 40.62,
+            "active_positive_day_rate_percent": 48.79,
+            "net_return_percent": 61.9091,
+            "average_daily_bps": 8.2402,
+            "profit_factor": 1.1119,
+            "annualized_sharpe": 0.5667,
             "max_drawdown_percent": 50.6771,
             "average_turnover": 0.4774,
             "total_trading_cost_percent": 78.4125,
-            "total_short_carry_proxy_percent": 19.53,
+            "total_short_carry_proxy_percent": 19.44,
             "positive_quarters": 6,
             "quarter_count": 13,
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": 47.822,
+              "2023-Q2": 43.294,
               "2023-Q3": -34.768,
               "2023-Q4": 26.858,
               "2024-Q1": -9.415,
@@ -1386,15 +1386,9 @@
               "2025-Q1": -0.523,
               "2025-Q2": -4.379,
               "2025-Q3": -17.675,
-              "2025-Q4": 16.81
+              "2025-Q4": 15.292
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": -126.218,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": 49.765,
@@ -1505,7 +1499,13 @@
               },
               {
                 "decision_utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": -244.12,
+                "return_bps": -229.12,
+                "regime": "RANGE",
+                "active": true
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": -145.074,
                 "regime": "RANGE",
                 "active": true
               }
@@ -1529,30 +1529,24 @@
             "negative_days": 210,
             "positive_day_rate_percent": 41.99,
             "active_positive_day_rate_percent": 42.94,
-            "net_return_percent": -48.2392,
-            "average_daily_bps": -15.4256,
-            "profit_factor": 0.7798,
-            "annualized_sharpe": -1.244,
+            "net_return_percent": -48.0377,
+            "average_daily_bps": -15.319,
+            "profit_factor": 0.7811,
+            "annualized_sharpe": -1.2355,
             "max_drawdown_percent": 61.073,
-            "average_turnover": 0.5787,
-            "total_trading_cost_percent": 31.575,
+            "average_turnover": 0.5801,
+            "total_trading_cost_percent": 31.65,
             "total_short_carry_proxy_percent": 7.515,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 5.547,
+              "2025-Q4": 5.374,
               "2026-Q1": -23.289,
               "2026-Q2": 7.09,
               "2026-Q3": -31.019,
-              "2026-Q4": -13.459
+              "2026-Q4": -12.979
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": -26.831,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": -27.795,
@@ -1663,7 +1657,13 @@
               },
               {
                 "decision_utc": "2026-12-08T00:00:00+00:00",
-                "return_bps": -194.418,
+                "return_bps": -179.418,
+                "regime": "DOWN_TREND",
+                "active": true
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": 40.126,
                 "regime": "DOWN_TREND",
                 "active": true
               }
@@ -1689,20 +1689,20 @@
             "negative_days": 486,
             "positive_day_rate_percent": 39.98,
             "active_positive_day_rate_percent": 48.02,
-            "net_return_percent": 3.8851,
-            "average_daily_bps": 4.4179,
-            "profit_factor": 1.0575,
-            "annualized_sharpe": 0.2959,
+            "net_return_percent": -0.0258,
+            "average_daily_bps": 4.01,
+            "profit_factor": 1.0525,
+            "annualized_sharpe": 0.2706,
             "max_drawdown_percent": 53.0606,
-            "average_turnover": 0.4796,
-            "total_trading_cost_percent": 78.7875,
-            "total_short_carry_proxy_percent": 19.5,
+            "average_turnover": 0.4774,
+            "total_trading_cost_percent": 78.4125,
+            "total_short_carry_proxy_percent": 19.41,
             "positive_quarters": 5,
             "quarter_count": 13,
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": 49.2,
+              "2023-Q2": 45.513,
               "2023-Q3": -34.884,
               "2023-Q4": 26.933,
               "2024-Q1": -9.872,
@@ -1712,15 +1712,9 @@
               "2025-Q1": -22.626,
               "2025-Q2": -4.399,
               "2025-Q3": -28.03,
-              "2025-Q4": 16.953
+              "2025-Q4": 15.402
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": -127.469,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": 49.065,
@@ -1831,7 +1825,13 @@
               },
               {
                 "decision_utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": -242.427,
+                "return_bps": -227.427,
+                "regime": "RANGE",
+                "active": true
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": -147.781,
                 "regime": "RANGE",
                 "active": true
               }
@@ -1840,7 +1840,7 @@
           "discovery_checks": {
             "calendar_days": true,
             "active_days": true,
-            "net_positive": true,
+            "net_positive": false,
             "profit_factor": false,
             "sharpe": false,
             "drawdown": false,
@@ -1855,30 +1855,24 @@
             "negative_days": 208,
             "positive_day_rate_percent": 42.54,
             "active_positive_day_rate_percent": 43.38,
-            "net_return_percent": -43.2515,
-            "average_daily_bps": -12.7947,
-            "profit_factor": 0.8185,
-            "annualized_sharpe": -1.0145,
+            "net_return_percent": -43.0157,
+            "average_daily_bps": -12.6809,
+            "profit_factor": 0.82,
+            "annualized_sharpe": -1.0056,
             "max_drawdown_percent": 57.2898,
-            "average_turnover": 0.5912,
-            "total_trading_cost_percent": 32.25,
+            "average_turnover": 0.5925,
+            "total_trading_cost_percent": 32.325,
             "total_short_carry_proxy_percent": 7.665,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 5.591,
+              "2025-Q4": 5.425,
               "2026-Q1": -21.874,
               "2026-Q2": 15.441,
               "2026-Q3": -31.033,
-              "2026-Q4": -13.596
+              "2026-Q4": -13.101
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": -27.13,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": -28.65,
@@ -1989,7 +1983,13 @@
               },
               {
                 "decision_utc": "2026-12-08T00:00:00+00:00",
-                "return_bps": -199.544,
+                "return_bps": -184.544,
+                "regime": "DOWN_TREND",
+                "active": true
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": 41.93,
                 "regime": "DOWN_TREND",
                 "active": true
               }
@@ -2017,16 +2017,16 @@
             "calendar_days": 1093,
             "active_days": 690,
             "flat_days": 403,
-            "positive_days": 300,
+            "positive_days": 299,
             "negative_days": 552,
-            "positive_day_rate_percent": 27.45,
-            "active_positive_day_rate_percent": 43.48,
-            "net_return_percent": -89.2482,
-            "average_daily_bps": -19.2073,
-            "profit_factor": 0.5989,
-            "annualized_sharpe": -2.4311,
-            "max_drawdown_percent": 89.4286,
-            "average_turnover": 0.9106,
+            "positive_day_rate_percent": 27.36,
+            "active_positive_day_rate_percent": 43.33,
+            "net_return_percent": -89.4881,
+            "average_daily_bps": -19.4115,
+            "profit_factor": 0.5962,
+            "annualized_sharpe": -2.4549,
+            "max_drawdown_percent": 89.5438,
+            "average_turnover": 0.9097,
             "total_trading_cost_percent": 149.2875,
             "total_short_carry_proxy_percent": 10.9575,
             "positive_quarters": 1,
@@ -2034,7 +2034,7 @@
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": -13.214,
+              "2023-Q2": -13.225,
               "2023-Q3": -0.788,
               "2023-Q4": -30.053,
               "2024-Q1": -36.659,
@@ -2044,15 +2044,9 @@
               "2025-Q1": -31.1,
               "2025-Q2": 1.594,
               "2025-Q3": -19.58,
-              "2025-Q4": -0.921
+              "2025-Q4": -3.119
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": 132.745,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": -12.163,
@@ -2166,6 +2160,12 @@
                 "return_bps": -15.0,
                 "regime": "RANGE",
                 "active": false
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": -221.777,
+                "regime": "RANGE",
+                "active": true
               }
             ]
           },
@@ -2183,34 +2183,28 @@
             "calendar_days": 362,
             "active_days": 162,
             "flat_days": 200,
-            "positive_days": 64,
-            "negative_days": 182,
-            "positive_day_rate_percent": 17.68,
-            "active_positive_day_rate_percent": 39.51,
-            "net_return_percent": -48.0474,
-            "average_daily_bps": -16.9341,
-            "profit_factor": 0.4365,
-            "annualized_sharpe": -2.2925,
+            "positive_days": 65,
+            "negative_days": 180,
+            "positive_day_rate_percent": 17.96,
+            "active_positive_day_rate_percent": 40.12,
+            "net_return_percent": -47.6945,
+            "average_daily_bps": -16.7467,
+            "profit_factor": 0.4418,
+            "annualized_sharpe": -2.2664,
             "max_drawdown_percent": 48.3766,
-            "average_turnover": 0.6733,
+            "average_turnover": 0.6706,
             "total_trading_cost_percent": 36.5625,
             "total_short_carry_proxy_percent": 2.145,
             "positive_quarters": 0,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": -0.523,
+              "2025-Q4": -0.336,
               "2026-Q1": -30.24,
               "2026-Q2": -7.113,
               "2026-Q3": -11.522,
-              "2026-Q4": -8.905
+              "2026-Q4": -8.459
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": 0.0,
-                "regime": "DOWN_TREND",
-                "active": false
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -2324,6 +2318,12 @@
                 "return_bps": -15.0,
                 "regime": "DOWN_TREND",
                 "active": false
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": 49.012,
+                "regime": "DOWN_TREND",
+                "active": true
               }
             ]
           },
@@ -2343,16 +2343,16 @@
             "calendar_days": 1093,
             "active_days": 692,
             "flat_days": 401,
-            "positive_days": 297,
+            "positive_days": 296,
             "negative_days": 555,
-            "positive_day_rate_percent": 27.17,
-            "active_positive_day_rate_percent": 42.92,
-            "net_return_percent": -92.2704,
-            "average_daily_bps": -22.2005,
-            "profit_factor": 0.5524,
-            "annualized_sharpe": -2.788,
-            "max_drawdown_percent": 92.4047,
-            "average_turnover": 0.9099,
+            "positive_day_rate_percent": 27.08,
+            "active_positive_day_rate_percent": 42.77,
+            "net_return_percent": -92.4442,
+            "average_daily_bps": -22.4063,
+            "profit_factor": 0.5499,
+            "annualized_sharpe": -2.8117,
+            "max_drawdown_percent": 92.4844,
+            "average_turnover": 0.909,
             "total_trading_cost_percent": 149.175,
             "total_short_carry_proxy_percent": 10.9425,
             "positive_quarters": 1,
@@ -2360,7 +2360,7 @@
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": -14.608,
+              "2023-Q2": -14.62,
               "2023-Q3": -0.925,
               "2023-Q4": -27.717,
               "2024-Q1": -38.64,
@@ -2370,15 +2370,9 @@
               "2025-Q1": -32.06,
               "2025-Q2": 2.008,
               "2025-Q3": -19.401,
-              "2025-Q4": -0.621
+              "2025-Q4": -2.842
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": 134.994,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": -14.381,
@@ -2492,6 +2486,12 @@
                 "return_bps": -15.0,
                 "regime": "RANGE",
                 "active": false
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": -223.476,
+                "regime": "RANGE",
+                "active": true
               }
             ]
           },
@@ -2509,34 +2509,28 @@
             "calendar_days": 362,
             "active_days": 160,
             "flat_days": 202,
-            "positive_days": 62,
-            "negative_days": 185,
-            "positive_day_rate_percent": 17.13,
-            "active_positive_day_rate_percent": 38.75,
-            "net_return_percent": -47.507,
-            "average_daily_bps": -16.6533,
-            "profit_factor": 0.4378,
-            "annualized_sharpe": -2.2602,
+            "positive_days": 63,
+            "negative_days": 183,
+            "positive_day_rate_percent": 17.4,
+            "active_positive_day_rate_percent": 39.38,
+            "net_return_percent": -47.1401,
+            "average_daily_bps": -16.4605,
+            "profit_factor": 0.4432,
+            "annualized_sharpe": -2.2333,
             "max_drawdown_percent": 47.8222,
-            "average_turnover": 0.6727,
+            "average_turnover": 0.6699,
             "total_trading_cost_percent": 36.525,
             "total_short_carry_proxy_percent": 2.1225,
             "positive_quarters": 0,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": -0.59,
+              "2025-Q4": -0.391,
               "2026-Q1": -30.118,
               "2026-Q2": -7.271,
               "2026-Q3": -10.551,
-              "2026-Q4": -8.9
+              "2026-Q4": -8.446
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": 0.0,
-                "regime": "DOWN_TREND",
-                "active": false
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -2650,6 +2644,12 @@
                 "return_bps": -15.0,
                 "regime": "DOWN_TREND",
                 "active": false
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": 49.829,
+                "regime": "DOWN_TREND",
+                "active": true
               }
             ]
           },
@@ -2676,15 +2676,15 @@
             "active_days": 687,
             "flat_days": 406,
             "positive_days": 323,
-            "negative_days": 524,
+            "negative_days": 523,
             "positive_day_rate_percent": 29.55,
             "active_positive_day_rate_percent": 47.02,
-            "net_return_percent": -70.6548,
-            "average_daily_bps": -9.0947,
-            "profit_factor": 0.8302,
-            "annualized_sharpe": -0.8413,
-            "max_drawdown_percent": 70.6548,
-            "average_turnover": 0.7402,
+            "net_return_percent": -70.5969,
+            "average_daily_bps": -9.0767,
+            "profit_factor": 0.8305,
+            "annualized_sharpe": -0.8397,
+            "max_drawdown_percent": 70.5975,
+            "average_turnover": 0.7392,
             "total_trading_cost_percent": 121.35,
             "total_short_carry_proxy_percent": 12.1275,
             "positive_quarters": 4,
@@ -2692,7 +2692,7 @@
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": -30.627,
+              "2023-Q2": -30.213,
               "2023-Q3": 5.875,
               "2023-Q4": -32.884,
               "2024-Q1": -16.202,
@@ -2702,15 +2702,9 @@
               "2025-Q1": -3.351,
               "2025-Q2": 19.837,
               "2025-Q3": -36.96,
-              "2025-Q4": -10.012
+              "2025-Q4": -10.37
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": 111.63,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": -962.323,
@@ -2824,6 +2818,12 @@
                 "return_bps": -37.5,
                 "regime": "RANGE",
                 "active": false
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": -39.802,
+                "regime": "RANGE",
+                "active": true
               }
             ]
           },
@@ -2841,34 +2841,28 @@
             "calendar_days": 362,
             "active_days": 164,
             "flat_days": 198,
-            "positive_days": 82,
+            "positive_days": 81,
             "negative_days": 167,
-            "positive_day_rate_percent": 22.65,
-            "active_positive_day_rate_percent": 50.0,
-            "net_return_percent": -11.7558,
-            "average_daily_bps": -2.1524,
-            "profit_factor": 0.9228,
-            "annualized_sharpe": -0.2449,
+            "positive_day_rate_percent": 22.38,
+            "active_positive_day_rate_percent": 49.39,
+            "net_return_percent": -12.0789,
+            "average_daily_bps": -2.2542,
+            "profit_factor": 0.919,
+            "annualized_sharpe": -0.2565,
             "max_drawdown_percent": 18.3114,
-            "average_turnover": 0.6354,
+            "average_turnover": 0.6326,
             "total_trading_cost_percent": 34.5,
             "total_short_carry_proxy_percent": 2.625,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.424,
+              "2025-Q4": 0.057,
               "2026-Q1": -3.601,
               "2026-Q2": 2.999,
               "2026-Q3": -4.97,
               "2026-Q4": -6.872
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": 0.0,
-                "regime": "DOWN_TREND",
-                "active": false
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -2982,6 +2976,12 @@
                 "return_bps": -15.0,
                 "regime": "DOWN_TREND",
                 "active": false
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": -0.018,
+                "regime": "DOWN_TREND",
+                "active": true
               }
             ]
           },
@@ -3002,15 +3002,15 @@
             "active_days": 690,
             "flat_days": 403,
             "positive_days": 324,
-            "negative_days": 523,
+            "negative_days": 522,
             "positive_day_rate_percent": 29.64,
             "active_positive_day_rate_percent": 46.96,
-            "net_return_percent": -72.1222,
-            "average_daily_bps": -9.5971,
-            "profit_factor": 0.8218,
-            "annualized_sharpe": -0.8956,
-            "max_drawdown_percent": 72.132,
-            "average_turnover": 0.7445,
+            "net_return_percent": -72.08,
+            "average_daily_bps": -9.5832,
+            "profit_factor": 0.822,
+            "annualized_sharpe": -0.8943,
+            "max_drawdown_percent": 72.2463,
+            "average_turnover": 0.7436,
             "total_trading_cost_percent": 122.0625,
             "total_short_carry_proxy_percent": 12.2625,
             "positive_quarters": 4,
@@ -3018,7 +3018,7 @@
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": -30.138,
+              "2023-Q2": -29.744,
               "2023-Q3": 3.203,
               "2023-Q4": -33.07,
               "2024-Q1": -9.508,
@@ -3028,15 +3028,9 @@
               "2025-Q1": -8.213,
               "2025-Q2": 3.375,
               "2025-Q3": -35.206,
-              "2025-Q4": -4.526
+              "2025-Q4": -4.918
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": 189.1,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": -222.162,
@@ -3150,6 +3144,12 @@
                 "return_bps": -37.5,
                 "regime": "RANGE",
                 "active": false
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": -41.022,
+                "regime": "RANGE",
+                "active": true
               }
             ]
           },
@@ -3168,33 +3168,27 @@
             "active_days": 162,
             "flat_days": 200,
             "positive_days": 81,
-            "negative_days": 168,
+            "negative_days": 167,
             "positive_day_rate_percent": 22.38,
             "active_positive_day_rate_percent": 50.0,
-            "net_return_percent": -0.052,
-            "average_daily_bps": 1.2808,
-            "profit_factor": 1.0491,
-            "annualized_sharpe": 0.1459,
+            "net_return_percent": -0.4186,
+            "average_daily_bps": 1.1789,
+            "profit_factor": 1.0453,
+            "annualized_sharpe": 0.1343,
             "max_drawdown_percent": 15.8698,
-            "average_turnover": 0.634,
+            "average_turnover": 0.6312,
             "total_trading_cost_percent": 34.425,
             "total_short_carry_proxy_percent": 2.595,
-            "positive_quarters": 3,
+            "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.325,
+              "2025-Q4": -0.044,
               "2026-Q1": -4.26,
               "2026-Q2": 2.933,
               "2026-Q3": 10.586,
-              "2026-Q4": -8.585
+              "2026-Q4": -8.584
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": 0.0,
-                "regime": "DOWN_TREND",
-                "active": false
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -3308,6 +3302,12 @@
                 "return_bps": -15.0,
                 "regime": "DOWN_TREND",
                 "active": false
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": 0.171,
+                "regime": "DOWN_TREND",
+                "active": true
               }
             ]
           },
@@ -3318,7 +3318,7 @@
             "profit_factor": false,
             "sharpe": true,
             "drawdown": false,
-            "quarters": true
+            "quarters": false
           },
           "holdout_passed": false
         }
@@ -3334,23 +3334,23 @@
             "active_days": 783,
             "flat_days": 310,
             "positive_days": 339,
-            "negative_days": 558,
+            "negative_days": 557,
             "positive_day_rate_percent": 31.02,
             "active_positive_day_rate_percent": 43.3,
-            "net_return_percent": -87.7449,
-            "average_daily_bps": -16.8681,
-            "profit_factor": 0.7318,
-            "annualized_sharpe": -1.4976,
-            "max_drawdown_percent": 88.476,
-            "average_turnover": 0.7786,
-            "total_trading_cost_percent": 128.025,
+            "net_return_percent": -87.7016,
+            "average_daily_bps": -16.8364,
+            "profit_factor": 0.7322,
+            "annualized_sharpe": -1.4949,
+            "max_drawdown_percent": 88.4074,
+            "average_turnover": 0.779,
+            "total_trading_cost_percent": 127.875,
             "total_short_carry_proxy_percent": 14.4225,
             "positive_quarters": 2,
             "quarter_count": 13,
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": -11.813,
+              "2023-Q2": -11.286,
               "2023-Q3": -28.782,
               "2023-Q4": -36.708,
               "2024-Q1": 3.608,
@@ -3360,15 +3360,9 @@
               "2025-Q1": -14.599,
               "2025-Q2": -9.878,
               "2025-Q3": -46.452,
-              "2025-Q4": -0.535
+              "2025-Q4": -0.777
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": -160.241,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": 122.215,
@@ -3479,7 +3473,13 @@
               },
               {
                 "decision_utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": -193.938,
+                "return_bps": -156.438,
+                "regime": "RANGE",
+                "active": true
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": -62.302,
                 "regime": "RANGE",
                 "active": true
               }
@@ -3500,33 +3500,27 @@
             "active_days": 209,
             "flat_days": 153,
             "positive_days": 81,
-            "negative_days": 214,
+            "negative_days": 213,
             "positive_day_rate_percent": 22.38,
             "active_positive_day_rate_percent": 38.76,
-            "net_return_percent": -52.1401,
-            "average_daily_bps": -19.7253,
-            "profit_factor": 0.4835,
-            "annualized_sharpe": -3.4371,
-            "max_drawdown_percent": 52.6977,
-            "average_turnover": 0.7348,
-            "total_trading_cost_percent": 40.05,
+            "net_return_percent": -51.8105,
+            "average_daily_bps": -19.5359,
+            "profit_factor": 0.4874,
+            "annualized_sharpe": -3.4035,
+            "max_drawdown_percent": 52.6252,
+            "average_turnover": 0.7293,
+            "total_trading_cost_percent": 39.75,
             "total_short_carry_proxy_percent": 3.24,
             "positive_quarters": 0,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": -4.142,
+              "2025-Q4": -4.493,
               "2026-Q1": -8.956,
               "2026-Q2": -12.709,
               "2026-Q3": -31.015,
-              "2026-Q4": -8.931
+              "2026-Q4": -7.967
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": -93.213,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": -15.0,
@@ -3637,7 +3631,13 @@
               },
               {
                 "decision_utc": "2026-12-08T00:00:00+00:00",
-                "return_bps": -218.41,
+                "return_bps": -203.41,
+                "regime": "DOWN_TREND",
+                "active": true
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": 90.38,
                 "regime": "DOWN_TREND",
                 "active": true
               }
@@ -3660,23 +3660,23 @@
             "active_days": 783,
             "flat_days": 310,
             "positive_days": 343,
-            "negative_days": 552,
+            "negative_days": 551,
             "positive_day_rate_percent": 31.38,
             "active_positive_day_rate_percent": 43.81,
-            "net_return_percent": -87.2821,
-            "average_daily_bps": -16.4187,
-            "profit_factor": 0.7429,
-            "annualized_sharpe": -1.4265,
+            "net_return_percent": -87.243,
+            "average_daily_bps": -16.3912,
+            "profit_factor": 0.7432,
+            "annualized_sharpe": -1.4243,
             "max_drawdown_percent": 88.0418,
-            "average_turnover": 0.7925,
-            "total_trading_cost_percent": 130.3125,
+            "average_turnover": 0.793,
+            "total_trading_cost_percent": 130.1625,
             "total_short_carry_proxy_percent": 14.595,
             "positive_quarters": 3,
             "quarter_count": 13,
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": -11.688,
+              "2023-Q2": -11.19,
               "2023-Q3": -19.565,
               "2023-Q4": -26.626,
               "2024-Q1": 1.124,
@@ -3686,15 +3686,9 @@
               "2025-Q1": -15.934,
               "2025-Q2": -26.53,
               "2025-Q3": -46.887,
-              "2025-Q4": 2.629
+              "2025-Q4": 2.367
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": -161.656,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": 121.289,
@@ -3805,7 +3799,13 @@
               },
               {
                 "decision_utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": -195.005,
+                "return_bps": -157.505,
+                "regime": "RANGE",
+                "active": true
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": -63.522,
                 "regime": "RANGE",
                 "active": true
               }
@@ -3826,33 +3826,27 @@
             "active_days": 207,
             "flat_days": 155,
             "positive_days": 80,
-            "negative_days": 215,
+            "negative_days": 214,
             "positive_day_rate_percent": 22.1,
             "active_positive_day_rate_percent": 38.65,
-            "net_return_percent": -42.4363,
-            "average_daily_bps": -14.5781,
-            "profit_factor": 0.6017,
-            "annualized_sharpe": -2.4172,
-            "max_drawdown_percent": 43.6073,
-            "average_turnover": 0.7438,
-            "total_trading_cost_percent": 40.5375,
+            "net_return_percent": -42.036,
+            "average_daily_bps": -14.3868,
+            "profit_factor": 0.6061,
+            "annualized_sharpe": -2.3853,
+            "max_drawdown_percent": 43.5208,
+            "average_turnover": 0.7383,
+            "total_trading_cost_percent": 40.2375,
             "total_short_carry_proxy_percent": 3.255,
             "positive_quarters": 0,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": -3.647,
+              "2025-Q4": -4.002,
               "2026-Q1": -6.502,
               "2026-Q2": -12.453,
               "2026-Q3": -20.038,
-              "2026-Q4": -8.725
+              "2026-Q4": -7.75
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": -93.64,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": 52.888,
@@ -3963,7 +3957,13 @@
               },
               {
                 "decision_utc": "2026-12-08T00:00:00+00:00",
-                "return_bps": -222.478,
+                "return_bps": -207.478,
+                "regime": "DOWN_TREND",
+                "active": true
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": 91.296,
                 "regime": "DOWN_TREND",
                 "active": true
               }
@@ -3989,27 +3989,27 @@
         "BINANCE": {
           "discovery": {
             "calendar_days": 1093,
-            "active_days": 753,
-            "flat_days": 340,
-            "positive_days": 348,
-            "negative_days": 457,
-            "positive_day_rate_percent": 31.84,
-            "active_positive_day_rate_percent": 46.22,
-            "net_return_percent": -57.7682,
-            "average_daily_bps": -5.4236,
-            "profit_factor": 0.9054,
-            "annualized_sharpe": -0.466,
-            "max_drawdown_percent": 67.5539,
-            "average_turnover": 0.531,
-            "total_trading_cost_percent": 87.2552,
-            "total_short_carry_proxy_percent": 13.8465,
+            "active_days": 754,
+            "flat_days": 339,
+            "positive_days": 346,
+            "negative_days": 460,
+            "positive_day_rate_percent": 31.66,
+            "active_positive_day_rate_percent": 45.89,
+            "net_return_percent": -56.5073,
+            "average_daily_bps": -5.1585,
+            "profit_factor": 0.9097,
+            "annualized_sharpe": -0.4435,
+            "max_drawdown_percent": 67.8856,
+            "average_turnover": 0.5321,
+            "total_trading_cost_percent": 87.3834,
+            "total_short_carry_proxy_percent": 13.8405,
             "positive_quarters": 4,
             "quarter_count": 13,
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": 24.121,
-              "2023-Q3": -26.181,
+              "2023-Q2": 28.442,
+              "2023-Q3": -25.775,
               "2023-Q4": 19.118,
               "2024-Q1": -8.817,
               "2024-Q2": -25.508,
@@ -4018,15 +4018,9 @@
               "2025-Q1": -19.307,
               "2025-Q2": 6.946,
               "2025-Q3": -31.885,
-              "2025-Q4": -2.783
+              "2025-Q4": -3.777
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": 111.166,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": -284.541,
@@ -4137,7 +4131,13 @@
               },
               {
                 "decision_utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": -285.935,
+                "return_bps": -266.98,
+                "regime": "RANGE",
+                "active": true
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": -121.514,
                 "regime": "RANGE",
                 "active": true
               }
@@ -4161,30 +4161,24 @@
             "negative_days": 165,
             "positive_day_rate_percent": 32.87,
             "active_positive_day_rate_percent": 46.12,
-            "net_return_percent": -44.4998,
-            "average_daily_bps": -14.8416,
-            "profit_factor": 0.6612,
-            "annualized_sharpe": -1.7045,
+            "net_return_percent": -40.9883,
+            "average_daily_bps": -13.0956,
+            "profit_factor": 0.7007,
+            "annualized_sharpe": -1.474,
             "max_drawdown_percent": 46.8273,
-            "average_turnover": 0.6488,
-            "total_trading_cost_percent": 35.6047,
-            "total_short_carry_proxy_percent": 4.1937,
-            "positive_quarters": 1,
+            "average_turnover": 0.6491,
+            "total_trading_cost_percent": 35.6193,
+            "total_short_carry_proxy_percent": 4.2422,
+            "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": -3.861,
+              "2025-Q4": -4.566,
               "2026-Q1": -32.365,
               "2026-Q2": 5.405,
               "2026-Q3": -16.068,
-              "2026-Q4": -3.521
+              "2026-Q4": 3.341
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": 16.495,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": 39.429,
@@ -4295,7 +4289,13 @@
               },
               {
                 "decision_utc": "2026-12-08T00:00:00+00:00",
-                "return_bps": -817.583,
+                "return_bps": -780.083,
+                "regime": "DOWN_TREND",
+                "active": true
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": 667.69,
                 "regime": "DOWN_TREND",
                 "active": true
               }
@@ -4315,27 +4315,27 @@
         "OKX": {
           "discovery": {
             "calendar_days": 1093,
-            "active_days": 739,
-            "flat_days": 354,
-            "positive_days": 354,
-            "negative_days": 430,
-            "positive_day_rate_percent": 32.39,
-            "active_positive_day_rate_percent": 47.9,
-            "net_return_percent": -48.3289,
-            "average_daily_bps": -3.8959,
-            "profit_factor": 0.9265,
-            "annualized_sharpe": -0.3596,
-            "max_drawdown_percent": 61.3503,
-            "average_turnover": 0.4976,
-            "total_trading_cost_percent": 81.782,
-            "total_short_carry_proxy_percent": 13.6012,
-            "positive_quarters": 5,
+            "active_days": 740,
+            "flat_days": 353,
+            "positive_days": 352,
+            "negative_days": 433,
+            "positive_day_rate_percent": 32.2,
+            "active_positive_day_rate_percent": 47.57,
+            "net_return_percent": -47.3154,
+            "average_daily_bps": -3.7218,
+            "profit_factor": 0.9296,
+            "annualized_sharpe": -0.3437,
+            "max_drawdown_percent": 61.5002,
+            "average_turnover": 0.4985,
+            "total_trading_cost_percent": 81.8862,
+            "total_short_carry_proxy_percent": 13.5887,
+            "positive_quarters": 4,
             "quarter_count": 13,
             "quarter_returns_percent": {
               "2022-Q4": 0.0,
               "2023-Q1": 0.0,
-              "2023-Q2": 27.768,
-              "2023-Q3": -27.081,
+              "2023-Q2": 30.974,
+              "2023-Q3": -26.82,
               "2023-Q4": 19.691,
               "2024-Q1": 5.822,
               "2024-Q2": -15.596,
@@ -4344,15 +4344,9 @@
               "2025-Q1": -19.742,
               "2025-Q2": -13.826,
               "2025-Q3": -24.838,
-              "2025-Q4": 0.505
+              "2025-Q4": -0.388
             },
             "recent_days": [
-              {
-                "decision_utc": "2025-11-18T00:00:00+00:00",
-                "return_bps": 140.05,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2025-11-19T00:00:00+00:00",
                 "return_bps": 101.576,
@@ -4463,7 +4457,13 @@
               },
               {
                 "decision_utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": -293.408,
+                "return_bps": -273.606,
+                "regime": "RANGE",
+                "active": true
+              },
+              {
+                "decision_utc": "2025-12-08T00:00:00+00:00",
+                "return_bps": -109.067,
                 "regime": "RANGE",
                 "active": true
               }
@@ -4487,30 +4487,24 @@
             "negative_days": 178,
             "positive_day_rate_percent": 33.98,
             "active_positive_day_rate_percent": 43.93,
-            "net_return_percent": -40.6079,
-            "average_daily_bps": -13.1255,
-            "profit_factor": 0.698,
-            "annualized_sharpe": -1.5906,
+            "net_return_percent": -36.8087,
+            "average_daily_bps": -11.3617,
+            "profit_factor": 0.7383,
+            "annualized_sharpe": -1.3466,
             "max_drawdown_percent": 43.5999,
-            "average_turnover": 0.618,
-            "total_trading_cost_percent": 33.9347,
-            "total_short_carry_proxy_percent": 4.3852,
-            "positive_quarters": 1,
+            "average_turnover": 0.6178,
+            "total_trading_cost_percent": 33.9221,
+            "total_short_carry_proxy_percent": 4.4348,
+            "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": -5.164,
+              "2025-Q4": -5.802,
               "2026-Q1": -28.008,
               "2026-Q2": 13.069,
               "2026-Q3": -20.764,
-              "2026-Q4": -2.903
+              "2026-Q4": 4.007
             },
             "recent_days": [
-              {
-                "decision_utc": "2026-11-19T00:00:00+00:00",
-                "return_bps": 29.132,
-                "regime": "DOWN_TREND",
-                "active": true
-              },
               {
                 "decision_utc": "2026-11-20T00:00:00+00:00",
                 "return_bps": 42.813,
@@ -4621,7 +4615,13 @@
               },
               {
                 "decision_utc": "2026-12-08T00:00:00+00:00",
-                "return_bps": -811.366,
+                "return_bps": -773.866,
+                "regime": "DOWN_TREND",
+                "active": true
+              },
+              {
+                "decision_utc": "2026-12-09T00:00:00+00:00",
+                "return_bps": 668.152,
                 "regime": "DOWN_TREND",
                 "active": true
               }
