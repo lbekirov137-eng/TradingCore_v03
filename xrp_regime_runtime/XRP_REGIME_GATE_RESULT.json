@@ -1,6 +1,6 @@
 {
   "schema": "TRADINGCORE_XRP_REGIME_GATE_V1",
-  "generated_at_utc": "2026-12-18T08:50:37.459114+00:00",
+  "generated_at_utc": "2026-12-19T08:38:41.292534+00:00",
   "state": "NO_XRP_REGIME_CANDIDATE",
   "history_years": 5,
   "holdout_days": 365,
@@ -19,12 +19,12 @@
   "selection_rule": "Select once using discovery only; evaluate selected gate once on final-year holdout across Binance and OKX.",
   "execution_model": "next-bar-open; conservative TradingCore costs; adverse stop first; spot long-only; 1x capital cap",
   "discovery_window_utc": {
-    "start": "2021-12-18T04:00:00+00:00",
-    "end": "2025-12-16T03:59:59.999000+00:00"
+    "start": "2021-12-19T04:00:00+00:00",
+    "end": "2025-12-17T03:59:59.999000+00:00"
   },
   "holdout_window_utc": {
-    "start": "2025-12-20T04:00:00+00:00",
-    "end": "2026-12-18T04:00:00+00:00"
+    "start": "2025-12-21T04:00:00+00:00",
+    "end": "2026-12-19T04:00:00+00:00"
   },
   "selected_gate": null,
   "selected_holdout_passed_both_venues": false,
@@ -36,24 +36,18 @@
         "BINANCE": {
           "discovery": {
             "window": "DISCOVERY",
-            "signals": 61,
+            "signals": 62,
             "stats": {
-              "closed_trades": 61,
-              "wins": 29,
+              "closed_trades": 62,
+              "wins": 30,
               "losses": 32,
-              "win_rate_percent": 47.54,
-              "net_r": 0.4821,
-              "profit_factor": 1.02,
-              "expectancy_r": 0.0079,
+              "win_rate_percent": 48.39,
+              "net_r": 1.1272,
+              "profit_factor": 1.0469,
+              "expectancy_r": 0.0182,
               "max_drawdown_r": 11.5076
             },
             "recent_trades": [
-              {
-                "signal_utc": "2025-03-28T08:00:00+00:00",
-                "exit_utc": "2025-03-28T16:00:00+00:00",
-                "r": -1.0914,
-                "reason": "STOP"
-              },
               {
                 "signal_utc": "2025-03-28T16:00:00+00:00",
                 "exit_utc": "2025-03-29T08:00:00+00:00",
@@ -119,6 +113,12 @@
                 "exit_utc": "2025-12-16T04:00:00+00:00",
                 "r": -1.12747,
                 "reason": "STOP"
+              },
+              {
+                "signal_utc": "2025-12-16T04:00:00+00:00",
+                "exit_utc": "2025-12-17T08:00:00+00:00",
+                "r": 0.64512,
+                "reason": "TIME"
               }
             ]
           },
@@ -359,24 +359,18 @@
             },
             {
               "window": "DISCOVERY_SEGMENT_4",
-              "signals": 20,
+              "signals": 21,
               "stats": {
-                "closed_trades": 20,
-                "wins": 11,
+                "closed_trades": 21,
+                "wins": 12,
                 "losses": 9,
-                "win_rate_percent": 55.0,
-                "net_r": 3.5506,
-                "profit_factor": 1.4089,
-                "expectancy_r": 0.1775,
+                "win_rate_percent": 57.14,
+                "net_r": 4.1958,
+                "profit_factor": 1.4832,
+                "expectancy_r": 0.1998,
                 "max_drawdown_r": 3.5455
               },
               "recent_trades": [
-                {
-                  "signal_utc": "2025-03-28T08:00:00+00:00",
-                  "exit_utc": "2025-03-28T16:00:00+00:00",
-                  "r": -1.0914,
-                  "reason": "STOP"
-                },
                 {
                   "signal_utc": "2025-03-28T16:00:00+00:00",
                   "exit_utc": "2025-03-29T08:00:00+00:00",
@@ -442,6 +436,12 @@
                   "exit_utc": "2025-12-16T04:00:00+00:00",
                   "r": -1.12747,
                   "reason": "STOP"
+                },
+                {
+                  "signal_utc": "2025-12-16T04:00:00+00:00",
+                  "exit_utc": "2025-12-17T08:00:00+00:00",
+                  "r": 0.64512,
+                  "reason": "TIME"
                 }
               ]
             }
@@ -519,24 +519,18 @@
         "OKX": {
           "discovery": {
             "window": "DISCOVERY",
-            "signals": 60,
+            "signals": 61,
             "stats": {
-              "closed_trades": 60,
-              "wins": 32,
+              "closed_trades": 61,
+              "wins": 33,
               "losses": 28,
-              "win_rate_percent": 53.33,
-              "net_r": 1.6807,
-              "profit_factor": 1.0721,
-              "expectancy_r": 0.028,
+              "win_rate_percent": 54.1,
+              "net_r": 2.3302,
+              "profit_factor": 1.0999,
+              "expectancy_r": 0.0382,
               "max_drawdown_r": 10.4092
             },
             "recent_trades": [
-              {
-                "signal_utc": "2025-03-28T08:00:00+00:00",
-                "exit_utc": "2025-03-28T16:00:00+00:00",
-                "r": -1.0906,
-                "reason": "STOP"
-              },
               {
                 "signal_utc": "2025-03-28T16:00:00+00:00",
                 "exit_utc": "2025-03-29T08:00:00+00:00",
@@ -602,6 +596,12 @@
                 "exit_utc": "2025-12-16T04:00:00+00:00",
                 "r": -1.12761,
                 "reason": "STOP"
+              },
+              {
+                "signal_utc": "2025-12-16T04:00:00+00:00",
+                "exit_utc": "2025-12-17T08:00:00+00:00",
+                "r": 0.64949,
+                "reason": "TIME"
               }
             ]
           },
@@ -842,24 +842,18 @@
             },
             {
               "window": "DISCOVERY_SEGMENT_4",
-              "signals": 20,
+              "signals": 21,
               "stats": {
-                "closed_trades": 20,
-                "wins": 11,
+                "closed_trades": 21,
+                "wins": 12,
                 "losses": 9,
-                "win_rate_percent": 55.0,
-                "net_r": 3.5364,
-                "profit_factor": 1.4078,
-                "expectancy_r": 0.1768,
+                "win_rate_percent": 57.14,
+                "net_r": 4.1859,
+                "profit_factor": 1.4827,
+                "expectancy_r": 0.1993,
                 "max_drawdown_r": 3.5433
               },
               "recent_trades": [
-                {
-                  "signal_utc": "2025-03-28T08:00:00+00:00",
-                  "exit_utc": "2025-03-28T16:00:00+00:00",
-                  "r": -1.0906,
-                  "reason": "STOP"
-                },
                 {
                   "signal_utc": "2025-03-28T16:00:00+00:00",
                   "exit_utc": "2025-03-29T08:00:00+00:00",
@@ -925,6 +919,12 @@
                   "exit_utc": "2025-12-16T04:00:00+00:00",
                   "r": -1.12761,
                   "reason": "STOP"
+                },
+                {
+                  "signal_utc": "2025-12-16T04:00:00+00:00",
+                  "exit_utc": "2025-12-17T08:00:00+00:00",
+                  "r": 0.64949,
+                  "reason": "TIME"
                 }
               ]
             }
