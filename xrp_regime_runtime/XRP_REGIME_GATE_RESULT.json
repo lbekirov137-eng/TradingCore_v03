@@ -1,6 +1,6 @@
 {
   "schema": "TRADINGCORE_XRP_REGIME_GATE_V1",
-  "generated_at_utc": "2026-12-19T08:38:41.292534+00:00",
+  "generated_at_utc": "2026-12-20T08:46:59.894781+00:00",
   "state": "NO_XRP_REGIME_CANDIDATE",
   "history_years": 5,
   "holdout_days": 365,
@@ -19,12 +19,12 @@
   "selection_rule": "Select once using discovery only; evaluate selected gate once on final-year holdout across Binance and OKX.",
   "execution_model": "next-bar-open; conservative TradingCore costs; adverse stop first; spot long-only; 1x capital cap",
   "discovery_window_utc": {
-    "start": "2021-12-19T04:00:00+00:00",
-    "end": "2025-12-17T03:59:59.999000+00:00"
+    "start": "2021-12-20T04:00:00+00:00",
+    "end": "2025-12-18T03:59:59.999000+00:00"
   },
   "holdout_window_utc": {
-    "start": "2025-12-21T04:00:00+00:00",
-    "end": "2026-12-19T04:00:00+00:00"
+    "start": "2025-12-22T04:00:00+00:00",
+    "end": "2026-12-20T04:00:00+00:00"
   },
   "selected_gate": null,
   "selected_holdout_passed_both_venues": false,
@@ -36,15 +36,15 @@
         "BINANCE": {
           "discovery": {
             "window": "DISCOVERY",
-            "signals": 62,
+            "signals": 61,
             "stats": {
-              "closed_trades": 62,
+              "closed_trades": 61,
               "wins": 30,
-              "losses": 32,
-              "win_rate_percent": 48.39,
-              "net_r": 1.1272,
-              "profit_factor": 1.0469,
-              "expectancy_r": 0.0182,
+              "losses": 31,
+              "win_rate_percent": 49.18,
+              "net_r": 2.183,
+              "profit_factor": 1.0949,
+              "expectancy_r": 0.0358,
               "max_drawdown_r": 11.5076
             },
             "recent_trades": [
@@ -125,15 +125,15 @@
           "discovery_segments": [
             {
               "window": "DISCOVERY_SEGMENT_1",
-              "signals": 22,
+              "signals": 21,
               "stats": {
-                "closed_trades": 22,
+                "closed_trades": 21,
                 "wins": 11,
-                "losses": 11,
-                "win_rate_percent": 50.0,
-                "net_r": -0.0302,
-                "profit_factor": 0.9962,
-                "expectancy_r": -0.0014,
+                "losses": 10,
+                "win_rate_percent": 52.38,
+                "net_r": 1.0255,
+                "profit_factor": 1.1483,
+                "expectancy_r": 0.0488,
                 "max_drawdown_r": 5.6639
               },
               "recent_trades": [
@@ -446,7 +446,7 @@
               ]
             }
           ],
-          "positive_discovery_segments": 1,
+          "positive_discovery_segments": 2,
           "discovery_checks": {
             "trades": true,
             "profit_factor": false,
@@ -519,15 +519,15 @@
         "OKX": {
           "discovery": {
             "window": "DISCOVERY",
-            "signals": 61,
+            "signals": 60,
             "stats": {
-              "closed_trades": 61,
+              "closed_trades": 60,
               "wins": 33,
-              "losses": 28,
-              "win_rate_percent": 54.1,
-              "net_r": 2.3302,
-              "profit_factor": 1.0999,
-              "expectancy_r": 0.0382,
+              "losses": 27,
+              "win_rate_percent": 55.0,
+              "net_r": 3.3862,
+              "profit_factor": 1.1521,
+              "expectancy_r": 0.0564,
               "max_drawdown_r": 10.4092
             },
             "recent_trades": [
@@ -608,15 +608,15 @@
           "discovery_segments": [
             {
               "window": "DISCOVERY_SEGMENT_1",
-              "signals": 21,
+              "signals": 20,
               "stats": {
-                "closed_trades": 21,
+                "closed_trades": 20,
                 "wins": 13,
-                "losses": 8,
-                "win_rate_percent": 61.9,
-                "net_r": 0.5981,
-                "profit_factor": 1.0801,
-                "expectancy_r": 0.0285,
+                "losses": 7,
+                "win_rate_percent": 65.0,
+                "net_r": 1.6541,
+                "profit_factor": 1.258,
+                "expectancy_r": 0.0827,
                 "max_drawdown_r": 5.261
               },
               "recent_trades": [
@@ -932,8 +932,8 @@
           "positive_discovery_segments": 2,
           "discovery_checks": {
             "trades": true,
-            "profit_factor": false,
-            "expectancy": false,
+            "profit_factor": true,
+            "expectancy": true,
             "drawdown": false,
             "time_segments": false
           },
