@@ -1,7 +1,7 @@
 {
   "schema": "TRADINGCORE_MULTI_HORIZON_TREND_PORTFOLIO_V1",
-  "generated_at_utc": "2026-12-25T08:01:43.068392+00:00",
-  "state": "NO_TREND_CANDIDATE",
+  "generated_at_utc": "2026-12-26T07:46:37.966185+00:00",
+  "state": "TREND_DISCOVERY_FAILED_HOLDOUT",
   "history_years": 4,
   "universe": [
     "BTCUSDT",
@@ -15,9 +15,11 @@
     "BCHUSDT",
     "AVAXUSDT"
   ],
-  "selected_lane": null,
+  "selected_lane": "MARKET_NEUTRAL_MULTI_WEEKLY_RESEARCH",
   "selected_holdout_passed_both_venues": false,
-  "discovery_candidates": [],
+  "discovery_candidates": [
+    "MARKET_NEUTRAL_MULTI_WEEKLY_RESEARCH"
+  ],
   "execution_model": "daily evaluation; weekly/monthly rebalance; long-only-to-cash plus one research-only market-neutral lane; next-open; 15bps one-way costs",
   "results": [
     {
@@ -33,78 +35,73 @@
           "discovery": {
             "calendar_days": 852,
             "invested_days": 726,
-            "positive_days": 375,
-            "negative_days": 358,
-            "net_return_percent": 245.7247,
-            "profit_factor": 1.2335,
-            "annualized_sharpe": 1.3013,
-            "max_drawdown_percent": 37.8581,
-            "average_daily_bps": 18.1282,
-            "average_turnover": 0.0488,
-            "total_cost_percent": 6.2702,
-            "positive_quarters": 4,
+            "positive_days": 378,
+            "negative_days": 356,
+            "net_return_percent": 302.5061,
+            "profit_factor": 1.2572,
+            "annualized_sharpe": 1.4106,
+            "max_drawdown_percent": 38.202,
+            "average_daily_bps": 20.0615,
+            "average_turnover": 0.0469,
+            "total_cost_percent": 6.0363,
+            "positive_quarters": 5,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": -2.935,
-              "2023-Q4": 79.39,
-              "2024-Q1": 65.376,
-              "2024-Q2": -30.603,
-              "2024-Q3": -6.483,
-              "2024-Q4": 97.725,
-              "2025-Q1": -8.5,
-              "2025-Q2": -3.775,
-              "2025-Q3": 21.81,
-              "2025-Q4": -12.762
+              "2023-Q3": -4.25,
+              "2023-Q4": 84.672,
+              "2024-Q1": 63.713,
+              "2024-Q2": -28.047,
+              "2024-Q3": -8.214,
+              "2024-Q4": 91.317,
+              "2025-Q1": -14.635,
+              "2025-Q2": 12.91,
+              "2025-Q3": 28.653,
+              "2025-Q4": -11.256
             },
             "recent_days": [
               {
-                "utc": "2025-12-02T00:00:00+00:00",
+                "utc": "2025-12-03T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
               },
               {
-                "utc": "2025-12-03T00:00:00+00:00",
-                "return_bps": 203.475,
-                "gross": 0.25
-              },
-              {
                 "utc": "2025-12-04T00:00:00+00:00",
-                "return_bps": -66.046,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-05T00:00:00+00:00",
-                "return_bps": -66.533,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-06T00:00:00+00:00",
-                "return_bps": 107.219,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": 63.828,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-08T00:00:00+00:00",
-                "return_bps": -80.618,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-09T00:00:00+00:00",
-                "return_bps": 24.603,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-10T00:00:00+00:00",
-                "return_bps": -52.146,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-11T00:00:00+00:00",
-                "return_bps": 6.984,
+                "return_bps": 3.234,
                 "gross": 0.25
               },
               {
@@ -154,7 +151,12 @@
               },
               {
                 "utc": "2025-12-21T00:00:00+00:00",
-                "return_bps": -7.128,
+                "return_bps": -3.378,
+                "gross": 0.25
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": -7.133,
                 "gross": 0.25
               }
             ]
@@ -171,31 +173,26 @@
           "discovery_passed": false,
           "holdout": {
             "calendar_days": 363,
-            "invested_days": 210,
-            "positive_days": 98,
-            "negative_days": 116,
-            "net_return_percent": -16.3802,
-            "profit_factor": 0.9308,
-            "annualized_sharpe": -0.3459,
-            "max_drawdown_percent": 27.7188,
-            "average_daily_bps": -3.2924,
-            "average_turnover": 0.0421,
-            "total_cost_percent": 2.291,
+            "invested_days": 196,
+            "positive_days": 93,
+            "negative_days": 107,
+            "net_return_percent": -17.3149,
+            "profit_factor": 0.9172,
+            "annualized_sharpe": -0.3932,
+            "max_drawdown_percent": 32.522,
+            "average_daily_bps": -3.6633,
+            "average_turnover": 0.0379,
+            "total_cost_percent": 2.0657,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.415,
-              "2026-Q1": -13.838,
-              "2026-Q2": -13.561,
-              "2026-Q3": 50.412,
-              "2026-Q4": -25.664
+              "2025-Q4": 0.199,
+              "2026-Q1": -10.636,
+              "2026-Q2": -21.54,
+              "2026-Q3": 46.773,
+              "2026-Q4": -19.812
             },
             "recent_days": [
-              {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
-              },
               {
                 "utc": "2026-12-05T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -290,6 +287,11 @@
                 "utc": "2026-12-23T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
               }
             ]
           },
@@ -308,78 +310,73 @@
           "discovery": {
             "calendar_days": 852,
             "invested_days": 726,
-            "positive_days": 374,
-            "negative_days": 359,
-            "net_return_percent": 243.7978,
-            "profit_factor": 1.2325,
-            "annualized_sharpe": 1.2959,
-            "max_drawdown_percent": 37.8508,
-            "average_daily_bps": 18.0697,
-            "average_turnover": 0.0489,
-            "total_cost_percent": 6.2907,
-            "positive_quarters": 4,
+            "positive_days": 379,
+            "negative_days": 355,
+            "net_return_percent": 302.8891,
+            "profit_factor": 1.2574,
+            "annualized_sharpe": 1.411,
+            "max_drawdown_percent": 38.202,
+            "average_daily_bps": 20.0771,
+            "average_turnover": 0.0469,
+            "total_cost_percent": 6.0369,
+            "positive_quarters": 5,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": -2.911,
-              "2023-Q4": 79.394,
-              "2024-Q1": 64.335,
-              "2024-Q2": -30.588,
-              "2024-Q3": -6.484,
-              "2024-Q4": 97.706,
-              "2025-Q1": -8.489,
-              "2025-Q2": -3.777,
-              "2025-Q3": 21.823,
-              "2025-Q4": -12.747
+              "2023-Q3": -4.232,
+              "2023-Q4": 84.721,
+              "2024-Q1": 63.732,
+              "2024-Q2": -28.055,
+              "2024-Q3": -8.197,
+              "2024-Q4": 91.358,
+              "2025-Q1": -14.642,
+              "2025-Q2": 12.903,
+              "2025-Q3": 28.674,
+              "2025-Q4": -11.25
             },
             "recent_days": [
               {
-                "utc": "2025-12-02T00:00:00+00:00",
+                "utc": "2025-12-03T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
               },
               {
-                "utc": "2025-12-03T00:00:00+00:00",
-                "return_bps": 203.934,
-                "gross": 0.25
-              },
-              {
                 "utc": "2025-12-04T00:00:00+00:00",
-                "return_bps": -67.728,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-05T00:00:00+00:00",
-                "return_bps": -64.828,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-06T00:00:00+00:00",
-                "return_bps": 107.647,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": 62.521,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-08T00:00:00+00:00",
-                "return_bps": -79.796,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-09T00:00:00+00:00",
-                "return_bps": 23.304,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-10T00:00:00+00:00",
-                "return_bps": -51.308,
-                "gross": 0.25
+                "return_bps": 0.0,
+                "gross": 0
               },
               {
                 "utc": "2025-12-11T00:00:00+00:00",
-                "return_bps": 6.548,
+                "return_bps": 2.798,
                 "gross": 0.25
               },
               {
@@ -429,7 +426,12 @@
               },
               {
                 "utc": "2025-12-21T00:00:00+00:00",
-                "return_bps": -7.551,
+                "return_bps": -3.801,
+                "gross": 0.25
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": -9.248,
                 "gross": 0.25
               }
             ]
@@ -446,31 +448,26 @@
           "discovery_passed": false,
           "holdout": {
             "calendar_days": 363,
-            "invested_days": 210,
-            "positive_days": 98,
-            "negative_days": 116,
-            "net_return_percent": -16.3429,
-            "profit_factor": 0.931,
-            "annualized_sharpe": -0.3449,
-            "max_drawdown_percent": 27.6851,
-            "average_daily_bps": -3.2816,
-            "average_turnover": 0.0421,
-            "total_cost_percent": 2.2908,
+            "invested_days": 196,
+            "positive_days": 94,
+            "negative_days": 106,
+            "net_return_percent": -16.7678,
+            "profit_factor": 0.9211,
+            "annualized_sharpe": -0.3736,
+            "max_drawdown_percent": 32.0835,
+            "average_daily_bps": -3.4815,
+            "average_turnover": 0.0371,
+            "total_cost_percent": 2.0223,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.428,
-              "2026-Q1": -13.818,
-              "2026-Q2": -13.542,
-              "2026-Q3": 50.383,
-              "2026-Q4": -25.659
+              "2025-Q4": 0.198,
+              "2026-Q1": -10.628,
+              "2026-Q2": -21.059,
+              "2026-Q3": 46.818,
+              "2026-Q4": -19.805
             },
             "recent_days": [
-              {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
-              },
               {
                 "utc": "2026-12-05T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -563,6 +560,11 @@
               },
               {
                 "utc": "2026-12-23T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
               }
@@ -594,44 +596,39 @@
         "BINANCE": {
           "discovery": {
             "calendar_days": 852,
-            "invested_days": 777,
-            "positive_days": 404,
-            "negative_days": 379,
-            "net_return_percent": 290.1466,
-            "profit_factor": 1.2386,
-            "annualized_sharpe": 1.3157,
-            "max_drawdown_percent": 41.6931,
-            "average_daily_bps": 20.3498,
-            "average_turnover": 0.0361,
-            "total_cost_percent": 4.6119,
+            "invested_days": 761,
+            "positive_days": 393,
+            "negative_days": 374,
+            "net_return_percent": 290.1769,
+            "profit_factor": 1.2429,
+            "annualized_sharpe": 1.3241,
+            "max_drawdown_percent": 43.7301,
+            "average_daily_bps": 20.2606,
+            "average_turnover": 0.0342,
+            "total_cost_percent": 4.4145,
             "positive_quarters": 6,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": 8.919,
+              "2023-Q3": 5.108,
               "2023-Q4": 99.611,
-              "2024-Q1": 62.724,
-              "2024-Q2": -28.633,
-              "2024-Q3": -9.513,
-              "2024-Q4": 82.9,
-              "2025-Q1": -19.271,
-              "2025-Q2": 5.3,
-              "2025-Q3": 35.644,
-              "2025-Q4": -19.028
+              "2024-Q1": 63.399,
+              "2024-Q2": -26.743,
+              "2024-Q3": -5.758,
+              "2024-Q4": 86.445,
+              "2025-Q1": -23.603,
+              "2025-Q2": 13.017,
+              "2025-Q3": 32.41,
+              "2025-Q4": -22.659
             },
             "recent_days": [
               {
-                "utc": "2025-12-02T00:00:00+00:00",
+                "utc": "2025-12-03T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
               },
               {
-                "utc": "2025-12-03T00:00:00+00:00",
-                "return_bps": 203.475,
-                "gross": 0.25
-              },
-              {
                 "utc": "2025-12-04T00:00:00+00:00",
-                "return_bps": -66.046,
+                "return_bps": -69.796,
                 "gross": 0.25
               },
               {
@@ -661,12 +658,12 @@
               },
               {
                 "utc": "2025-12-10T00:00:00+00:00",
-                "return_bps": -3.75,
-                "gross": 0
+                "return_bps": -52.146,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-11T00:00:00+00:00",
-                "return_bps": 0.0,
+                "return_bps": -3.75,
                 "gross": 0
               },
               {
@@ -701,23 +698,28 @@
               },
               {
                 "utc": "2025-12-18T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
+                "return_bps": 84.523,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-19T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
+                "return_bps": 260.205,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-20T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
+                "return_bps": -131.242,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-21T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
+                "return_bps": -3.378,
+                "gross": 0.25
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": -7.133,
+                "gross": 0.25
               }
             ]
           },
@@ -733,34 +735,29 @@
           "discovery_passed": false,
           "holdout": {
             "calendar_days": 363,
-            "invested_days": 147,
-            "positive_days": 71,
-            "negative_days": 80,
-            "net_return_percent": -23.9522,
-            "profit_factor": 0.8142,
-            "annualized_sharpe": -0.8266,
-            "max_drawdown_percent": 39.6156,
-            "average_daily_bps": -6.4314,
-            "average_turnover": 0.0203,
-            "total_cost_percent": 1.1047,
+            "invested_days": 154,
+            "positive_days": 72,
+            "negative_days": 86,
+            "net_return_percent": -37.6252,
+            "profit_factor": 0.6842,
+            "annualized_sharpe": -1.5618,
+            "max_drawdown_percent": 45.3872,
+            "average_daily_bps": -11.913,
+            "average_turnover": 0.0197,
+            "total_cost_percent": 1.0702,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.415,
-              "2026-Q1": -3.209,
+              "2025-Q4": 0.199,
+              "2026-Q1": -4.538,
               "2026-Q2": 0.0,
-              "2026-Q3": 26.039,
-              "2026-Q4": -37.921
+              "2026-Q3": 16.062,
+              "2026-Q4": -43.814
             },
             "recent_days": [
               {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": -7.5,
-                "gross": 0
-              },
-              {
                 "utc": "2026-12-05T00:00:00+00:00",
-                "return_bps": 0.0,
+                "return_bps": -11.25,
                 "gross": 0
               },
               {
@@ -852,6 +849,11 @@
                 "utc": "2026-12-23T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
               }
             ]
           },
@@ -869,44 +871,39 @@
         "OKX": {
           "discovery": {
             "calendar_days": 852,
-            "invested_days": 777,
-            "positive_days": 404,
-            "negative_days": 379,
-            "net_return_percent": 290.8368,
-            "profit_factor": 1.2389,
-            "annualized_sharpe": 1.3168,
-            "max_drawdown_percent": 41.6707,
-            "average_daily_bps": 20.3742,
-            "average_turnover": 0.0361,
-            "total_cost_percent": 4.613,
+            "invested_days": 761,
+            "positive_days": 393,
+            "negative_days": 374,
+            "net_return_percent": 290.3651,
+            "profit_factor": 1.2431,
+            "annualized_sharpe": 1.3243,
+            "max_drawdown_percent": 43.7117,
+            "average_daily_bps": 20.2696,
+            "average_turnover": 0.0343,
+            "total_cost_percent": 4.4156,
             "positive_quarters": 6,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": 8.911,
-              "2023-Q4": 99.639,
-              "2024-Q1": 62.733,
-              "2024-Q2": -28.617,
-              "2024-Q3": -9.518,
-              "2024-Q4": 82.905,
-              "2025-Q1": -19.207,
-              "2025-Q2": 5.319,
-              "2025-Q3": 35.652,
-              "2025-Q4": -18.994
+              "2023-Q3": 5.129,
+              "2023-Q4": 99.642,
+              "2024-Q1": 63.407,
+              "2024-Q2": -26.74,
+              "2024-Q3": -5.793,
+              "2024-Q4": 86.461,
+              "2025-Q1": -23.564,
+              "2025-Q2": 13.021,
+              "2025-Q3": 32.402,
+              "2025-Q4": -22.673
             },
             "recent_days": [
               {
-                "utc": "2025-12-02T00:00:00+00:00",
+                "utc": "2025-12-03T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
               },
               {
-                "utc": "2025-12-03T00:00:00+00:00",
-                "return_bps": 203.934,
-                "gross": 0.25
-              },
-              {
                 "utc": "2025-12-04T00:00:00+00:00",
-                "return_bps": -67.728,
+                "return_bps": -71.478,
                 "gross": 0.25
               },
               {
@@ -936,12 +933,12 @@
               },
               {
                 "utc": "2025-12-10T00:00:00+00:00",
-                "return_bps": -3.75,
-                "gross": 0
+                "return_bps": -51.308,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-11T00:00:00+00:00",
-                "return_bps": 0.0,
+                "return_bps": -3.75,
                 "gross": 0
               },
               {
@@ -976,23 +973,28 @@
               },
               {
                 "utc": "2025-12-18T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
+                "return_bps": 85.503,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-19T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
+                "return_bps": 261.181,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-20T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
+                "return_bps": -131.242,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-21T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
+                "return_bps": -3.801,
+                "gross": 0.25
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": -9.248,
+                "gross": 0.25
               }
             ]
           },
@@ -1008,34 +1010,29 @@
           "discovery_passed": false,
           "holdout": {
             "calendar_days": 363,
-            "invested_days": 147,
-            "positive_days": 69,
-            "negative_days": 82,
-            "net_return_percent": -23.9146,
-            "profit_factor": 0.8143,
-            "annualized_sharpe": -0.8252,
-            "max_drawdown_percent": 39.5958,
-            "average_daily_bps": -6.4187,
-            "average_turnover": 0.0203,
-            "total_cost_percent": 1.1047,
+            "invested_days": 154,
+            "positive_days": 71,
+            "negative_days": 87,
+            "net_return_percent": -37.5888,
+            "profit_factor": 0.6842,
+            "annualized_sharpe": -1.5604,
+            "max_drawdown_percent": 45.3651,
+            "average_daily_bps": -11.8976,
+            "average_turnover": 0.0197,
+            "total_cost_percent": 1.0703,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.428,
-              "2026-Q1": -3.191,
+              "2025-Q4": 0.198,
+              "2026-Q1": -4.513,
               "2026-Q2": 0.0,
-              "2026-Q3": 26.046,
-              "2026-Q4": -37.913
+              "2026-Q3": 16.075,
+              "2026-Q4": -43.802
             },
             "recent_days": [
               {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": -7.5,
-                "gross": 0
-              },
-              {
                 "utc": "2026-12-05T00:00:00+00:00",
-                "return_bps": 0.0,
+                "return_bps": -11.25,
                 "gross": 0
               },
               {
@@ -1125,6 +1122,11 @@
               },
               {
                 "utc": "2026-12-23T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
               }
@@ -1157,36 +1159,31 @@
         "BINANCE": {
           "discovery": {
             "calendar_days": 852,
-            "invested_days": 810,
-            "positive_days": 422,
-            "negative_days": 390,
-            "net_return_percent": 167.4412,
-            "profit_factor": 1.1661,
-            "annualized_sharpe": 1.0,
-            "max_drawdown_percent": 48.6581,
-            "average_daily_bps": 16.5453,
-            "average_turnover": 0.0392,
-            "total_cost_percent": 5.0504,
+            "invested_days": 824,
+            "positive_days": 432,
+            "negative_days": 394,
+            "net_return_percent": 241.9785,
+            "profit_factor": 1.1959,
+            "annualized_sharpe": 1.1714,
+            "max_drawdown_percent": 50.5941,
+            "average_daily_bps": 19.4867,
+            "average_turnover": 0.0386,
+            "total_cost_percent": 4.9685,
             "positive_quarters": 6,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": 2.77,
-              "2023-Q4": 77.242,
-              "2024-Q1": 69.516,
-              "2024-Q2": -27.759,
-              "2024-Q3": -19.539,
-              "2024-Q4": 84.347,
-              "2025-Q1": -24.607,
-              "2025-Q2": 10.151,
-              "2025-Q3": 22.782,
-              "2025-Q4": -20.727
+              "2023-Q3": 0.495,
+              "2023-Q4": 81.536,
+              "2024-Q1": 74.489,
+              "2024-Q2": -26.146,
+              "2024-Q3": -15.926,
+              "2024-Q4": 96.126,
+              "2025-Q1": -27.259,
+              "2025-Q2": 17.94,
+              "2025-Q3": 35.612,
+              "2025-Q4": -24.175
             },
             "recent_days": [
-              {
-                "utc": "2025-12-02T00:00:00+00:00",
-                "return_bps": 106.098,
-                "gross": 0.25
-              },
               {
                 "utc": "2025-12-03T00:00:00+00:00",
                 "return_bps": 207.225,
@@ -1224,12 +1221,12 @@
               },
               {
                 "utc": "2025-12-10T00:00:00+00:00",
-                "return_bps": -51.3,
-                "gross": 0.5
+                "return_bps": -52.146,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-11T00:00:00+00:00",
-                "return_bps": -58.265,
+                "return_bps": -62.015,
                 "gross": 0.5
               },
               {
@@ -1259,12 +1256,12 @@
               },
               {
                 "utc": "2025-12-17T00:00:00+00:00",
-                "return_bps": -1.919,
-                "gross": 0.25
+                "return_bps": -106.868,
+                "gross": 0.5
               },
               {
                 "utc": "2025-12-18T00:00:00+00:00",
-                "return_bps": 88.273,
+                "return_bps": 84.523,
                 "gross": 0.25
               },
               {
@@ -1279,7 +1276,12 @@
               },
               {
                 "utc": "2025-12-21T00:00:00+00:00",
-                "return_bps": -7.128,
+                "return_bps": -3.378,
+                "gross": 0.25
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": -7.133,
                 "gross": 0.25
               }
             ]
@@ -1297,30 +1299,25 @@
           "holdout": {
             "calendar_days": 363,
             "invested_days": 140,
-            "positive_days": 70,
-            "negative_days": 73,
-            "net_return_percent": 7.2109,
-            "profit_factor": 1.1089,
-            "annualized_sharpe": 0.3904,
-            "max_drawdown_percent": 23.7166,
-            "average_daily_bps": 2.9576,
-            "average_turnover": 0.0179,
-            "total_cost_percent": 0.9753,
+            "positive_days": 66,
+            "negative_days": 77,
+            "net_return_percent": -7.0411,
+            "profit_factor": 0.9563,
+            "annualized_sharpe": -0.1757,
+            "max_drawdown_percent": 24.25,
+            "average_daily_bps": -1.1819,
+            "average_turnover": 0.0211,
+            "total_cost_percent": 1.1497,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.415,
-              "2026-Q1": -2.895,
+              "2025-Q4": 0.199,
+              "2026-Q1": -6.832,
               "2026-Q2": 0.0,
-              "2026-Q3": 40.28,
-              "2026-Q4": -21.621
+              "2026-Q3": 26.081,
+              "2026-Q4": -21.021
             },
             "recent_days": [
-              {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
-              },
               {
                 "utc": "2026-12-05T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -1415,15 +1412,20 @@
                 "utc": "2026-12-23T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
               }
             ]
           },
           "holdout_checks": {
             "days": true,
             "invested": true,
-            "net": true,
-            "pf": true,
-            "sharpe": true,
+            "net": false,
+            "pf": false,
+            "sharpe": false,
             "dd": false,
             "quarters": false
           },
@@ -1432,36 +1434,31 @@
         "OKX": {
           "discovery": {
             "calendar_days": 852,
-            "invested_days": 810,
-            "positive_days": 421,
-            "negative_days": 391,
-            "net_return_percent": 167.8055,
-            "profit_factor": 1.1663,
-            "annualized_sharpe": 1.0009,
-            "max_drawdown_percent": 48.6252,
-            "average_daily_bps": 16.5652,
-            "average_turnover": 0.0392,
-            "total_cost_percent": 5.0505,
+            "invested_days": 824,
+            "positive_days": 434,
+            "negative_days": 392,
+            "net_return_percent": 242.0914,
+            "profit_factor": 1.1959,
+            "annualized_sharpe": 1.1715,
+            "max_drawdown_percent": 50.5653,
+            "average_daily_bps": 19.4946,
+            "average_turnover": 0.0386,
+            "total_cost_percent": 4.9697,
             "positive_quarters": 6,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": 2.807,
-              "2023-Q4": 77.271,
-              "2024-Q1": 69.525,
-              "2024-Q2": -27.752,
-              "2024-Q3": -19.549,
-              "2024-Q4": 84.349,
-              "2025-Q1": -24.567,
-              "2025-Q2": 10.126,
-              "2025-Q3": 22.797,
-              "2025-Q4": -20.698
+              "2023-Q3": 0.505,
+              "2023-Q4": 81.546,
+              "2024-Q1": 74.489,
+              "2024-Q2": -26.14,
+              "2024-Q3": -15.938,
+              "2024-Q4": 96.124,
+              "2025-Q1": -27.224,
+              "2025-Q2": 17.952,
+              "2025-Q3": 35.616,
+              "2025-Q4": -24.202
             },
             "recent_days": [
-              {
-                "utc": "2025-12-02T00:00:00+00:00",
-                "return_bps": 106.098,
-                "gross": 0.25
-              },
               {
                 "utc": "2025-12-03T00:00:00+00:00",
                 "return_bps": 207.684,
@@ -1499,12 +1496,12 @@
               },
               {
                 "utc": "2025-12-10T00:00:00+00:00",
-                "return_bps": -50.553,
-                "gross": 0.5
+                "return_bps": -51.308,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-11T00:00:00+00:00",
-                "return_bps": -58.532,
+                "return_bps": -62.282,
                 "gross": 0.5
               },
               {
@@ -1534,12 +1531,12 @@
               },
               {
                 "utc": "2025-12-17T00:00:00+00:00",
-                "return_bps": -2.834,
-                "gross": 0.25
+                "return_bps": -107.363,
+                "gross": 0.5
               },
               {
                 "utc": "2025-12-18T00:00:00+00:00",
-                "return_bps": 89.253,
+                "return_bps": 85.503,
                 "gross": 0.25
               },
               {
@@ -1554,7 +1551,12 @@
               },
               {
                 "utc": "2025-12-21T00:00:00+00:00",
-                "return_bps": -7.551,
+                "return_bps": -3.801,
+                "gross": 0.25
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": -9.248,
                 "gross": 0.25
               }
             ]
@@ -1572,30 +1574,25 @@
           "holdout": {
             "calendar_days": 363,
             "invested_days": 140,
-            "positive_days": 70,
-            "negative_days": 73,
-            "net_return_percent": 7.2477,
-            "profit_factor": 1.1095,
-            "annualized_sharpe": 0.3917,
-            "max_drawdown_percent": 23.6909,
-            "average_daily_bps": 2.9656,
-            "average_turnover": 0.0179,
-            "total_cost_percent": 0.9753,
+            "positive_days": 66,
+            "negative_days": 77,
+            "net_return_percent": -9.1201,
+            "profit_factor": 0.9328,
+            "annualized_sharpe": -0.2704,
+            "max_drawdown_percent": 24.2202,
+            "average_daily_bps": -1.8116,
+            "average_turnover": 0.0211,
+            "total_cost_percent": 1.1499,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.428,
-              "2026-Q1": -2.895,
+              "2025-Q4": 0.198,
+              "2026-Q1": -6.815,
               "2026-Q2": 0.0,
-              "2026-Q3": 40.287,
-              "2026-Q4": -21.608
+              "2026-Q3": 23.209,
+              "2026-Q4": -21.001
             },
             "recent_days": [
-              {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
-              },
               {
                 "utc": "2026-12-05T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -1690,15 +1687,20 @@
                 "utc": "2026-12-23T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
               }
             ]
           },
           "holdout_checks": {
             "days": true,
             "invested": true,
-            "net": true,
-            "pf": true,
-            "sharpe": true,
+            "net": false,
+            "pf": false,
+            "sharpe": false,
             "dd": false,
             "quarters": false
           },
@@ -1722,44 +1724,39 @@
         "BINANCE": {
           "discovery": {
             "calendar_days": 852,
-            "invested_days": 838,
-            "positive_days": 441,
-            "negative_days": 399,
-            "net_return_percent": 208.4356,
-            "profit_factor": 1.1818,
-            "annualized_sharpe": 1.1028,
-            "max_drawdown_percent": 47.1262,
-            "average_daily_bps": 18.159,
-            "average_turnover": 0.0484,
-            "total_cost_percent": 6.2172,
+            "invested_days": 845,
+            "positive_days": 439,
+            "negative_days": 407,
+            "net_return_percent": 228.2635,
+            "profit_factor": 1.191,
+            "annualized_sharpe": 1.1509,
+            "max_drawdown_percent": 44.6144,
+            "average_daily_bps": 18.8271,
+            "average_turnover": 0.0431,
+            "total_cost_percent": 5.5466,
             "positive_quarters": 6,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": 5.992,
-              "2023-Q4": 87.899,
-              "2024-Q1": 66.127,
-              "2024-Q2": -28.746,
-              "2024-Q3": -18.695,
-              "2024-Q4": 79.469,
-              "2025-Q1": -19.041,
-              "2025-Q2": 4.897,
-              "2025-Q3": 32.996,
-              "2025-Q4": -20.614
+              "2023-Q3": 3.233,
+              "2023-Q4": 91.039,
+              "2024-Q1": 66.58,
+              "2024-Q2": -28.257,
+              "2024-Q3": -15.165,
+              "2024-Q4": 83.731,
+              "2025-Q1": -22.476,
+              "2025-Q2": 15.776,
+              "2025-Q3": 32.236,
+              "2025-Q4": -24.714
             },
             "recent_days": [
               {
-                "utc": "2025-12-02T00:00:00+00:00",
-                "return_bps": 106.098,
+                "utc": "2025-12-03T00:00:00+00:00",
+                "return_bps": 207.225,
                 "gross": 0.25
               },
               {
-                "utc": "2025-12-03T00:00:00+00:00",
-                "return_bps": 363.952,
-                "gross": 0.5
-              },
-              {
                 "utc": "2025-12-04T00:00:00+00:00",
-                "return_bps": -109.273,
+                "return_bps": -113.023,
                 "gross": 0.5
               },
               {
@@ -1824,12 +1821,12 @@
               },
               {
                 "utc": "2025-12-17T00:00:00+00:00",
-                "return_bps": -1.919,
-                "gross": 0.25
+                "return_bps": -106.868,
+                "gross": 0.5
               },
               {
                 "utc": "2025-12-18T00:00:00+00:00",
-                "return_bps": 88.273,
+                "return_bps": 84.523,
                 "gross": 0.25
               },
               {
@@ -1844,7 +1841,12 @@
               },
               {
                 "utc": "2025-12-21T00:00:00+00:00",
-                "return_bps": -7.128,
+                "return_bps": -3.378,
+                "gross": 0.25
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": -7.133,
                 "gross": 0.25
               }
             ]
@@ -1861,31 +1863,26 @@
           "discovery_passed": false,
           "holdout": {
             "calendar_days": 363,
-            "invested_days": 147,
-            "positive_days": 67,
-            "negative_days": 83,
-            "net_return_percent": -19.1875,
-            "profit_factor": 0.8424,
-            "annualized_sharpe": -0.6796,
-            "max_drawdown_percent": 29.2543,
-            "average_daily_bps": -4.9179,
-            "average_turnover": 0.0241,
-            "total_cost_percent": 1.3098,
+            "invested_days": 140,
+            "positive_days": 63,
+            "negative_days": 80,
+            "net_return_percent": -18.7959,
+            "profit_factor": 0.8291,
+            "annualized_sharpe": -0.769,
+            "max_drawdown_percent": 28.3948,
+            "average_daily_bps": -4.9683,
+            "average_turnover": 0.0244,
+            "total_cost_percent": 1.3267,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.415,
-              "2026-Q1": -9.171,
+              "2025-Q4": 0.199,
+              "2026-Q1": -9.345,
               "2026-Q2": 0.0,
-              "2026-Q3": 21.894,
-              "2026-Q4": -27.311
+              "2026-Q3": 21.528,
+              "2026-Q4": -26.439
             },
             "recent_days": [
-              {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
-              },
               {
                 "utc": "2026-12-05T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -1980,6 +1977,11 @@
                 "utc": "2026-12-23T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
               }
             ]
           },
@@ -1997,44 +1999,39 @@
         "OKX": {
           "discovery": {
             "calendar_days": 852,
-            "invested_days": 838,
+            "invested_days": 845,
             "positive_days": 440,
-            "negative_days": 400,
-            "net_return_percent": 209.0243,
-            "profit_factor": 1.1821,
-            "annualized_sharpe": 1.104,
-            "max_drawdown_percent": 47.1158,
-            "average_daily_bps": 18.1855,
-            "average_turnover": 0.0484,
-            "total_cost_percent": 6.2171,
+            "negative_days": 406,
+            "net_return_percent": 228.456,
+            "profit_factor": 1.1912,
+            "annualized_sharpe": 1.1512,
+            "max_drawdown_percent": 44.6277,
+            "average_daily_bps": 18.8378,
+            "average_turnover": 0.0431,
+            "total_cost_percent": 5.5466,
             "positive_quarters": 6,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": 6.017,
-              "2023-Q4": 87.92,
-              "2024-Q1": 66.121,
-              "2024-Q2": -28.725,
-              "2024-Q3": -18.696,
-              "2024-Q4": 79.48,
-              "2025-Q1": -18.983,
-              "2025-Q2": 4.899,
-              "2025-Q3": 33.014,
-              "2025-Q4": -20.584
+              "2023-Q3": 3.27,
+              "2023-Q4": 91.072,
+              "2024-Q1": 66.565,
+              "2024-Q2": -28.247,
+              "2024-Q3": -15.203,
+              "2024-Q4": 83.732,
+              "2025-Q1": -22.431,
+              "2025-Q2": 15.777,
+              "2025-Q3": 32.248,
+              "2025-Q4": -24.731
             },
             "recent_days": [
               {
-                "utc": "2025-12-02T00:00:00+00:00",
-                "return_bps": 106.098,
+                "utc": "2025-12-03T00:00:00+00:00",
+                "return_bps": 207.684,
                 "gross": 0.25
               },
               {
-                "utc": "2025-12-03T00:00:00+00:00",
-                "return_bps": 364.432,
-                "gross": 0.5
-              },
-              {
                 "utc": "2025-12-04T00:00:00+00:00",
-                "return_bps": -111.071,
+                "return_bps": -114.821,
                 "gross": 0.5
               },
               {
@@ -2099,12 +2096,12 @@
               },
               {
                 "utc": "2025-12-17T00:00:00+00:00",
-                "return_bps": -2.834,
-                "gross": 0.25
+                "return_bps": -107.363,
+                "gross": 0.5
               },
               {
                 "utc": "2025-12-18T00:00:00+00:00",
-                "return_bps": 89.253,
+                "return_bps": 85.503,
                 "gross": 0.25
               },
               {
@@ -2119,7 +2116,12 @@
               },
               {
                 "utc": "2025-12-21T00:00:00+00:00",
-                "return_bps": -7.551,
+                "return_bps": -3.801,
+                "gross": 0.25
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": -9.248,
                 "gross": 0.25
               }
             ]
@@ -2136,31 +2138,26 @@
           "discovery_passed": false,
           "holdout": {
             "calendar_days": 363,
-            "invested_days": 147,
-            "positive_days": 66,
-            "negative_days": 84,
-            "net_return_percent": -19.2014,
-            "profit_factor": 0.8421,
-            "annualized_sharpe": -0.6807,
-            "max_drawdown_percent": 29.2514,
-            "average_daily_bps": -4.9237,
-            "average_turnover": 0.0241,
-            "total_cost_percent": 1.3099,
+            "invested_days": 140,
+            "positive_days": 62,
+            "negative_days": 81,
+            "net_return_percent": -18.7931,
+            "profit_factor": 0.8289,
+            "annualized_sharpe": -0.7695,
+            "max_drawdown_percent": 28.3995,
+            "average_daily_bps": -4.9683,
+            "average_turnover": 0.0244,
+            "total_cost_percent": 1.3268,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.428,
-              "2026-Q1": -9.187,
+              "2025-Q4": 0.198,
+              "2026-Q1": -9.33,
               "2026-Q2": 0.0,
-              "2026-Q3": 21.896,
-              "2026-Q4": -27.32
+              "2026-Q3": 21.539,
+              "2026-Q4": -26.455
             },
             "recent_days": [
-              {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
-              },
               {
                 "utc": "2026-12-05T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -2255,6 +2252,11 @@
                 "utc": "2026-12-23T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
               }
             ]
           },
@@ -2288,78 +2290,73 @@
           "discovery": {
             "calendar_days": 852,
             "invested_days": 852,
-            "positive_days": 449,
-            "negative_days": 403,
-            "net_return_percent": 274.4329,
-            "profit_factor": 1.1983,
-            "annualized_sharpe": 1.2173,
-            "max_drawdown_percent": 43.7309,
-            "average_daily_bps": 20.8463,
-            "average_turnover": 0.0208,
-            "total_cost_percent": 2.7276,
+            "positive_days": 445,
+            "negative_days": 407,
+            "net_return_percent": 266.4284,
+            "profit_factor": 1.1977,
+            "annualized_sharpe": 1.2133,
+            "max_drawdown_percent": 45.0833,
+            "average_daily_bps": 20.411,
+            "average_turnover": 0.0187,
+            "total_cost_percent": 2.4631,
             "positive_quarters": 6,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": 10.0,
-              "2023-Q4": 98.549,
-              "2024-Q1": 70.079,
-              "2024-Q2": -27.919,
-              "2024-Q3": -10.529,
-              "2024-Q4": 80.672,
-              "2025-Q1": -24.833,
-              "2025-Q2": 15.161,
-              "2025-Q3": 28.455,
-              "2025-Q4": -22.2
+              "2023-Q3": 6.984,
+              "2023-Q4": 90.257,
+              "2024-Q1": 69.372,
+              "2024-Q2": -26.585,
+              "2024-Q3": -5.755,
+              "2024-Q4": 85.445,
+              "2025-Q1": -25.732,
+              "2025-Q2": 5.726,
+              "2025-Q3": 30.858,
+              "2025-Q4": -19.38
             },
             "recent_days": [
               {
-                "utc": "2025-12-02T00:00:00+00:00",
-                "return_bps": 450.951,
-                "gross": 0.75
-              },
-              {
                 "utc": "2025-12-03T00:00:00+00:00",
-                "return_bps": 459.188,
-                "gross": 0.75
+                "return_bps": 207.225,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-04T00:00:00+00:00",
-                "return_bps": -175.974,
-                "gross": 0.75
+                "return_bps": -66.046,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-05T00:00:00+00:00",
-                "return_bps": -249.756,
-                "gross": 0.75
+                "return_bps": -66.533,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-06T00:00:00+00:00",
-                "return_bps": 160.503,
-                "gross": 0.75
+                "return_bps": 107.219,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": 74.42,
-                "gross": 0.75
+                "return_bps": 63.828,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-08T00:00:00+00:00",
-                "return_bps": 46.828,
-                "gross": 0.75
+                "return_bps": -80.618,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-09T00:00:00+00:00",
-                "return_bps": 237.874,
-                "gross": 0.75
+                "return_bps": 24.603,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-10T00:00:00+00:00",
-                "return_bps": -51.3,
-                "gross": 0.5
+                "return_bps": -52.146,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-11T00:00:00+00:00",
-                "return_bps": -58.265,
+                "return_bps": -62.015,
                 "gross": 0.5
               },
               {
@@ -2409,7 +2406,12 @@
               },
               {
                 "utc": "2025-12-21T00:00:00+00:00",
-                "return_bps": 9.354,
+                "return_bps": 16.854,
+                "gross": 0.5
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": -4.679,
                 "gross": 0.5
               }
             ]
@@ -2427,30 +2429,25 @@
           "holdout": {
             "calendar_days": 363,
             "invested_days": 168,
-            "positive_days": 81,
-            "negative_days": 89,
-            "net_return_percent": -33.3304,
-            "profit_factor": 0.7081,
-            "annualized_sharpe": -1.4033,
-            "max_drawdown_percent": 40.0796,
-            "average_daily_bps": -10.1879,
-            "average_turnover": 0.0107,
-            "total_cost_percent": 0.5851,
+            "positive_days": 83,
+            "negative_days": 87,
+            "net_return_percent": -28.6897,
+            "profit_factor": 0.7536,
+            "annualized_sharpe": -1.149,
+            "max_drawdown_percent": 40.0206,
+            "average_daily_bps": -8.3378,
+            "average_turnover": 0.0102,
+            "total_cost_percent": 0.5529,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.415,
-              "2026-Q1": -5.601,
+              "2025-Q4": 0.199,
+              "2026-Q1": -4.622,
               "2026-Q2": 0.0,
-              "2026-Q3": 9.422,
-              "2026-Q4": -35.723
+              "2026-Q3": 15.554,
+              "2026-Q4": -35.426
             },
             "recent_days": [
-              {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
-              },
               {
                 "utc": "2026-12-05T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -2545,6 +2542,11 @@
                 "utc": "2026-12-23T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
               }
             ]
           },
@@ -2563,78 +2565,73 @@
           "discovery": {
             "calendar_days": 852,
             "invested_days": 852,
-            "positive_days": 448,
-            "negative_days": 404,
-            "net_return_percent": 274.8945,
-            "profit_factor": 1.1985,
-            "annualized_sharpe": 1.218,
-            "max_drawdown_percent": 43.6961,
-            "average_daily_bps": 20.8644,
-            "average_turnover": 0.0208,
-            "total_cost_percent": 2.728,
+            "positive_days": 444,
+            "negative_days": 408,
+            "net_return_percent": 266.7176,
+            "profit_factor": 1.1979,
+            "annualized_sharpe": 1.2137,
+            "max_drawdown_percent": 45.0589,
+            "average_daily_bps": 20.4239,
+            "average_turnover": 0.0187,
+            "total_cost_percent": 2.463,
             "positive_quarters": 6,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": 10.045,
-              "2023-Q4": 98.577,
-              "2024-Q1": 70.1,
-              "2024-Q2": -27.91,
-              "2024-Q3": -10.56,
-              "2024-Q4": 80.683,
-              "2025-Q1": -24.783,
-              "2025-Q2": 15.148,
-              "2025-Q3": 28.454,
-              "2025-Q4": -22.185
+              "2023-Q3": 7.028,
+              "2023-Q4": 90.21,
+              "2024-Q1": 69.397,
+              "2024-Q2": -26.578,
+              "2024-Q3": -5.781,
+              "2024-Q4": 85.454,
+              "2025-Q1": -25.687,
+              "2025-Q2": 5.726,
+              "2025-Q3": 30.864,
+              "2025-Q4": -19.384
             },
             "recent_days": [
               {
-                "utc": "2025-12-02T00:00:00+00:00",
-                "return_bps": 451.964,
-                "gross": 0.75
-              },
-              {
                 "utc": "2025-12-03T00:00:00+00:00",
-                "return_bps": 459.645,
-                "gross": 0.75
+                "return_bps": 207.684,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-04T00:00:00+00:00",
-                "return_bps": -178.34,
-                "gross": 0.75
+                "return_bps": -67.728,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-05T00:00:00+00:00",
-                "return_bps": -247.059,
-                "gross": 0.75
+                "return_bps": -64.828,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-06T00:00:00+00:00",
-                "return_bps": 160.882,
-                "gross": 0.75
+                "return_bps": 107.647,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-07T00:00:00+00:00",
-                "return_bps": 72.603,
-                "gross": 0.75
+                "return_bps": 62.521,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-08T00:00:00+00:00",
-                "return_bps": 48.166,
-                "gross": 0.75
+                "return_bps": -79.796,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-09T00:00:00+00:00",
-                "return_bps": 236.471,
-                "gross": 0.75
+                "return_bps": 23.304,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-10T00:00:00+00:00",
-                "return_bps": -50.553,
-                "gross": 0.5
+                "return_bps": -51.308,
+                "gross": 0.25
               },
               {
                 "utc": "2025-12-11T00:00:00+00:00",
-                "return_bps": -58.532,
+                "return_bps": -62.282,
                 "gross": 0.5
               },
               {
@@ -2684,7 +2681,12 @@
               },
               {
                 "utc": "2025-12-21T00:00:00+00:00",
-                "return_bps": 8.779,
+                "return_bps": 16.279,
+                "gross": 0.5
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": -6.419,
                 "gross": 0.5
               }
             ]
@@ -2702,30 +2704,25 @@
           "holdout": {
             "calendar_days": 363,
             "invested_days": 168,
-            "positive_days": 79,
-            "negative_days": 90,
-            "net_return_percent": -33.3378,
-            "profit_factor": 0.7077,
-            "annualized_sharpe": -1.4044,
-            "max_drawdown_percent": 40.0811,
-            "average_daily_bps": -10.1917,
-            "average_turnover": 0.0107,
-            "total_cost_percent": 0.5852,
+            "positive_days": 81,
+            "negative_days": 88,
+            "net_return_percent": -28.6728,
+            "profit_factor": 0.7535,
+            "annualized_sharpe": -1.1487,
+            "max_drawdown_percent": 40.0129,
+            "average_daily_bps": -8.3321,
+            "average_turnover": 0.0102,
+            "total_cost_percent": 0.553,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.428,
-              "2026-Q1": -5.611,
+              "2025-Q4": 0.198,
+              "2026-Q1": -4.617,
               "2026-Q2": 0.0,
-              "2026-Q3": 9.433,
-              "2026-Q4": -35.737
+              "2026-Q3": 15.564,
+              "2026-Q4": -35.42
             },
             "recent_days": [
-              {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
-              },
               {
                 "utc": "2026-12-05T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -2820,6 +2817,11 @@
                 "utc": "2026-12-23T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
               }
             ]
           },
@@ -2852,44 +2854,39 @@
         "BINANCE": {
           "discovery": {
             "calendar_days": 852,
-            "invested_days": 838,
-            "positive_days": 441,
-            "negative_days": 399,
-            "net_return_percent": 255.8426,
-            "profit_factor": 1.2053,
-            "annualized_sharpe": 1.2611,
-            "max_drawdown_percent": 47.1348,
-            "average_daily_bps": 19.1095,
-            "average_turnover": 0.0492,
-            "total_cost_percent": 6.3248,
+            "invested_days": 845,
+            "positive_days": 439,
+            "negative_days": 407,
+            "net_return_percent": 262.3973,
+            "profit_factor": 1.211,
+            "annualized_sharpe": 1.2406,
+            "max_drawdown_percent": 44.9034,
+            "average_daily_bps": 19.7014,
+            "average_turnover": 0.0453,
+            "total_cost_percent": 5.8213,
             "positive_quarters": 6,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": 8.125,
-              "2023-Q4": 87.899,
-              "2024-Q1": 66.127,
-              "2024-Q2": -28.758,
-              "2024-Q3": -18.695,
-              "2024-Q4": 86.828,
-              "2025-Q1": -17.775,
-              "2025-Q2": 4.897,
-              "2025-Q3": 32.996,
-              "2025-Q4": -15.07
+              "2023-Q3": 4.743,
+              "2023-Q4": 91.039,
+              "2024-Q1": 66.58,
+              "2024-Q2": -28.631,
+              "2024-Q3": -15.165,
+              "2024-Q4": 90.725,
+              "2025-Q1": -18.281,
+              "2025-Q2": 13.258,
+              "2025-Q3": 32.236,
+              "2025-Q4": -23.072
             },
             "recent_days": [
               {
-                "utc": "2025-12-02T00:00:00+00:00",
-                "return_bps": 106.098,
+                "utc": "2025-12-03T00:00:00+00:00",
+                "return_bps": 207.225,
                 "gross": 0.25
               },
               {
-                "utc": "2025-12-03T00:00:00+00:00",
-                "return_bps": 363.952,
-                "gross": 0.5
-              },
-              {
                 "utc": "2025-12-04T00:00:00+00:00",
-                "return_bps": -109.273,
+                "return_bps": -113.023,
                 "gross": 0.5
               },
               {
@@ -2954,12 +2951,12 @@
               },
               {
                 "utc": "2025-12-17T00:00:00+00:00",
-                "return_bps": -1.919,
-                "gross": 0.25
+                "return_bps": -106.868,
+                "gross": 0.5
               },
               {
                 "utc": "2025-12-18T00:00:00+00:00",
-                "return_bps": 88.273,
+                "return_bps": 84.523,
                 "gross": 0.25
               },
               {
@@ -2974,7 +2971,12 @@
               },
               {
                 "utc": "2025-12-21T00:00:00+00:00",
-                "return_bps": -7.128,
+                "return_bps": -3.378,
+                "gross": 0.25
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": -7.133,
                 "gross": 0.25
               }
             ]
@@ -2991,31 +2993,26 @@
           "discovery_passed": false,
           "holdout": {
             "calendar_days": 363,
-            "invested_days": 147,
-            "positive_days": 67,
-            "negative_days": 83,
-            "net_return_percent": -19.1875,
-            "profit_factor": 0.8424,
-            "annualized_sharpe": -0.6796,
-            "max_drawdown_percent": 29.2543,
-            "average_daily_bps": -4.9179,
-            "average_turnover": 0.0241,
-            "total_cost_percent": 1.3098,
+            "invested_days": 140,
+            "positive_days": 63,
+            "negative_days": 80,
+            "net_return_percent": -16.4068,
+            "profit_factor": 0.8514,
+            "annualized_sharpe": -0.6558,
+            "max_drawdown_percent": 26.2881,
+            "average_daily_bps": -4.1878,
+            "average_turnover": 0.0233,
+            "total_cost_percent": 1.2668,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.415,
-              "2026-Q1": -9.171,
+              "2025-Q4": 0.199,
+              "2026-Q1": -9.345,
               "2026-Q2": 0.0,
-              "2026-Q3": 21.894,
-              "2026-Q4": -27.311
+              "2026-Q3": 21.528,
+              "2026-Q4": -24.274
             },
             "recent_days": [
-              {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
-              },
               {
                 "utc": "2026-12-05T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -3110,6 +3107,11 @@
                 "utc": "2026-12-23T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
               }
             ]
           },
@@ -3127,44 +3129,39 @@
         "OKX": {
           "discovery": {
             "calendar_days": 852,
-            "invested_days": 838,
+            "invested_days": 845,
             "positive_days": 440,
-            "negative_days": 400,
-            "net_return_percent": 256.5948,
-            "profit_factor": 1.2057,
-            "annualized_sharpe": 1.2625,
-            "max_drawdown_percent": 47.1224,
-            "average_daily_bps": 19.1381,
-            "average_turnover": 0.0492,
-            "total_cost_percent": 6.3245,
+            "negative_days": 406,
+            "net_return_percent": 262.6228,
+            "profit_factor": 1.2111,
+            "annualized_sharpe": 1.2409,
+            "max_drawdown_percent": 44.9147,
+            "average_daily_bps": 19.7119,
+            "average_turnover": 0.0453,
+            "total_cost_percent": 5.8214,
             "positive_quarters": 6,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": 8.149,
-              "2023-Q4": 87.92,
-              "2024-Q1": 66.121,
-              "2024-Q2": -28.734,
-              "2024-Q3": -18.696,
-              "2024-Q4": 86.826,
-              "2025-Q1": -17.703,
-              "2025-Q2": 4.899,
-              "2025-Q3": 33.014,
-              "2025-Q4": -15.028
+              "2023-Q3": 4.773,
+              "2023-Q4": 91.072,
+              "2024-Q1": 66.565,
+              "2024-Q2": -28.618,
+              "2024-Q3": -15.203,
+              "2024-Q4": 90.736,
+              "2025-Q1": -18.23,
+              "2025-Q2": 13.256,
+              "2025-Q3": 32.248,
+              "2025-Q4": -23.09
             },
             "recent_days": [
               {
-                "utc": "2025-12-02T00:00:00+00:00",
-                "return_bps": 106.098,
+                "utc": "2025-12-03T00:00:00+00:00",
+                "return_bps": 207.684,
                 "gross": 0.25
               },
               {
-                "utc": "2025-12-03T00:00:00+00:00",
-                "return_bps": 364.432,
-                "gross": 0.5
-              },
-              {
                 "utc": "2025-12-04T00:00:00+00:00",
-                "return_bps": -111.071,
+                "return_bps": -114.821,
                 "gross": 0.5
               },
               {
@@ -3229,12 +3226,12 @@
               },
               {
                 "utc": "2025-12-17T00:00:00+00:00",
-                "return_bps": -2.834,
-                "gross": 0.25
+                "return_bps": -107.363,
+                "gross": 0.5
               },
               {
                 "utc": "2025-12-18T00:00:00+00:00",
-                "return_bps": 89.253,
+                "return_bps": 85.503,
                 "gross": 0.25
               },
               {
@@ -3249,7 +3246,12 @@
               },
               {
                 "utc": "2025-12-21T00:00:00+00:00",
-                "return_bps": -7.551,
+                "return_bps": -3.801,
+                "gross": 0.25
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": -9.248,
                 "gross": 0.25
               }
             ]
@@ -3266,31 +3268,26 @@
           "discovery_passed": false,
           "holdout": {
             "calendar_days": 363,
-            "invested_days": 147,
-            "positive_days": 66,
-            "negative_days": 84,
-            "net_return_percent": -19.2014,
-            "profit_factor": 0.8421,
-            "annualized_sharpe": -0.6807,
-            "max_drawdown_percent": 29.2514,
-            "average_daily_bps": -4.9237,
-            "average_turnover": 0.0241,
-            "total_cost_percent": 1.3099,
+            "invested_days": 140,
+            "positive_days": 62,
+            "negative_days": 81,
+            "net_return_percent": -16.4005,
+            "profit_factor": 0.8513,
+            "annualized_sharpe": -0.656,
+            "max_drawdown_percent": 26.2899,
+            "average_daily_bps": -4.1866,
+            "average_turnover": 0.0233,
+            "total_cost_percent": 1.267,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
-              "2025-Q4": 0.428,
-              "2026-Q1": -9.187,
+              "2025-Q4": 0.198,
+              "2026-Q1": -9.33,
               "2026-Q2": 0.0,
-              "2026-Q3": 21.896,
-              "2026-Q4": -27.32
+              "2026-Q3": 21.539,
+              "2026-Q4": -24.288
             },
             "recent_days": [
-              {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
-              },
               {
                 "utc": "2026-12-05T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -3383,6 +3380,11 @@
               },
               {
                 "utc": "2026-12-23T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
               }
@@ -3417,54 +3419,49 @@
         "BINANCE": {
           "discovery": {
             "calendar_days": 852,
-            "invested_days": 448,
-            "positive_days": 234,
-            "negative_days": 229,
-            "net_return_percent": 21.6758,
-            "profit_factor": 1.1366,
-            "annualized_sharpe": 0.6534,
-            "max_drawdown_percent": 16.4249,
-            "average_daily_bps": 2.5889,
-            "average_turnover": 0.0608,
-            "total_cost_percent": 11.7996,
-            "positive_quarters": 7,
+            "invested_days": 441,
+            "positive_days": 222,
+            "negative_days": 232,
+            "net_return_percent": 34.3378,
+            "profit_factor": 1.2265,
+            "annualized_sharpe": 0.9372,
+            "max_drawdown_percent": 13.1816,
+            "average_daily_bps": 3.7519,
+            "average_turnover": 0.0522,
+            "total_cost_percent": 10.624,
+            "positive_quarters": 8,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": 6.998,
-              "2023-Q4": 3.003,
-              "2024-Q1": 9.899,
-              "2024-Q2": 0.693,
-              "2024-Q3": -9.663,
-              "2024-Q4": 6.786,
-              "2025-Q1": 5.471,
-              "2025-Q2": -3.289,
-              "2025-Q3": -7.571,
-              "2025-Q4": 9.696
+              "2023-Q3": 4.947,
+              "2023-Q4": 3.55,
+              "2024-Q1": 10.437,
+              "2024-Q2": 5.175,
+              "2024-Q3": -9.935,
+              "2024-Q4": 10.886,
+              "2025-Q1": 5.374,
+              "2025-Q2": 4.543,
+              "2025-Q3": -6.244,
+              "2025-Q4": 3.18
             },
             "recent_days": [
               {
-                "utc": "2025-12-02T00:00:00+00:00",
+                "utc": "2025-12-03T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
               },
               {
-                "utc": "2025-12-03T00:00:00+00:00",
-                "return_bps": 142.014,
-                "gross": 1.0
-              },
-              {
                 "utc": "2025-12-04T00:00:00+00:00",
-                "return_bps": -12.623,
+                "return_bps": -27.623,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-05T00:00:00+00:00",
-                "return_bps": 87.713,
+                "return_bps": 87.715,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-06T00:00:00+00:00",
-                "return_bps": 109.761,
+                "return_bps": 109.759,
                 "gross": 1.0
               },
               {
@@ -3474,57 +3471,57 @@
               },
               {
                 "utc": "2025-12-08T00:00:00+00:00",
-                "return_bps": -96.991,
+                "return_bps": -96.989,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-09T00:00:00+00:00",
-                "return_bps": -73.813,
+                "return_bps": -73.812,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-10T00:00:00+00:00",
-                "return_bps": 110.221,
+                "return_bps": 54.974,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-11T00:00:00+00:00",
-                "return_bps": 158.091,
+                "return_bps": 148.912,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-12T00:00:00+00:00",
-                "return_bps": 57.561,
+                "return_bps": 57.671,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-13T00:00:00+00:00",
-                "return_bps": -50.983,
+                "return_bps": -50.694,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-14T00:00:00+00:00",
-                "return_bps": 42.934,
+                "return_bps": 42.883,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-15T00:00:00+00:00",
-                "return_bps": -23.89,
+                "return_bps": -24.475,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-16T00:00:00+00:00",
-                "return_bps": 27.856,
+                "return_bps": 26.863,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-17T00:00:00+00:00",
-                "return_bps": -15.0,
-                "gross": 0
+                "return_bps": 106.326,
+                "gross": 1.0
               },
               {
                 "utc": "2025-12-18T00:00:00+00:00",
-                "return_bps": 0.0,
+                "return_bps": -15.0,
                 "gross": 0
               },
               {
@@ -3541,6 +3538,11 @@
                 "utc": "2025-12-21T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
               }
             ]
           },
@@ -3551,36 +3553,31 @@
             "pf": true,
             "sharpe": true,
             "dd": true,
-            "quarters": false
+            "quarters": true
           },
-          "discovery_passed": false,
+          "discovery_passed": true,
           "holdout": {
             "calendar_days": 363,
-            "invested_days": 63,
-            "positive_days": 29,
-            "negative_days": 38,
-            "net_return_percent": -7.6531,
-            "profit_factor": 0.6878,
-            "annualized_sharpe": -0.91,
-            "max_drawdown_percent": 11.3563,
-            "average_daily_bps": -2.095,
-            "average_turnover": 0.0263,
-            "total_cost_percent": 2.0644,
+            "invested_days": 70,
+            "positive_days": 41,
+            "negative_days": 33,
+            "net_return_percent": -0.2484,
+            "profit_factor": 1.0116,
+            "annualized_sharpe": 0.0254,
+            "max_drawdown_percent": 9.9831,
+            "average_daily_bps": 0.0686,
+            "average_turnover": 0.028,
+            "total_cost_percent": 2.1887,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
               "2025-Q4": 0.0,
-              "2026-Q1": 0.288,
+              "2026-Q1": 2.045,
               "2026-Q2": 0.0,
-              "2026-Q3": -8.524,
-              "2026-Q4": 0.663
+              "2026-Q3": -2.481,
+              "2026-Q4": 0.24
             },
             "recent_days": [
-              {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
-              },
               {
                 "utc": "2026-12-05T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -3675,6 +3672,11 @@
                 "utc": "2026-12-23T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
               }
             ]
           },
@@ -3682,8 +3684,8 @@
             "days": true,
             "invested": false,
             "net": false,
-            "pf": false,
-            "sharpe": false,
+            "pf": true,
+            "sharpe": true,
             "dd": true,
             "quarters": false
           },
@@ -3692,49 +3694,44 @@
         "OKX": {
           "discovery": {
             "calendar_days": 852,
-            "invested_days": 448,
-            "positive_days": 235,
-            "negative_days": 228,
-            "net_return_percent": 18.7891,
-            "profit_factor": 1.1215,
-            "annualized_sharpe": 0.5847,
-            "max_drawdown_percent": 16.3774,
-            "average_daily_bps": 2.304,
-            "average_turnover": 0.0616,
-            "total_cost_percent": 11.8941,
-            "positive_quarters": 7,
+            "invested_days": 441,
+            "positive_days": 222,
+            "negative_days": 232,
+            "net_return_percent": 31.6684,
+            "profit_factor": 1.211,
+            "annualized_sharpe": 0.8518,
+            "max_drawdown_percent": 14.2543,
+            "average_daily_bps": 3.5367,
+            "average_turnover": 0.0527,
+            "total_cost_percent": 10.6837,
+            "positive_quarters": 8,
             "quarter_count": 10,
             "quarter_returns_percent": {
-              "2023-Q3": 7.024,
-              "2023-Q4": 0.705,
-              "2024-Q1": 9.893,
-              "2024-Q2": 0.691,
-              "2024-Q3": -9.849,
-              "2024-Q4": 6.812,
-              "2025-Q1": 5.497,
-              "2025-Q2": -3.292,
-              "2025-Q3": -7.573,
-              "2025-Q4": 9.696
+              "2023-Q3": 4.947,
+              "2023-Q4": 3.589,
+              "2024-Q1": 10.425,
+              "2024-Q2": 5.21,
+              "2024-Q3": -11.053,
+              "2024-Q4": 10.914,
+              "2025-Q1": 6.839,
+              "2025-Q2": 4.552,
+              "2025-Q3": -6.24,
+              "2025-Q4": 0.897
             },
             "recent_days": [
               {
-                "utc": "2025-12-02T00:00:00+00:00",
+                "utc": "2025-12-03T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
               },
               {
-                "utc": "2025-12-03T00:00:00+00:00",
-                "return_bps": 142.776,
-                "gross": 1.0
-              },
-              {
                 "utc": "2025-12-04T00:00:00+00:00",
-                "return_bps": -13.73,
+                "return_bps": -28.73,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-05T00:00:00+00:00",
-                "return_bps": 88.698,
+                "return_bps": 88.699,
                 "gross": 1.0
               },
               {
@@ -3754,52 +3751,52 @@
               },
               {
                 "utc": "2025-12-09T00:00:00+00:00",
-                "return_bps": -75.058,
+                "return_bps": -75.057,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-10T00:00:00+00:00",
-                "return_bps": 109.951,
+                "return_bps": 55.297,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-11T00:00:00+00:00",
-                "return_bps": 158.78,
+                "return_bps": 149.578,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-12T00:00:00+00:00",
-                "return_bps": 55.8,
+                "return_bps": 55.925,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-13T00:00:00+00:00",
-                "return_bps": -51.087,
+                "return_bps": -50.771,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-14T00:00:00+00:00",
-                "return_bps": 44.814,
+                "return_bps": 44.733,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-15T00:00:00+00:00",
-                "return_bps": -24.354,
+                "return_bps": -24.968,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-16T00:00:00+00:00",
-                "return_bps": 26.617,
+                "return_bps": 25.68,
                 "gross": 1.0
               },
               {
                 "utc": "2025-12-17T00:00:00+00:00",
-                "return_bps": -15.0,
-                "gross": 0
+                "return_bps": 105.128,
+                "gross": 1.0
               },
               {
                 "utc": "2025-12-18T00:00:00+00:00",
-                "return_bps": 0.0,
+                "return_bps": -15.0,
                 "gross": 0
               },
               {
@@ -3816,6 +3813,11 @@
                 "utc": "2025-12-21T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
+              },
+              {
+                "utc": "2025-12-22T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
               }
             ]
           },
@@ -3824,38 +3826,33 @@
             "invested": true,
             "net": true,
             "pf": true,
-            "sharpe": false,
+            "sharpe": true,
             "dd": true,
-            "quarters": false
+            "quarters": true
           },
-          "discovery_passed": false,
+          "discovery_passed": true,
           "holdout": {
             "calendar_days": 363,
-            "invested_days": 63,
-            "positive_days": 29,
-            "negative_days": 38,
-            "net_return_percent": -7.6763,
-            "profit_factor": 0.687,
-            "annualized_sharpe": -0.9135,
-            "max_drawdown_percent": 11.3497,
-            "average_daily_bps": -2.102,
-            "average_turnover": 0.0263,
-            "total_cost_percent": 2.0644,
+            "invested_days": 70,
+            "positive_days": 41,
+            "negative_days": 33,
+            "net_return_percent": -0.2529,
+            "profit_factor": 1.0114,
+            "annualized_sharpe": 0.025,
+            "max_drawdown_percent": 9.9743,
+            "average_daily_bps": 0.0675,
+            "average_turnover": 0.028,
+            "total_cost_percent": 2.1886,
             "positive_quarters": 2,
             "quarter_count": 5,
             "quarter_returns_percent": {
               "2025-Q4": 0.0,
-              "2026-Q1": 0.263,
+              "2026-Q1": 2.043,
               "2026-Q2": 0.0,
-              "2026-Q3": -8.515,
-              "2026-Q4": 0.652
+              "2026-Q3": -2.493,
+              "2026-Q4": 0.25
             },
             "recent_days": [
-              {
-                "utc": "2026-12-04T00:00:00+00:00",
-                "return_bps": 0.0,
-                "gross": 0
-              },
               {
                 "utc": "2026-12-05T00:00:00+00:00",
                 "return_bps": 0.0,
@@ -3950,6 +3947,11 @@
                 "utc": "2026-12-23T00:00:00+00:00",
                 "return_bps": 0.0,
                 "gross": 0
+              },
+              {
+                "utc": "2026-12-24T00:00:00+00:00",
+                "return_bps": 0.0,
+                "gross": 0
               }
             ]
           },
@@ -3957,15 +3959,15 @@
             "days": true,
             "invested": false,
             "net": false,
-            "pf": false,
-            "sharpe": false,
+            "pf": true,
+            "sharpe": true,
             "dd": true,
             "quarters": false
           },
           "holdout_passed": false
         }
       },
-      "discovery_passed_both_venues": false
+      "discovery_passed_both_venues": true
     }
   ],
   "data_failures": {},
